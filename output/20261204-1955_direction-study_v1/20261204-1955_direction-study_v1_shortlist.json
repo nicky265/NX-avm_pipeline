@@ -1,0 +1,268 @@
+{
+  "study": "20261204-1955_direction-study_v1",
+  "generated": "2026-12-04T19:55+08:00",
+  "workspace": "/home/a1/hik-4",
+  "scope": "四路鱼眼环视拼接剩余技术方向（只分析设计，未改代码）",
+  "already_done_not_listed": [
+    "单公式等距柱面重投影（修掉下半幅 1.5-1.85x 垂直拉伸）",
+    "DP 接缝 + 羽化 N=32",
+    "逐相机全局 BGR 线性增益"
+  ],
+  "leftovers": {
+    "A": "缝两侧 16px 窗口内 10-40 灰软亮度过渡（M3a 13.68% / M3b 36.30% / dE2000 9.24 不过门槛）",
+    "B": "移动物体穿缝被切开错开（split_px 中位 52.46 px，与融合策略无关）",
+    "C": "垂直视野仅 ±38.15°（±50° 需 H=1166）",
+    "D": "4 路同挂 10 Gbps hub，软触发 4 路传输截断；Line2/Line5 硬触发未验证",
+    "E": "buildCylindricalLut fold-back 判据用畸变半径，θ>90° 背向光线被标 valid"
+  },
+  "ranking_basis": "对 A/B 的期望改善 ÷ (人天 × GPU 预算 × 置信度折扣)；C/D/E 为独立正确性项不参与排序",
+  "prereq_diagnosis": [
+    "M3a 与 M3b 同源：都在比较'两台相机看不同场景点'的渲染差，不是光度，PVIG/PFLD/中位场三次失败是必然",
+    "「1.5 m 处 77 px」与自家公式 f*B/Z 矛盾：应 101.4 px（77 px 对应 1.98 m），低行错位比口径更严重约 30%",
+    "M4 med_far=0.607 px 说明远场本来就没错位，视差能量集中在低行（地面/近景）",
+    "gap_frac 单指标会奖励鬼影：软 ramp8 为 0.926、交付 N=32 硬缝降到 0.778，需配带内 M1 双指标"
+  ],
+  "top3": [
+    {
+      "id": "P1",
+      "rank": 1,
+      "name": "多频段（Laplacian 2-band）融合：高频单相机 + 低频软权重",
+      "name_en": "2-band Laplacian (multi-band) blending, 1/4-res low band",
+      "source": "libxcam multi-band; SokratG (TX2 20fps); 汇总 §3 开源清单",
+      "targets": ["A"],
+      "mechanism": "out = Σ w_hard·I_k + Σ (w_soft − w_hard)·blur(I_k)；高频走现有硬缝（无鬼影），低频把 10-40 灰台阶摊到 >=150 px 缓坡；低频带在 1/4 分辨率(384x192)渲染，源图先 1/4 降采样避免走样，用 guided filter（以硬缝图为引导）保边",
+      "requires": {
+        "depth": "不需要",
+        "more_overlap": "不需要",
+        "better_extrinsics": "不需要",
+        "multi_frame": "不需要",
+        "recalibration": "不需要",
+        "extra_capture": "不需要"
+      },
+      "n_bands_answer_q1": "2 带足够：缺陷尺度 16-40 px，摊到 >=150 px 需 DC sigma≈48 px；第 3 带只在修 ~10 px 家具边缘鬼影时需要，且每多一带多一层新尺度接缝，门口高对比易出 halo。用 M3c 指标决定是否需要第 3 带",
+      "expected_gain": {
+        "M3a_step": "13.68% -> 1.2~2.5% (16px 窗只覆盖 150px 坡的 11%，13.68*0.11≈1.5%)",
+        "dE2000": "9.24 -> 1.0~2.0",
+        "M3b_step": "36.3% -> 25~30% (DC 带对'两台相机看不同场景'无能为力，别指望过 3%)",
+        "M1_star_band": "+5~+15% (引入'较亮相机'的低频雾感)",
+        "M6": "-0.3~0 dB",
+        "basis": "libxcam/SokratG 在多相机上证明 band 融合消掉可见台阶；报告 §2 的 8°/N=32 扫描显示软双影与锐缝是反向取舍，MBF 是唯一能同时拿两头的结构",
+        "visual": "缝上'10-40 灰的软亮度过渡'从可见消失（这正是遗留 A 的直接症状）"
+      },
+      "cost_person_days": 2,
+      "gpu_delta_ms": "+2~3 (p50 11.45 -> 13.5~14.5, p95 16.70 -> 19~20, 预算 50 ms)",
+      "gpu_breakdown": "1/4 源降采样 0.36 pass + 1/4 remap 0.12 pass + guided filter 3 次 box ~0.06 pass + 全分辨率叠加 1.0-1.5 ms",
+      "memory": "4x(384x192x3)≈0.9 MB，可忽略",
+      "risk": [
+        "低频鬼影/雾感：DC 尺度若 >60 px 会把门框黑、白墙反光平均成'镜头发霉'",
+        "线缆（约 4 px 宽）被高斯 DC 带摊成两条半透明影子 -> 必须用 guided filter/联合双边，不能纯高斯",
+        "门口/灯高对比处 halo",
+        "口径悖论：M3a 过关部分因为'把台阶摊薄'，真实世界变糊；必须目检 + 看带内高频能量",
+        "两带交界处（N=32 与 150 px 之间）可能出现'硬缝一段、缓坡一段'的可见分段"
+      ],
+      "minimal_experiment": {
+        "steps": [
+          "用现有 render_layers 得到 4 张全分辨率相机全景",
+          "构造 2 带：blur = guidedFilter(I, guide=I_hard, r=48)（先用高斯近似快速验证）",
+          "高频 = I - blur 用现有硬缝权重融合；低频用缝两侧各 150 px 线性 ramp 融合",
+          "评 M3a.step、M3b.step、dE2000、M1*.band、带内高频能量，并目检 4 张 256x256 线缆区裁片"
+        ],
+        "data": ["hik-quad_gpu/data/audit-1840/ (4 张亮场静帧)", "data/replay/fullres_frames/ (4 张 3072x2048)", "已有 seam.json / weight.bin / gain.json，无需重采"],
+        "threshold": "M3a<=3% 且 dE2000<=3.0 且 M1*.band 升幅<=15% 且线缆区不出现双影（目检）",
+        "time_hours": 8
+      },
+      "verdict": "做，排第一。唯一确定性高、2 天、不需要任何新前提、直接打 A 可见症状的路线"
+    },
+    {
+      "id": "G3",
+      "rank": 2,
+      "name": "代理面重投影：逐缝单 ρ 柱面 -> 地面平面 + 墙柱面「碗」",
+      "name_en": "Proxy-surface reprojection (per-seam radius cylinder -> floor-plane + wall-cylinder bowl), baked into LUT",
+      "source": "R8; US11140364 (3D bowl mesh); US10137836 (FOV envelope); US20250022218A1 (自适应 bowl); CN117940319A; Omnistereo Peleg2001; libxcam bowl; SokratG; 汇总 §9.6",
+      "targets": ["A", "B"],
+      "mechanism": "现 geom.py:130 _project() 把 pano 方向当无穷远方向直接进相机系（camera=R^T·d，完全没用 T_cw）。改为 pano 像素(θ,φ) -> 代理面 3D 点 P -> p_cam=R_cw^T·(P−C_k) -> 鱼眼畸变 -> LUT。ρ(φ) 取地面平面 ρ=h/(−tanφ) + 墙柱面 ρ=R_wall(θ) + φ_top 以上回落无穷远的平滑合成。仅改约 20 行生成器，运行时零增量",
+      "requires": {
+        "depth": "不需要传感器；只需 h（地面高度）与 R_wall(θ)（4-8 扇区墙距），靠缝带对应点残差最小化在现有静帧上搜出",
+        "more_overlap": "不需要",
+        "better_extrinsics": "不需要（现有已够：M4 远场 0.607 px、rms 0.548-0.682）",
+        "multi_frame": "不需要（拟合可用多帧平均）",
+        "recalibration": "不需要",
+        "extra_capture": "不需要",
+        "have_we": "T_cw=[-26.063,0,225.684] mm（|T|=227 mm ≈ 220 mm 安装半径）已有，但符号约定必须先确认（两种解释模长都是 227 mm，方向差一个负号会整图翻掉）"
+      },
+      "expected_gain": {
+        "geometric": "地面与墙面上的跨缝错位 -> 0（由映射本身保证，不是变小）；现状低行 50-100 px（1.5 m 处实际 101 px，见 prereq_diagnosis）",
+        "seam_band_M1_star": "-30~-55%（地面+近景家具在低行占比按 LUT-AUDIT 主用相机分布与 M4 p90 5-27 px 块位置估算）",
+        "floor_region": "地面段 -80~-95%，墙面段 -20~-40%（墙本来就没多少错位）",
+        "M3a": "-15~-30%，改善有限（M3a 被'看不同场景点'主导；别指望它过 3% 门槛）",
+        "B": "地面上的物体（人脚、推车轮、地面杂物）不再被切开；自由站立物体（人身、椅子 1-2 m 深）仍切开 50-100 px -> B 只解决一半，M2 仍需做",
+        "M6": "可能 -0.3~-0.8 dB（底部行透视压缩更厉害、地面有效分辨率下降）",
+        "visual": "报告 §6 '中部棋盘格与线缆：线缆重影' 的成因正是地面视差，应消失"
+      },
+      "cost_person_days": 4,
+      "cost_breakdown": "G3a 单 ρ 试探 1 天；G3b 碗（重解缝+重标增益+指标+运行时验证+文档）再 3-5 天",
+      "gpu_delta_ms": "0（LUT 尺寸不变、查表逻辑不变，只是采到不同 u/v；p95 不变差）",
+      "risk": [
+        "空洞：贴地近点可能落到鱼眼圆外（圆半径 942.93 px 硬边界），现 LUT 零空洞，换面后必须设 holes==0 gate",
+        "地面/墙交界拉伸带（'碗边拉伸'）：ρ(φ) 在交界突变导致该圈纵向强拉伸",
+        "R_wall 无纹理不可估：白墙扇区网格搜索退化 -> 该扇区回落无穷远，等于没改",
+        "语义改变：碗面不再是等距柱面全景，VR/自由视角看是错的（近处被拉长）——这是产品决策不是技术决策",
+        "天花板/墙带之间若 φ_top 以上仍用无穷远，会出现一条新的错位环",
+        "必须重解缝与重标增益，否则旧缝/旧 gain 在新几何上不成立"
+      ],
+      "minimal_experiment": {
+        "steps": [
+          "写 60 行旁路脚本，复用 _project 公式，把 camera=R^T·d 换成 camera=R^T·(ρ·d̂ − C)",
+          "在 audit-1840 4 张静帧上对 ρ∈[2,8] m 步长 0.25 做 1D 搜索，目标函数 = 缝带内几何对应点 |I_a−I_b| 中位（不是 M3a，见 E1）",
+          "用最优 ρ 出图，只评三件事：低行 M1*、地面线缆区跨缝位移（相位相关）、底部空洞数",
+          "过了再扩展到 ρ(φ)=h/(−tanφ)+R_wall 的碗，搜 (h, R_wall) 网格"
+        ],
+        "data": ["hik-quad_gpu/data/audit-1840/", "data/replay/fullres_frames/", "run_*/intrinsics.json + extrinsics.json（T_cw 就在里面）"],
+        "threshold": "最优 ρ 处对应点残差 <= 当前值 50%，且低行跨缝位移 <=10 px（现 50-100），且空洞=0",
+        "time_hours": 8,
+        "gate_before_G3b": "G3a 不过则说明'单深度无救'，不要投 G3b，直接转 M2"
+      },
+      "verdict": "做，排第二。唯一能做到'零 GPU + 治因 + 不需深度传感器'的路线；但必须先花 1 天做 G3a 试探，别直接投 5 天"
+    },
+    {
+      "id": "M2",
+      "rank": 3,
+      "name": "运动掩膜 + 物体完整优先缝（缝在物体轮廓处鼓包）",
+      "name_en": "Motion mask in seam band + object-complete seam bulge",
+      "source": "QRVS 2025 (Xavier 6cam 30fps, 单应+检测/跟踪一体); US20250022218A1 (时序掩膜 + 动态缝); 汇总 §10.4/§10.5 P2",
+      "targets": ["B"],
+      "mechanism": "只对缝带（缝两侧各 64 px，4x128x768≈0.39 M px）做背景差分/时间中值得运动掩膜 -> 在物体轮廓处把缝鼓一个包，整块物体由看得更全的那台相机提供；掩膜外仍是原缝；配滞回防抖",
+      "requires": {
+        "depth": "不需要",
+        "more_overlap": "不需要",
+        "better_extrinsics": "不需要",
+        "multi_frame": "需要，但已有：900 帧 x4 路 10 fps 实拍",
+        "recalibration": "不需要",
+        "extra_capture": "不需要",
+        "rig_motion": "需要 rig 静止（实验室/停靠）；上运动平台才需 ego-motion 补偿（无 IMU，可用相邻帧 384x96 低分辨率单应，+~1 ms）",
+        "fps_answer_q5": "10 fps 够：步行 1 m/s、3 m 处 =162 px/s=16 px/帧，人宽 80 px，帧间掩膜 IoU 足够"
+      },
+      "expected_gain": {
+        "split_px": "不变（52.46 px 是几何量，与融合策略无关，报告已证）",
+        "gap_frac": "0.778 -> 0.90~0.95（配 M3 自适应羽化可先免费到 0.88~0.92）",
+        "object_interior": "物体内部重影消失（整块来自一台相机）",
+        "artifact": "错位被推到物体外轮廓（被物体自身遮挡），视觉上是'物体被完整挖出来贴上去'",
+        "warning": "gap_frac 必须配'带内 M1 不升'一起看，否则等于奖励半透明鬼影（§0.4）"
+      },
+      "cost_person_days": 3,
+      "gpu_delta_ms": "+0.3~0.5（掩膜只在缝带算）",
+      "risk": [
+        "掩膜漏检：深色衣服贴墙、物体静止后'融进'背景",
+        "鼓包边界抖动 -> 物体轮廓边缘闪烁",
+        "物体正好在缝正中且很近时，两台相机都只看到一部分，'看得更全'不成立",
+        "掩膜把背景括进来 -> 那块背景错位",
+        "与 M1 动态缝打架，二者不要同时上"
+      ],
+      "minimal_experiment": {
+        "steps": [
+          "取 motion_v1 缝带帧，用'时间中值背景 + 阈值'得掩膜（无需光流）",
+          "鼓包 = 掩膜膨胀 8 px ∪ 缝带，掩膜内权重置为单相机",
+          "用现成 object_crossing.json 口径复评"
+        ],
+        "data": ["avm_pipeline/data/20261204-1730_motion_v1/ (900 帧 x4 路 10 fps)", "已有 object_crossing.json 口径与脚本"],
+        "threshold": "gap_frac>=0.90、split_px 不变(52±2)、掩膜外帧间差 p99 不升、掩膜边界抖动<=2 px/帧",
+        "time_hours": 12
+      },
+      "verdict": "做，排第三。B 的正解（语义层而非几何层），成本 3 天；先把 M3 自适应羽化(1d, 0ms)做了拿免费一半"
+    }
+  ],
+  "cheap_followups": [
+    {
+      "id": "E1",
+      "name": "指标修复：M3c 几何对应点残差 + 退役 M3b + B 双指标",
+      "cost_person_days": 0.5,
+      "gpu_delta_ms": 0,
+      "why": "不修指标，P1 与 G3 的收益无法区分'真修好'还是'把台阶摊薄/把内容换了'；所有 A 类实验的前置",
+      "verdict": "必做，排第一顺位"
+    },
+    {
+      "id": "M3",
+      "name": "自适应羽化宽度（N 写成权重图，运动/梯度驱动）",
+      "cost_person_days": 1,
+      "gpu_delta_ms": 0,
+      "why": "weight.bin 本来就是每像素 float，N 可以空间变化且零运行时成本；把 gap_frac 从 0.778 拉回 0.87-0.92（即 N=32 相对软 ramp8 白丢的那半）",
+      "verdict": "做，排 M2 之前"
+    },
+    {
+      "id": "P4",
+      "name": "逐相机 tone curve（black level + gamma，扩展现有 3x256 LUT）",
+      "cost_person_days": 0.5,
+      "gpu_delta_ms": 0,
+      "why": "标量 gain 吸收不掉非线性差；零风险；先看 P2 诊断结果决定是否需要",
+      "verdict": "做，P1 之后"
+    },
+    {
+      "id": "V1",
+      "name": "垂直视野：不涨 H 的 φ(y) 重分配（或 H=1166）",
+      "cost_person_days": 1,
+      "gpu_delta_ms": "0（重分配）或 +40%（H=1166）",
+      "why": "同一 LUT 机制可表达；与 G3 协同（底部行越多，精确对齐的地面占比越大）；对 A/B 无直接改善",
+      "verdict": "做，与 G3b 一起设计"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "G1",
+      "name": "固定景深单应族（王韬 tz / CN111062873B 分层图割 / '1.5 m 一层'）",
+      "reason": "H(tz) 要求平面与像面平行且旋转相同；本项目 4 路光轴互成 90°、输出是柱面全景，单应族无对应物。定量（f·B=152.05 px·m）：以 1.5 m 层为参考，残余位移 Z=1 m→50.7 px、3 m→50.7、6 m→76.0、∞→101.4；对照现状（无穷远参考）的 f·B/Z = 101.4/76.0/50.7/25.3/0。只有 Z≈1.5-2 m 变好，3 m 持平，3 m 以外全面变差，净效果零甚至负。正确形态是 G3"
+    },
+    {
+      "id": "G2",
+      "name": "全局 H + APAP 网格局部 H（R2）",
+      "reason": "柱面全景的采样不是平面射影坐标，8 参数无意义；等价功能由 G4 在正确坐标系里实现"
+    },
+    {
+      "id": "G5",
+      "name": "保形/弹性 warp 联合校正（R3, TMM2018）",
+      "reason": "会造凹痕、过拟合；现有畸变多项式已由 rms 0.55 px 背书，残差本来小"
+    },
+    {
+      "id": "D1",
+      "name": "双目视差分层融合（R5）",
+      "reason": "4 对 640x480 SGBM 在 4 SM 上 40-80 ms 不可接受；深度每帧变 -> 必须换掉烘焙 LUT 架构（mesh warp 或每帧重生成 LUT）；白墙无纹理。15-25 人天且只解 B。已知外参+100° 重叠意味着'若将来加深度，代价比一般项目低'，留作未来决策依据"
+    },
+    {
+      "id": "D2",
+      "name": "MVS/点云/NeRF/3DGS/LiDAR-TPS（R6）",
+      "reason": "无纹理、无 LiDAR、7.85 GB 共享内存、4 SM；与'每帧 11 ms 实时拼接'不是一类系统"
+    },
+    {
+      "id": "L1",
+      "name": "学习式（LCR-OD/ChatStitch/SeamPainter/扩散补洞/PIS3R/Seamless-Through-Breaking）",
+      "reason": "生成式补洞凭空造内容，安全相关场景不可接受且不可回归；唯一可抄的是思路（低频统计融合）而非模型"
+    },
+    {
+      "id": "P6",
+      "name": "曝光 bracket / HDR",
+      "reason": "10 fps 下无 bracket 时间片；4 路同步采集本来就紧张"
+    },
+    {
+      "id": "P2",
+      "name": "梯度域 Poisson 低频补偿场（作为交付路线）",
+      "reason": "能表达（每相机 1/8-1/16 乘性场 +0.3 ms），但三次同族失败证明整片 2D 场欠定、被内容差污染；只保留 1 天诊断价值（缝迹 1D Dirichlet + 调和延拓，残差 p95 从 49 灰降到 <=6 灰才算光度场存在）"
+    },
+    {
+      "id": "M1",
+      "name": "接缝随帧动态选择 + 滞回（作为 B 的主解）",
+      "reason": "代价小(0.2-0.5 ms)但失败模式是'移动的撕裂'：缝挪 Δ 让背景跳 Δ·(视差梯度)，本场景背景视差 38-60 px；且最需要它的近场最不能动；有 M2 就不需要"
+    },
+    {
+      "id": "M4",
+      "name": "外参在线低频校正",
+      "reason": "非 A/B，长期部署才需要；G3 拟合的 h/R_wall 已是更好的低频几何先验"
+    }
+  ],
+  "open_uncertainties": [
+    "M3b 的具体定义我只能从 spec §3 与报告数值反推（k=带半宽−12），若真正的 M3b 不是'两窗口均值差'，则 §0.1 的推断要重算",
+    "'1.5 m 处 77 px' 与 f·B/Z 的矛盾需要编报告的人确认（是笔误还是用了不同的基线/焦距口径）",
+    "T_cw 的符号约定（相机位置 vs 世界->相机平移）未验证：两者模长都是 227 mm，方向差一个负号，会让 G3 整图翻转",
+    "G3 用代理面后 M3a 的改善幅度我给的 -15~-30% 置信度中等，取决于'缝上内容差里有多少是错位、多少是真实场景梯度'——这正是 E1 要回答的",
+    "P1 的 +2~3 ms 是按 kernel 结构估算的，未实测；guided filter 若换成双边滤波可能更贵",
+    "B 的 52.46 px 与 '3 m 处 50 px' 自洽，但 gap_frac 0.926(软ramp8) vs 0.778(N=32) 说明 B 是本次缝合工作引入/加剧的，这一点若成立，M3 的收益比 M2 更确定"
+  ]
+}

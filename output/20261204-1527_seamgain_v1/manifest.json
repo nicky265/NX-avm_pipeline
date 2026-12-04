@@ -1,0 +1,819 @@
+{
+  "calibration_src": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "calibration_src_run": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "checksums": {
+    "20261204-1527_seamgain_v1_panorama_seamlines_3072x768.png": "sha256:a62f10f1e1f592009f56006c70076e561faf3b12ced63a98c6bef074a37b0e3c",
+    "20261204-1527_seamgain_v1_seam0_pair1-0_strip4_450x768x4.png": "sha256:d1fd566997f78e0dde9e218b25edcbc418d43bb743162d0331e39ee53de04a00",
+    "20261204-1527_seamgain_v1_seam1_pair0-3_strip4_450x768x4.png": "sha256:74c015d295e81192dad70029e5b701ff955d56a0b6136cf1ec5bdffccc804e90",
+    "20261204-1527_seamgain_v1_seam2_pair3-2_strip4_450x768x4.png": "sha256:3f5320339b0c9f95eb893d7ba8e49f9e74dacd882a7dca52b03464a6956c8336",
+    "20261204-1527_seamgain_v1_seam3_pair2-1_strip4_450x768x4.png": "sha256:c6bf110f4f9bc75be02f303a02476e6404566be7178a4abf2e0eaa0641f031e6",
+    "20261204-1527_seamgain_v1_visuals.json": "sha256:8c46064a24918c895b07471b8ec9e9ef2711e59cea0e1e84a1afef8ad107875b",
+    "20261204-1527_seamgain_v1_zoom4x_doorframe_800x1200.png": "sha256:8097622f54f6851b878377b6424c58d3f980daac0181d16966115953c34bcb7c",
+    "20261204-1527_seamgain_v1_zoom4x_tissue_blackpsu_800x1200.png": "sha256:4a6eae01315edfc49e34db74a5007f22b0d13cce5b3ba64583c2c0b45c1e5fb5",
+    "20261204-1527_seamgain_v1_zoom4x_window_blinds_800x1200.png": "sha256:1e52b852d4087754e4950941b1fba9ee5812406d4d41fae8864fbf861c7496f4",
+    "README.md": "sha256:19ddb15e69c70f0789498070dae1e087166357b354b63884d89fdb81341c2f1f",
+    "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+    "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+    "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+    "camera_0/weight.bin": "sha256:e0b0e06555c5d20d4ad578b920477ef5e7619834ac0aa6c7ce952e1b1abc1317",
+    "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+    "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+    "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+    "camera_1/weight.bin": "sha256:163d35c06124b7a1189fe6f2a8d50e32a1032187a5d04f40b8124fa010edc23e",
+    "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+    "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+    "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+    "camera_2/weight.bin": "sha256:c050ee5bcd3d40f36ef3b6c83279a5238a282926d444268bd9ad10c4380ef0b8",
+    "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+    "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+    "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+    "camera_3/weight.bin": "sha256:e01c8a1e3bebe7bbcc479a1723ac7ca23fec8ee13203f899b110dc2ad6445840",
+    "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "metrics.json": "sha256:3249af1f1987813cae50c4e83a82f0620e99268226c20eb2c5f531fe6cbc529a",
+    "seam.json": "sha256:cf86b7e8a91f4f07a402fd4b9c4a43309a0779d401bacba7ec581127593f5252",
+    "seam_paths.npy": "sha256:1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0"
+  },
+  "comparison": {
+    "caveats": [
+      "M1/M1*/M2 active pixels depend on the variant weights; a hard seam shrinks the active set and is not directly comparable to soft ramps.",
+      "M3.onpath is measured on the rendered panorama at the run's own seam line/equal-weight locus; a 16 px feather spreads the step.",
+      "evaluator M4/M6 definitions are being revised by another agent; numbers here are the current output, evaluator untouched."
+    ],
+    "frame_set": {
+      "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+      "n": 1,
+      "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85"
+    },
+    "knife_proxy": {
+      "definition": "per-row |I(left camera, round(x)-1) - I(right camera, round(x)+1)| on gain-applied per-camera panoramas",
+      "pooled_4seams": {
+        "new_path": {
+          "gain": {
+            "max": 121.0,
+            "p50": 6.0,
+            "p95": 49.0,
+            "rows_gt30": 298
+          },
+          "nogain": {
+            "max": 124.0,
+            "p50": 5.0,
+            "p95": 52.0,
+            "rows_gt30": 371
+          }
+        },
+        "old_path_on_gain": {
+          "gain": {
+            "max": 141.0,
+            "p50": 8.0,
+            "p95": 46.44999999999982,
+            "rows_gt30": 270
+          },
+          "nogain": {
+            "max": 132.0,
+            "p50": 3.0,
+            "p95": 48.0,
+            "rows_gt30": 299
+          }
+        },
+        "x_eq_line": {
+          "gain": {
+            "max": 248.0,
+            "p50": 10.0,
+            "p95": 165.0,
+            "rows_gt30": 1048
+          },
+          "nogain": {
+            "max": 250.0,
+            "p50": 18.0,
+            "p95": 182.0,
+            "rows_gt30": 1181
+          }
+        }
+      }
+    },
+    "table_markdown": "| 指标 | geom_v1 | ramp6gain | ramp4gain | seamgain |\n|---|---|---|---|---|\n| M1.mean ↓ | 25.48 | 30.00 | 32.50 | 14.52 |\n| M1.p90 ↓ | 62.43 | 94.93 | 114.87 | 43.66 |\n| M1*.band ↓ | 4.1403 | 4.9377 | 3.5412 | 0.1773 |\n| M2.frac ↓ | 0.0782 | 0.0623 | 0.0432 | 0.0027 |\n| M2*.frac (weight-invariant) ↓ | 0.3111 | 0.3127 | 0.3127 | 0.3127 |\n| M3.onpath.step p50 (灰阶) ↓ | 1.10 | 1.13 | 1.23 | 1.08 |\n| M3.onpath.step p95 (灰阶) ↓ | 6.39 | 6.25 | 6.39 | 4.60 |\n| M3.onpath.rows>30 | 2 | 2 | 1 | 1 |\n| M3a.step p50 (%) | 7.97 | 8.17 | 9.11 | 14.79 |\n| M5.holes | 0 | 0 | 0 | 0 |\n| M6.psnr (dB) | 24.44 | 25.34 | 26.82 | 24.27 |\n| M6.ssim | 0.9474 | 0.9577 | 0.9691 | 0.9471 |",
+    "variants": [
+      "geom_v1",
+      "ramp6gain",
+      "ramp4gain",
+      "seamgain"
+    ]
+  },
+  "created": "2026-12-04T15:27:12+08:00",
+  "feather_N": 16,
+  "file_count": 35,
+  "gain": {
+    "applied_gain_bgr_linear": {
+      "0": [
+        0.9706492951984876,
+        0.9706492951984876,
+        0.9706492951984876
+      ],
+      "1": [
+        0.8142415731660166,
+        0.8505738901337191,
+        0.8697108745580492
+      ],
+      "2": [
+        1.0381718722198374,
+        1.0381718722198374,
+        1.0381718722198374
+      ],
+      "3": [
+        1.0293507048015125,
+        1.0293507048015125,
+        1.0293507048015125
+      ]
+    },
+    "closure_residual_bgr": [
+      0.05568981223608067,
+      0.05073091179896316,
+      0.07048220406800955
+    ],
+    "closure_residual_luma": 0.06379871757268253,
+    "gain_json_sha256": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "note": "calibrated product; applied multiplicatively by render.py; no value edited.",
+    "source_run": "/home/a1/hik-4/avm_pipeline/20261204-1512_gain_v1",
+    "values_changed": false
+  },
+  "gain_mode": "per_camera",
+  "geometry": {
+    "geometry_unchanged": true,
+    "lut_byte_identical_to_geom_v1": true,
+    "lut_sha256": {
+      "camera_0/lut.bin": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "camera_1/lut.bin": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "camera_2/lut.bin": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "camera_3/lut.bin": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    },
+    "lut_source_run": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+    "note": "lut.bin / intrinsics.yml / extrinsics.yml copied byte-for-byte from 20261204-1405_geom_v1; only weight.bin and gain.json are new."
+  },
+  "git_sha": "unknown",
+  "output_h": 768,
+  "output_w": 3072,
+  "project_root": "/home/a1/hik-4",
+  "ramp": 8.0,
+  "run_id": "20261204-1527_seamgain_v1",
+  "schema_version": 1,
+  "seam": {
+    "column_order_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "corridor_px": 96,
+    "feather_N": 16,
+    "knife_pooled": {
+      "new_path": {
+        "gain": {
+          "max": 121.0,
+          "p50": 6.0,
+          "p95": 49.0,
+          "rows_gt30": 298
+        },
+        "nogain": {
+          "max": 124.0,
+          "p50": 5.0,
+          "p95": 52.0,
+          "rows_gt30": 371
+        }
+      },
+      "old_path_on_gain": {
+        "gain": {
+          "max": 141.0,
+          "p50": 8.0,
+          "p95": 46.44999999999982,
+          "rows_gt30": 270
+        },
+        "nogain": {
+          "max": 132.0,
+          "p50": 3.0,
+          "p95": 48.0,
+          "rows_gt30": 299
+        }
+      },
+      "x_eq_line": {
+        "gain": {
+          "max": 248.0,
+          "p50": 10.0,
+          "p95": 165.0,
+          "rows_gt30": 1048
+        },
+        "nogain": {
+          "max": 250.0,
+          "p50": 18.0,
+          "p95": 182.0,
+          "rows_gt30": 1181
+        }
+      }
+    },
+    "knife_stats": {
+      "cut": {
+        "N": 16,
+        "max": 244.0,
+        "p50": 10.0,
+        "p95": 111.0,
+        "rows": 3072,
+        "rows_gt30": 853,
+        "rows_gt60": 494,
+        "seam_p95": [
+          71.0,
+          172.0,
+          49.0,
+          111.0
+        ]
+      },
+      "near": {
+        "N": 16,
+        "max": 121.0,
+        "p50": 6.0,
+        "p95": 49.0,
+        "rows": 3072,
+        "rows_gt30": 298,
+        "rows_gt60": 80,
+        "seam_p95": [
+          69.0,
+          54.0,
+          13.649999999999977,
+          40.59999999999991
+        ]
+      }
+    },
+    "mode": "dp_on_gain",
+    "seam_paths_sha256": "1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0",
+    "selected_variant": "c96_N16",
+    "selection_rule": "minimum pooled along-seam knife p95 (equals: minimum mean |path-x_eq|, then wider feather N)",
+    "trajectories": [
+      {
+        "knife_new": {
+          "gain": {
+            "max": 103.0,
+            "p50": 4.0,
+            "p95": 69.0,
+            "rows_gt30": 110
+          },
+          "nogain": {
+            "max": 113.0,
+            "p50": 9.0,
+            "p95": 77.0,
+            "rows_gt30": 137
+          },
+          "pair": [
+            1,
+            0
+          ],
+          "rows": 768
+        },
+        "knife_old": {
+          "gain": {
+            "max": 103.0,
+            "p50": 9.0,
+            "p95": 69.0,
+            "rows_gt30": 98
+          },
+          "nogain": {
+            "max": 113.0,
+            "p50": 4.0,
+            "p95": 77.64999999999998,
+            "rows_gt30": 120
+          },
+          "pair": [
+            1,
+            0
+          ],
+          "rows": 768
+        },
+        "new": {
+          "bottom": 1176.0,
+          "finite_rows": 768,
+          "max": 1176.0,
+          "mean_abs_offset": 17.577295303344727,
+          "mean_offset": -12.510188102722168,
+          "median": 1138.0,
+          "min": 1104.4444580078125,
+          "swing": 71.5555419921875,
+          "top": 1133.0
+        },
+        "old": {
+          "bottom": 1205.0,
+          "finite_rows": 768,
+          "max": 1206.0,
+          "mean_abs_offset": 30.18568992614746,
+          "mean_offset": 10.177311897277832,
+          "median": 1171.0,
+          "min": 1106.111083984375,
+          "swing": 99.888916015625,
+          "top": 1169.0
+        },
+        "onpath_new": {
+          "max": 12.0,
+          "p50": 1.0,
+          "p95": 5.0,
+          "rows": 768,
+          "rows_gt30": 0
+        },
+        "pair": [
+          1,
+          0
+        ],
+        "seam": 0,
+        "x_eq_bottom": 1161.527099609375,
+        "x_eq_top": 1144.97509765625
+      },
+      {
+        "knife_new": {
+          "gain": {
+            "max": 121.0,
+            "p50": 9.0,
+            "p95": 54.0,
+            "rows_gt30": 138
+          },
+          "nogain": {
+            "max": 124.0,
+            "p50": 8.0,
+            "p95": 53.0,
+            "rows_gt30": 136
+          },
+          "pair": [
+            0,
+            3
+          ],
+          "rows": 768
+        },
+        "knife_old": {
+          "gain": {
+            "max": 121.0,
+            "p50": 7.0,
+            "p95": 54.0,
+            "rows_gt30": 138
+          },
+          "nogain": {
+            "max": 124.0,
+            "p50": 7.0,
+            "p95": 53.0,
+            "rows_gt30": 136
+          },
+          "pair": [
+            0,
+            3
+          ],
+          "rows": 768
+        },
+        "new": {
+          "bottom": 1983.0,
+          "finite_rows": 768,
+          "max": 2024.0,
+          "mean_abs_offset": 57.217620849609375,
+          "mean_offset": 57.217620849609375,
+          "median": 1975.27783203125,
+          "min": 1943.0,
+          "swing": 81.0,
+          "top": 2022.0
+        },
+        "old": {
+          "bottom": 1983.0,
+          "finite_rows": 768,
+          "max": 2001.888916015625,
+          "mean_abs_offset": 45.69548034667969,
+          "mean_offset": 45.69548034667969,
+          "median": 1968.0,
+          "min": 1942.0,
+          "swing": 59.888916015625,
+          "top": 1964.0
+        },
+        "onpath_new": {
+          "max": 32.0,
+          "p50": 1.0,
+          "p95": 6.0,
+          "rows": 768,
+          "rows_gt30": 1
+        },
+        "pair": [
+          0,
+          3
+        ],
+        "seam": 1,
+        "x_eq_bottom": 1913.5623779296875,
+        "x_eq_top": 1930.8018798828125
+      },
+      {
+        "knife_new": {
+          "gain": {
+            "max": 40.0,
+            "p50": 2.0,
+            "p95": 13.649999999999977,
+            "rows_gt30": 7
+          },
+          "nogain": {
+            "max": 40.0,
+            "p50": 2.0,
+            "p95": 13.0,
+            "rows_gt30": 7
+          },
+          "pair": [
+            3,
+            2
+          ],
+          "rows": 768
+        },
+        "knife_old": {
+          "gain": {
+            "max": 40.0,
+            "p50": 2.0,
+            "p95": 13.649999999999977,
+            "rows_gt30": 7
+          },
+          "nogain": {
+            "max": 40.0,
+            "p50": 2.0,
+            "p95": 13.0,
+            "rows_gt30": 7
+          },
+          "pair": [
+            3,
+            2
+          ],
+          "rows": 768
+        },
+        "new": {
+          "bottom": 2676.0,
+          "finite_rows": 768,
+          "max": 2778.77783203125,
+          "mean_abs_offset": 31.174867630004883,
+          "mean_offset": 27.404577255249023,
+          "median": 2712.0,
+          "min": 2675.0,
+          "swing": 103.77783203125,
+          "top": 2714.0
+        },
+        "old": {
+          "bottom": 2685.0,
+          "finite_rows": 768,
+          "max": 2779.4443359375,
+          "mean_abs_offset": 29.905752182006836,
+          "mean_offset": 28.3550968170166,
+          "median": 2711.16650390625,
+          "min": 2681.0,
+          "swing": 98.4443359375,
+          "top": 2714.0
+        },
+        "onpath_new": {
+          "max": 8.0,
+          "p50": 1.0,
+          "p95": 3.0,
+          "rows": 768,
+          "rows_gt30": 0
+        },
+        "pair": [
+          3,
+          2
+        ],
+        "seam": 2,
+        "x_eq_bottom": 2688.093505859375,
+        "x_eq_top": 2689.2587890625
+      },
+      {
+        "knife_new": {
+          "gain": {
+            "max": 92.0,
+            "p50": 18.0,
+            "p95": 40.59999999999991,
+            "rows_gt30": 43
+          },
+          "nogain": {
+            "max": 112.0,
+            "p50": 0.0,
+            "p95": 57.94999999999993,
+            "rows_gt30": 91
+          },
+          "pair": [
+            2,
+            1
+          ],
+          "rows": 768
+        },
+        "knife_old": {
+          "gain": {
+            "max": 141.0,
+            "p50": 18.0,
+            "p95": 22.649999999999977,
+            "rows_gt30": 27
+          },
+          "nogain": {
+            "max": 132.0,
+            "p50": 0.0,
+            "p95": 28.0,
+            "rows_gt30": 36
+          },
+          "pair": [
+            2,
+            1
+          ],
+          "rows": 768
+        },
+        "new": {
+          "bottom": 451.0,
+          "finite_rows": 768,
+          "max": 458.0,
+          "mean_abs_offset": 51.22255325317383,
+          "mean_offset": 51.22255325317383,
+          "median": 436.611083984375,
+          "min": 415.0,
+          "swing": 43.0,
+          "top": 416.0
+        },
+        "old": {
+          "bottom": 463.0,
+          "finite_rows": 768,
+          "max": 478.8888854980469,
+          "mean_abs_offset": 78.2707290649414,
+          "mean_offset": 78.2707290649414,
+          "median": 461.0,
+          "min": 447.0,
+          "swing": 31.888885498046875,
+          "top": 465.0
+        },
+        "onpath_new": {
+          "max": 13.0,
+          "p50": 1.0,
+          "p95": 4.0,
+          "rows": 768,
+          "rows_gt30": 0
+        },
+        "pair": [
+          2,
+          1
+        ],
+        "seam": 3,
+        "x_eq_bottom": 384.927734375,
+        "x_eq_top": 382.9448547363281
+      }
+    ],
+    "variant_ranking": [
+      {
+        "cut_p95": 111.0,
+        "excluded_rows": 0,
+        "max": 121.0,
+        "mean_abs_dev_px": 39.298084175145135,
+        "name": "c96_N16",
+        "near_p95": 49.0,
+        "rows_gt30": 298
+      },
+      {
+        "cut_p95": 93.0,
+        "excluded_rows": 0,
+        "max": 121.0,
+        "mean_abs_dev_px": 39.298084175145135,
+        "name": "c96_N8",
+        "near_p95": 49.0,
+        "rows_gt30": 298
+      },
+      {
+        "cut_p95": 110.0,
+        "excluded_rows": 0,
+        "max": 121.0,
+        "mean_abs_dev_px": 42.17021521153269,
+        "name": "c128_N16",
+        "near_p95": 51.0,
+        "rows_gt30": 361
+      },
+      {
+        "cut_p95": 93.0,
+        "excluded_rows": 0,
+        "max": 121.0,
+        "mean_abs_dev_px": 42.17021521153269,
+        "name": "c128_N8",
+        "near_p95": 51.0,
+        "rows_gt30": 361
+      }
+    ]
+  },
+  "seam_mode": "dp",
+  "seam_mode_note": "dp seam re-solved on the gain-applied photometric domain",
+  "tech": "seamgain",
+  "verification": {
+    "lut_bin_sha256": {
+      "camera_0": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "camera_1": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "camera_2": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "camera_3": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    },
+    "lut_byte_identical_to_geom_v1": true,
+    "pack_verify_manifest": "ok",
+    "weights": {
+      "assertions": {
+        "holes": 0,
+        "map_invalid_where_weight_positive": 0,
+        "max_abs_sum_error": 0.0,
+        "negative_pixels": 0,
+        "sum_max": 1.0,
+        "sum_min": 1.0,
+        "weight_gt_one_pixels": 0,
+        "weight_sha256": [
+          "sha256:398b178cb6be660aeaa26e52c403b9b04a47f85fd46f526bdb651bd472f60134",
+          "sha256:f6d40c758a94667c0a5e441feb54c92f20bfb0c2fa4e7787ff20b3d7a9ec27c8",
+          "sha256:2ebf1720f23a8b46501c03cb77bdc0f6e3c3cee4d5816b28f40a47934f26b8fb",
+          "sha256:2a51e4d968f004c6fd68acd34d661d130b14570dd848dfe8786279e2f0876207"
+        ],
+        "zero_coverage_pixels": 0
+      },
+      "diagnostics": {
+        "non_adjacent_pair_pixels": 0,
+        "pair_pixels": {
+          "0": 534050,
+          "1": 554921,
+          "2": 548820,
+          "3": 538179
+        },
+        "path_rows_missing": 0,
+        "pixels_many": 161056,
+        "pixels_one": 22270,
+        "pixels_two": 2175970,
+        "pixels_zero": 0,
+        "seam_replaced_pixels": 0,
+        "soft_rows_missing_path": 0,
+        "sum_error_pixels": 0,
+        "uncovered_pixels": 0,
+        "zero_camera_pixels": 0
+      },
+      "feather_N": 16,
+      "scheme": "dp seam feather on ramp8 soft base"
+    }
+  },
+  "version": 1,
+  "visuals": {
+    "files": [
+      {
+        "crop_x0": 913,
+        "file": "20261204-1527_seamgain_v1_seam0_pair1-0_strip4_450x768x4.png",
+        "kind": "strip4",
+        "pair": [
+          1,
+          0
+        ],
+        "seam": 0,
+        "size": [
+          1800,
+          768
+        ]
+      },
+      {
+        "crop_x0": 1750,
+        "file": "20261204-1527_seamgain_v1_seam1_pair0-3_strip4_450x768x4.png",
+        "kind": "strip4",
+        "pair": [
+          0,
+          3
+        ],
+        "seam": 1,
+        "size": [
+          1800,
+          768
+        ]
+      },
+      {
+        "crop_x0": 2487,
+        "file": "20261204-1527_seamgain_v1_seam2_pair3-2_strip4_450x768x4.png",
+        "kind": "strip4",
+        "pair": [
+          3,
+          2
+        ],
+        "seam": 2,
+        "size": [
+          1800,
+          768
+        ]
+      },
+      {
+        "crop_x0": 212,
+        "file": "20261204-1527_seamgain_v1_seam3_pair2-1_strip4_450x768x4.png",
+        "kind": "strip4",
+        "pair": [
+          2,
+          1
+        ],
+        "seam": 3,
+        "size": [
+          1800,
+          768
+        ]
+      },
+      {
+        "crop": [
+          350,
+          140,
+          200,
+          300
+        ],
+        "file": "20261204-1527_seamgain_v1_zoom4x_doorframe_800x1200.png",
+        "kind": "zoom4x",
+        "size": [
+          1600,
+          1200
+        ]
+      },
+      {
+        "crop": [
+          1840,
+          250,
+          200,
+          300
+        ],
+        "file": "20261204-1527_seamgain_v1_zoom4x_window_blinds_800x1200.png",
+        "kind": "zoom4x",
+        "size": [
+          1600,
+          1200
+        ]
+      },
+      {
+        "crop": [
+          1040,
+          330,
+          200,
+          300
+        ],
+        "file": "20261204-1527_seamgain_v1_zoom4x_tissue_blackpsu_800x1200.png",
+        "kind": "zoom4x",
+        "size": [
+          1600,
+          1200
+        ]
+      },
+      {
+        "file": "20261204-1527_seamgain_v1_panorama_seamlines_3072x768.png",
+        "kind": "panorama_seamlines",
+        "size": [
+          3072,
+          768
+        ]
+      }
+    ],
+    "run_id": "20261204-1527_seamgain_v1",
+    "seam_paths_medians": [
+      1138,
+      1975,
+      2712,
+      437
+    ],
+    "selected_variant": "c96_N16"
+  },
+  "weights": {
+    "assertions": {
+      "holes": 0,
+      "map_invalid_where_weight_positive": 0,
+      "max_abs_sum_error": 0.0,
+      "negative_pixels": 0,
+      "sum_max": 1.0,
+      "sum_min": 1.0,
+      "weight_gt_one_pixels": 0,
+      "weight_sha256": [
+        "sha256:398b178cb6be660aeaa26e52c403b9b04a47f85fd46f526bdb651bd472f60134",
+        "sha256:f6d40c758a94667c0a5e441feb54c92f20bfb0c2fa4e7787ff20b3d7a9ec27c8",
+        "sha256:2ebf1720f23a8b46501c03cb77bdc0f6e3c3cee4d5816b28f40a47934f26b8fb",
+        "sha256:2a51e4d968f004c6fd68acd34d661d130b14570dd848dfe8786279e2f0876207"
+      ],
+      "zero_coverage_pixels": 0
+    },
+    "diagnostics": {
+      "non_adjacent_pair_pixels": 0,
+      "pair_pixels": {
+        "0": 534050,
+        "1": 554921,
+        "2": 548820,
+        "3": 538179
+      },
+      "path_rows_missing": 0,
+      "pixels_many": 161056,
+      "pixels_one": 22270,
+      "pixels_two": 2175970,
+      "pixels_zero": 0,
+      "seam_replaced_pixels": 0,
+      "soft_rows_missing_path": 0,
+      "sum_error_pixels": 0,
+      "uncovered_pixels": 0,
+      "zero_camera_pixels": 0
+    },
+    "feather_N": 16,
+    "scheme": "dp seam feather on ramp8 soft base"
+  }
+}

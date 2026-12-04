@@ -1,0 +1,6 @@
+run,seam_pair,seam_x_p50,gap_frac,gap_frac_median,gap_frac_frame_min,coverage_median,inband_M1,inband_M1_median,split_px,split_px_measured,cover_frac,depth_mm,frames,vs_geom_v1,gap_verdict,ghost_verdict,flag
+base_v1,2-1,383.9,0.9593,0.4351,0.2229,0.1266,64.2387,54.2298,52.46,52.00,0.1266,3000,20,worse,worse,worse,
+geom_v1_ramp8,2-1,383.9,0.9240,0.4443,0.3999,0.1275,56.7360,54.9123,52.46,52.00,0.1275,3000,20,,,,
+seam_v1,2-1,461.0,0.7773,0.4969,0.3981,0.1303,9.5658,3.8674,52.46,52.00,0.1303,3000,20,improved,better,better,
+seamgain_v1,2-1,436.6,0.7842,0.4594,0.4007,0.1323,3.8982,3.1936,52.46,52.50,0.1323,3000,20,improved,better,better,
+seamgain32_v1,2-1,436.6,0.7842,0.4594,0.4007,0.1323,12.8800,7.3879,52.46,52.50,0.1323,3000,20,improved,better,better,

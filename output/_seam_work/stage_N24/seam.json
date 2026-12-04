@@ -1,0 +1,301 @@
+{
+  "column_order": {
+    "pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "source": "metrics.compute_seams cyclic panorama order (starts at cam0); matches the evaluator's seam_paths handling"
+  },
+  "created": "2026-12-04T14:58:00+0800",
+  "diagnostics": {
+    "path_validity_check": {
+      "checked_rows": 3072,
+      "detail": {
+        "0": {
+          "checked": 768,
+          "invalid": 0
+        },
+        "1": {
+          "checked": 768,
+          "invalid": 0
+        },
+        "2": {
+          "checked": 768,
+          "invalid": 0
+        },
+        "3": {
+          "checked": 768,
+          "invalid": 0
+        }
+      },
+      "invalid_rows": 0
+    },
+    "paths": [
+      {
+        "band_pixels": 183463,
+        "band_rows": 768,
+        "band_valid_pixels": 183463,
+        "corridor_hits": 0,
+        "endpoints": [
+          1963.9999999999998,
+          1982.9999999999995,
+          1968.0000000000002
+        ],
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "fallback_run_rows": 0,
+        "finite_rows": 768,
+        "hi_h": [],
+        "lo_h": [],
+        "mean_abs_dev_px": 45.69548066457107,
+        "missing_rows": 0,
+        "narrow_rows": 0,
+        "pair": [
+          0,
+          3
+        ],
+        "path_max": 2001.8888888888885,
+        "path_median": 1968.0000000000002,
+        "path_min": 1942.0000000000002,
+        "paths": [],
+        "rows_with_inset_run": 0,
+        "swing_px": 59.88888888888823,
+        "x_eq_endpoints": [
+          1930.8018798828125,
+          1913.5623779296875
+        ],
+        "x_eq_max": 1930.8018798828125,
+        "x_eq_min": 1913.5623779296875
+      },
+      {
+        "band_pixels": 184257,
+        "band_rows": 768,
+        "band_valid_pixels": 184257,
+        "corridor_hits": 0,
+        "endpoints": [
+          2714.0000000000005,
+          2685.0,
+          2711.1666666666665
+        ],
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "fallback_run_rows": 0,
+        "finite_rows": 768,
+        "hi_h": [],
+        "lo_h": [],
+        "mean_abs_dev_px": 29.905753524215005,
+        "missing_rows": 0,
+        "narrow_rows": 0,
+        "pair": [
+          3,
+          2
+        ],
+        "path_max": 2779.4444444444443,
+        "path_median": 2711.1666666666665,
+        "path_min": 2680.9999999999995,
+        "paths": [],
+        "rows_with_inset_run": 0,
+        "swing_px": 98.4444444444448,
+        "x_eq_endpoints": [
+          2689.2587890625,
+          2688.093505859375
+        ],
+        "x_eq_max": 2689.2587890625,
+        "x_eq_min": 2688.093505859375
+      },
+      {
+        "band_pixels": 183391,
+        "band_rows": 768,
+        "band_valid_pixels": 183391,
+        "corridor_hits": 2,
+        "endpoints": [
+          465.00000000000006,
+          463.00000000000006,
+          461.0
+        ],
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "fallback_run_rows": 0,
+        "finite_rows": 768,
+        "hi_h": [],
+        "lo_h": [],
+        "mean_abs_dev_px": 78.2707317670186,
+        "missing_rows": 0,
+        "narrow_rows": 0,
+        "pair": [
+          2,
+          1
+        ],
+        "path_max": 478.8888888888889,
+        "path_median": 461.0,
+        "path_min": 447.00000000000006,
+        "paths": [],
+        "rows_with_inset_run": 0,
+        "swing_px": 31.888888888888857,
+        "x_eq_endpoints": [
+          382.9448547363281,
+          384.927734375
+        ],
+        "x_eq_max": 384.927734375,
+        "x_eq_min": 382.9448547363281
+      },
+      {
+        "band_pixels": 183944,
+        "band_rows": 768,
+        "band_valid_pixels": 183944,
+        "corridor_hits": 0,
+        "endpoints": [
+          1169.0,
+          1205.0,
+          1171.0
+        ],
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "fallback_run_rows": 0,
+        "finite_rows": 768,
+        "hi_h": [],
+        "lo_h": [],
+        "mean_abs_dev_px": 30.185688513296622,
+        "missing_rows": 0,
+        "narrow_rows": 0,
+        "pair": [
+          1,
+          0
+        ],
+        "path_max": 1206.0,
+        "path_median": 1171.0,
+        "path_min": 1106.111111111111,
+        "paths": [],
+        "rows_with_inset_run": 0,
+        "swing_px": 99.88888888888891,
+        "x_eq_endpoints": [
+          1144.97509765625,
+          1161.527099609375
+        ],
+        "x_eq_max": 1161.527099609375,
+        "x_eq_min": 1144.97509765625
+      }
+    ],
+    "weights": {
+      "non_adjacent_pair_pixels": 0,
+      "pair_pixels": {
+        "0": 534050,
+        "1": 554921,
+        "2": 548820,
+        "3": 538179
+      },
+      "path_rows_missing": 0,
+      "pixels_many": 161056,
+      "pixels_one": 22270,
+      "pixels_two": 2175970,
+      "pixels_zero": 0,
+      "seam_replaced_pixels": 0,
+      "soft_rows_missing_path": 0,
+      "sum_error_pixels": 0,
+      "uncovered_pixels": 0,
+      "zero_camera_pixels": 0
+    }
+  },
+  "dp": {
+    "band_w_min": 0.05,
+    "corridor_px": 96,
+    "disparity_block_px": 16,
+    "kappa": 0.05,
+    "lambda": 0.05,
+    "path_source": "strict-valid DP; fold-back and map-invalid columns removed",
+    "sigma_d_px": 24.0,
+    "weights": [
+      0.4,
+      0.4,
+      0.2
+    ]
+  },
+  "feather_px": 24,
+  "out_height": 768,
+  "out_width": 3072,
+  "seams": [
+    {
+      "camera_a_side": "lower x (left)",
+      "excluded_pixels": 0,
+      "excluded_rows": 0,
+      "pair": [
+        0,
+        3
+      ],
+      "path_max": 2001.8888888888885,
+      "path_median": 1968.0000000000002,
+      "path_min": 1942.0000000000002,
+      "path_npy": "seam_paths.npy",
+      "path_row": 0,
+      "swing_px": 59.88888888888823,
+      "x_eq_bottom": 1913.5623779296875,
+      "x_eq_top": 1930.8018798828125
+    },
+    {
+      "camera_a_side": "lower x (left)",
+      "excluded_pixels": 0,
+      "excluded_rows": 0,
+      "pair": [
+        3,
+        2
+      ],
+      "path_max": 2779.4444444444443,
+      "path_median": 2711.1666666666665,
+      "path_min": 2680.9999999999995,
+      "path_npy": "seam_paths.npy",
+      "path_row": 1,
+      "swing_px": 98.4444444444448,
+      "x_eq_bottom": 2688.093505859375,
+      "x_eq_top": 2689.2587890625
+    },
+    {
+      "camera_a_side": "lower x (left)",
+      "excluded_pixels": 0,
+      "excluded_rows": 0,
+      "pair": [
+        2,
+        1
+      ],
+      "path_max": 478.8888888888889,
+      "path_median": 461.0,
+      "path_min": 447.00000000000006,
+      "path_npy": "seam_paths.npy",
+      "path_row": 2,
+      "swing_px": 31.888888888888857,
+      "x_eq_bottom": 384.927734375,
+      "x_eq_top": 382.9448547363281
+    },
+    {
+      "camera_a_side": "lower x (left)",
+      "excluded_pixels": 0,
+      "excluded_rows": 0,
+      "pair": [
+        1,
+        0
+      ],
+      "path_max": 1206.0,
+      "path_median": 1171.0,
+      "path_min": 1106.111111111111,
+      "path_npy": "seam_paths.npy",
+      "path_row": 3,
+      "swing_px": 99.88888888888891,
+      "x_eq_bottom": 1161.527099609375,
+      "x_eq_top": 1144.97509765625
+    }
+  ],
+  "version": 1
+}

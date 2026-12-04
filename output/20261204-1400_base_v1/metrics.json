@@ -1,0 +1,223 @@
+{
+ "run_id": "20261204-1400_base_v1",
+ "technique": "base",
+ "description": "现状基线：σ=35° 高斯融合 + 无光度补偿；同一批帧再跑 ramp8 权重做对照",
+ "created_at": "2026-12-04T14:00:00+08:00",
+ "generated_by": "runtime-scout (recon), 2026-12-04 13:59–14:14",
+ "inputs": {
+  "frames_full_sensor": "hik-quad_gpu/data/replay/fullres_frames/cam{0..3}.png (3072x2048, 8-bit RGB)",
+  "frames_crop": {
+   "x0": 616,
+   "y0": 104,
+   "w": 1840,
+   "h": 1840,
+   "note": "live camera ROI (config/live-1840-stitch-3072x768.json)"
+  },
+  "frames_cropped_dir": "/tmp/base1840 (regenerable, md5 cam0..3 = 73ef6b6144826af09963ae10ae502380, 3dccf66659a1ccb880ecc487a27c4ce2, 49c8716681c244e67a31c402510a5990, d8cbbceabcad7bc1f52c9a30b0c4528b)",
+  "calibration_sigma35": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+  "calibration_ramp8": "/home/a1/hik-4/Calibration/2027-12-4_1_1840_ramp8",
+  "lut_bin_sha256": {
+   "2027-12-4_1_1840/camera_0": "6b78c3538c49c223c45cf73e8ecdb82727b8b009f6132f64e2437707e52081cb",
+   "camera_1": "9b7ddae06ce9c68462349129db459c0e0fd87f704c0df9aa1c618e7ae2c48395",
+   "camera_2": "c64101c807084d46ab1a994a9262d2bc9c45ecbed40d6dcc586255ba00e5d9b8",
+   "camera_3": "1898a8c83b0a375cbfbc10031a4cfe14c051cf924d32b32c4fe324519c24d377"
+  },
+  "weight_bin_sha256_sigma35": {
+   "camera_0": "b3b21d2e0ab422e4836e1ab5f3c740cda7f2ac624235f1bd1935bd956d707a51",
+   "camera_1": "3b3a10bad84704e276317f56c1ffc163d9c307c9ec53c16b8f21fd8303b91172",
+   "camera_2": "31af80931a4c4fc6682aa6539181f5d901743713cab0ba0c98a2ccc86a784327",
+   "camera_3": "8c538daab5d3386dcedff9a7b8673e622baa12bacd52d6bfa364673995c4e692"
+  },
+  "weight_bin_sha256_ramp8": {
+   "camera_0": "eea46644b50da18457b7200219b848989e6acea80a0c99649c73064cc7312138",
+   "camera_1": "b167f2c8eef0213432a2f0f3c5bc40bf56614398f6aafbec02df43c410a5aa39",
+   "camera_2": "248c9b6effc967deb2a90c7548981ed6be2e8713120252f49034e49d9692d289",
+   "camera_3": "4e4e1fa37fb72886e5ec79fea93c0fee86f568021f127fe831804fc82dafc6fa"
+  },
+  "note": "本次交付的 pano_sigma35/pano_ramp8 用的是 fullres_frames 裁 616 ROI 的同一批静帧（曝光偏暗）；*_audit1840 是另一批更亮的原生 1840 静帧（data/audit-1840），仅作诊断，不做 A/B 基准"
+ },
+ "commands": {
+  "sigma35": "cd /home/a1/hik-4/hik-quad_gpu && ./build-09-a/hik_quad_stitch --config config/default.json --calib /home/a1/hik-4/Calibration/2027-12-4_1_1840 --input /tmp/base1840 --out /home/a1/hik-4/avm_pipeline/output/20261204-1400_base_v1/20261204-1400_base_v1_pano_sigma35.png",
+  "ramp8": "cd /home/a1/hik-4/hik-quad_gpu && ./build-09-a/hik_quad_stitch --config config/default.json --calib /home/a1/hik-4/Calibration/2027-12-4_1_1840_ramp8 --input /tmp/base1840 --out /home/a1/hik-4/avm_pipeline/output/20261204-1400_base_v1/20261204-1400_base_v1_pano_ramp8.png"
+ },
+ "output_size": [
+  3072,
+  768,
+  3
+ ],
+ "timings_ms": {
+  "offline_cpu_sigma35": {
+   "quiet_n": 5,
+   "values": [
+    135.701,
+    84.8511,
+    72.4822,
+    51.5426,
+    65.054
+   ],
+   "median": 72.48,
+   "note": "第 1 次含冷启动；安静时段"
+  },
+  "offline_cpu_ramp8": {
+   "quiet_n": 3,
+   "values": [
+    50.0673,
+    48.2921,
+    59.7851
+   ],
+   "median": 50.07
+  },
+  "offline_cpu_sigma35_under_load": {
+   "n": 7,
+   "values": [
+    106.491,
+    108.662,
+    145.535,
+    110.008,
+    171.347,
+    117.653,
+    134.824
+   ],
+   "median": 117.653,
+   "note": "其它 agent 并发编译时"
+  },
+  "offline_process_real_s": 0.9,
+  "gpu_live_stitch_3072x768_2cam": {
+   "p50": 12.678,
+   "p95": 17.876,
+   "max": 21.946,
+   "n": 82
+  },
+  "gpu_live_stitch_3072x768_3cam": {
+   "p50": 13.978,
+   "p95": 16.456,
+   "max": 23.169,
+   "n": 81
+  },
+  "gpu_replay_stitch_3072x768_4cam": {
+   "p50": 19.215,
+   "p95": 38.466,
+   "p99": 64.937,
+   "max": 64.937,
+   "n": 36,
+   "note": "replay videos 模式，skew=0；fps=7.18 受 MJPG 解码限制，GPU load 60.6%"
+  }
+ },
+ "weights": {
+  "sigma35": {
+   "sum_w_min": 1.0,
+   "sum_w_max": 1.0,
+   "sum_off_gt_1e_4": 0,
+   "mean_cams_per_px": 1.9,
+   "ge2_cams_pct": 90.13,
+   "two_image_band_ge025_pct": 50.0,
+   "per_cam_coverage_pct": [
+    47.3,
+    47.1,
+    47.9,
+    47.8
+   ]
+  },
+  "ramp8": {
+   "sum_w_min": 1.0,
+   "sum_w_max": 1.0,
+   "sum_off_gt_1e_4": 0,
+   "mean_cams_per_px": 1.72,
+   "ge2_cams_pct": 71.92,
+   "two_image_band_ge025_pct": 11.08,
+   "per_cam_coverage_pct": [
+    43.1,
+    43.0,
+    43.1,
+    43.1
+   ]
+  },
+  "uncovered_pixels": 0,
+  "panorama_camera_order_left_to_right": [
+   2,
+   1,
+   0,
+   3
+  ]
+ },
+ "seams": {
+  "dominant_camera_transitions_x": [
+   383,
+   1153,
+   1922,
+   2688
+  ],
+  "brightness_step_pct_sigma35": {
+   "383": 3.0,
+   "1153": 0.6,
+   "1922": 0.1,
+   "2688": 0.1
+  },
+  "brightness_step_pct_ramp8": {
+   "383": 2.0,
+   "1153": -0.0,
+   "1922": 4.6,
+   "2688": 0.3
+  },
+  "note": "x=1922 的 4.6% 台阶只在窄权重下出现，σ35 被宽混合抹平"
+ },
+ "photometry": {
+  "overlap_ratios_pano_adjacent": {
+   "cam2_over_cam1": 0.962,
+   "cam1_over_cam0": 0.834,
+   "cam0_over_cam3": 1.201,
+   "cam3_over_cam2": 1.026
+  },
+  "strong_zone_mean_gray": [
+   112.9,
+   137.4,
+   62.1,
+   57.8
+  ],
+  "note": "cam0 比 cam1 暗 ~20%（与旧报告 k(0->1)=1.240 方向一致）；每相机增益尚未实现"
+ },
+ "quality_diff": {
+  "sigma35_vs_ramp8_max_abs": 231,
+  "mean_abs": 20.69,
+  "pct_px_gt_10": 53.33
+ },
+ "camera_probe_20261204_14h": {
+  "usb": "4x 2bdf:0001 on Bus 002 (10 Gbps root -> 5 Gbps hub), device nodes crw-rw-rw- + plugdev ACL, no sudo needed",
+  "still_capture_4cam_1840x1840": "OK, frameset skew 38.2 ms, means 43.4/55.0/41.6/35.8",
+  "live_4cam_20fps": "FAIL — incomplete frames (transport 842516/875284/1006356/3234580 of 3385600), health_storm, pairs_failed, soft reconnect",
+  "live_2cam_20fps": "OK, 82 frames, pairs_ok 81",
+  "live_3cam_20fps": "OK, 81 frames, 19.87 fps, incomplete 1/81",
+  "live_4cam_10fps": "capture OK (42 frames each) but skew > 50 ms -> pairs_failed 41",
+  "verdict": "相机与 SDK 可用；4x1840x1840@20fps 在当前 USB 拓扑/负载下处于带宽与调度临界。建议重新枚举 USB 后复测，或降 fps / 调 usb_transfer_ways / 拆控制器"
+ },
+ "outputs": {
+  "20261204-1400_base_v1_diff_sigma35_vs_ramp8.png": {
+   "sha256": "3a1442ee3d94c3a5be5f29ffb2b2e5bca83b995919dc64cf2f454c427bc2177b",
+   "bytes": 3640012
+  },
+  "20261204-1400_base_v1_pano_ramp8.png": {
+   "sha256": "97287f8a9021a6ffce4aa4fa34bb29b37774a367feac59171545e2e6a922c06e",
+   "bytes": 1079261
+  },
+  "20261204-1400_base_v1_pano_ramp8_audit1840.png": {
+   "sha256": "15c21b9b7dc0a7c076052296c8928e4d7137530052a08b529a0f2f7ca7b30bb9",
+   "bytes": 3219905
+  },
+  "20261204-1400_base_v1_pano_sigma35.png": {
+   "sha256": "b428fbd0dd3235cab53caa09e0ffa741246d6576feed1035fb5c27985c97e53a",
+   "bytes": 1201398
+  },
+  "20261204-1400_base_v1_pano_sigma35_audit1840.png": {
+   "sha256": "2fbe9bbedcf308fef8b543870ac892b4d72ebe5013048560b41f689acf051afc",
+   "bytes": 3106661
+  },
+  "20261204-1400_base_v1_seams_sigma35.png": {
+   "sha256": "c6cbefa682474ed7823aa4b7e921848bae1d812d0ea49e1f62d7b72a05522d07",
+   "bytes": 1255484
+  }
+ },
+ "deliverable_panos": {
+  "sigma35": "/home/a1/hik-4/avm_pipeline/output/20261204-1400_base_v1/20261204-1400_base_v1_pano_sigma35.png",
+  "ramp8": "/home/a1/hik-4/avm_pipeline/output/20261204-1400_base_v1/20261204-1400_base_v1_pano_ramp8.png"
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "run_id": "20261204-1740_motionab_v1",
+  "tech": "motionab",
+  "version": 1,
+  "created": "2026-12-04T17:35+08:00",
+  "purpose": "实拍运动 A/B：旧 LUT(σ35, Calibration/2027-12-4_1_1840) vs 新管线(20261204-1725_seamgain32_v1 = 几何v1+增益+DP接缝 N=32)",
+  "inputs": {
+    "capture": "avm_pipeline/data/20261204-1730_motion_v1 (900 frames @10fps, ROI 616,104, 20ms/18dB, BayerRG8)",
+    "A_calibration": "Calibration/2027-12-4_1_1840",
+    "B_run": "avm_pipeline/output/20261204-1725_seamgain32_v1",
+    "frames_used": "source frames 77..573 (497 frames)"
+  },
+  "method": "两个版本各自由运行时 hik_quad_stitch 逐帧渲染；B 的输入帧先用与运行时同构的 3x256 sRGB 增益 LUT (gain_bgr_linear) 预乘（hik_quad_stitch 不读 gain.json）。拼接后的两路再上下叠成 3072x1536，另出 3072x384 半高带。",
+  "capture_stats": {
+    "frames": 900,
+    "fps": 10,
+    "skew_ms": {
+      "p50": 4.29,
+      "p90": 8.47,
+      "p99": 12.51,
+      "max": 24.83
+    },
+    "brightness_mean": [
+      52.0,
+      54.8,
+      52.4,
+      52.0
+    ],
+    "motion_segments_frames": [
+      [
+        77,
+        267
+      ],
+      [
+        343,
+        492
+      ],
+      [
+        573,
+        573
+      ]
+    ]
+  },
+  "checksums": {
+    "20261204-1740_motionab_v1_AB_3072x1536_10fps.mp4": "sha256:c8070c9d5919521c25a676cc72c108d4bd2e27eff0b5a8809601369d04cde3a3",
+    "20261204-1740_motionab_v1_AB_3072x384_10fps_halfheight.mp4": "sha256:99000202f5d98866b3323b793661d88619e73e10bfdf47c89a5f1114100c6471",
+    "20261204-1740_motionab_v1_f0077_AB_3072x1536.png": "sha256:64deb3b331951dc1616da558f1e96537f69c6793ff98faa571e5f88b895dc7e1",
+    "20261204-1740_motionab_v1_f0117_AB_3072x1536.png": "sha256:1136d4b9e5b1a8f9a3c34184c28bc8d96cba9db9bc4740092ec8b73506edf704",
+    "20261204-1740_motionab_v1_f0177_AB_3072x1536.png": "sha256:5841a76ce813ae448c7d0a7aa11e53209249bbf2fb6d4f93f5b1b5ca11cb6ec6",
+    "20261204-1740_motionab_v1_f0237_AB_3072x1536.png": "sha256:221dc2a62d70f9666f0bc6daa7c0fbbf1e689b4ae4f43c2efbca69411f2bc9ca",
+    "20261204-1740_motionab_v1_f0297_AB_3072x1536.png": "sha256:3a8add0b8a56ca3c186dbca505dba4e1f2597bd4bb8c2a0794814ca3087beebf",
+    "20261204-1740_motionab_v1_f0357_AB_3072x1536.png": "sha256:5a34a8151edde448a6a784364afde1f18a3e0137b7deb77c93940e10ff275be7",
+    "20261204-1740_motionab_v1_f0417_AB_3072x1536.png": "sha256:26e3b13a53283c1d23edbab7db834175bb23e1832030276e7b49a08ecabada65",
+    "20261204-1740_motionab_v1_f0417_crops_2x.png": "sha256:f91ec816cb15269c946f4acdfcfddc64319a8c95e314f0bc1448a63dac14e77a"
+  }
+}

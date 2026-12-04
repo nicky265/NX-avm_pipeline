@@ -1,0 +1,2 @@
+*******XOpenDisplay Fail ******* 
+FREERUN max: frames=136 in 4.03s fps=33.744 tick_interval_ms p50=29.781 p95=29.781 min=29.781 max=29.781 (assume 1e8 ticks/s)

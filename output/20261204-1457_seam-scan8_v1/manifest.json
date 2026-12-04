@@ -1,0 +1,179 @@
+{
+  "calibration_src": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+  "checksums": {
+    "README.md": "sha256:17100d5b27a62f9049c527d7c931e5b959a91d94fd798d97766ad7f6a2fc4f46",
+    "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+    "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+    "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+    "camera_0/weight.bin": "sha256:0bf647d4c5de9a9b0fc530e16e4c69f7c91b3b72e68569a0d3cef569d6d8d8c3",
+    "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+    "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+    "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+    "camera_1/weight.bin": "sha256:50a969f92448be22e2055c95cab134601a9b0a4898b54ca76dcf7973728e8417",
+    "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+    "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+    "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+    "camera_2/weight.bin": "sha256:30f69e40cd026019918b2dc6dc2750f146f80d656982a845c9cea4f6e1fe89ce",
+    "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+    "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+    "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+    "camera_3/weight.bin": "sha256:97eb7435437736ad4f47fe65ce56c17d615e43120d3b7e72cd5bbac9f671cee1",
+    "seam.json": "sha256:4f58a1b13a082e2b317ecc2ca09bcb6001b61a0c3cd8ba5dd274d95eaf0787f8",
+    "seam_paths.npy": "sha256:47a7fd70b6d6800b1b6099b9d3860185e070fb51909187fc188198c38e04fee8"
+  },
+  "created": "2026-12-04T14:57:47+08:00",
+  "feather_N": 8,
+  "file_count": 20,
+  "gain_mode": "none",
+  "geometry": {
+    "geometry_unchanged": true,
+    "lut_sha256": {
+      "camera_0/lut.bin": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "camera_1/lut.bin": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "camera_2/lut.bin": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "camera_3/lut.bin": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    },
+    "lut_source_run": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+    "note": "lut.bin copied byte-for-byte from the geom_v1 run; only weight.bin was regenerated."
+  },
+  "git_sha": "unknown",
+  "output_h": 768,
+  "output_w": 3072,
+  "project_root": "/home/a1/hik-4",
+  "ramp": 8.0,
+  "run_id": "20261204-1457_seam-scan8_v1",
+  "schema_version": 1,
+  "seam": {
+    "band_w_min": 0.05,
+    "column_order_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "corridor_px": 96,
+    "energy_weights": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "excluded_rows_per_seam": {
+      "(0, 3)": 0,
+      "(1, 0)": 0,
+      "(2, 1)": 0,
+      "(3, 2)": 0
+    },
+    "feather_N": 8,
+    "kappa": 0.05,
+    "lambda": 0.05,
+    "mode": "dp",
+    "path_validity_check": {
+      "checked_rows": 3072,
+      "detail": {
+        "0": {
+          "checked": 768,
+          "invalid": 0
+        },
+        "1": {
+          "checked": 768,
+          "invalid": 0
+        },
+        "2": {
+          "checked": 768,
+          "invalid": 0
+        },
+        "3": {
+          "checked": 768,
+          "invalid": 0
+        }
+      },
+      "invalid_rows": 0
+    },
+    "seams": [
+      {
+        "camera_a_side": "lower x (left)",
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "pair": [
+          0,
+          3
+        ],
+        "path_max": 2001.8888888888885,
+        "path_median": 1968.0000000000002,
+        "path_min": 1942.0000000000002,
+        "path_npy": "seam_paths.npy",
+        "path_row": 0,
+        "swing_px": 59.88888888888823,
+        "x_eq_bottom": 1913.5623779296875,
+        "x_eq_top": 1930.8018798828125
+      },
+      {
+        "camera_a_side": "lower x (left)",
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "pair": [
+          3,
+          2
+        ],
+        "path_max": 2779.4444444444443,
+        "path_median": 2711.1666666666665,
+        "path_min": 2680.9999999999995,
+        "path_npy": "seam_paths.npy",
+        "path_row": 1,
+        "swing_px": 98.4444444444448,
+        "x_eq_bottom": 2688.093505859375,
+        "x_eq_top": 2689.2587890625
+      },
+      {
+        "camera_a_side": "lower x (left)",
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "pair": [
+          2,
+          1
+        ],
+        "path_max": 478.8888888888889,
+        "path_median": 461.0,
+        "path_min": 447.00000000000006,
+        "path_npy": "seam_paths.npy",
+        "path_row": 2,
+        "swing_px": 31.888888888888857,
+        "x_eq_bottom": 384.927734375,
+        "x_eq_top": 382.9448547363281
+      },
+      {
+        "camera_a_side": "lower x (left)",
+        "excluded_pixels": 0,
+        "excluded_rows": 0,
+        "pair": [
+          1,
+          0
+        ],
+        "path_max": 1206.0,
+        "path_median": 1171.0,
+        "path_min": 1106.111111111111,
+        "path_npy": "seam_paths.npy",
+        "path_row": 3,
+        "swing_px": 99.88888888888891,
+        "x_eq_bottom": 1161.527099609375,
+        "x_eq_top": 1144.97509765625
+      }
+    ],
+    "sigma_d_px": 24.0
+  },
+  "seam_mode": "dp",
+  "tech": "seam-scan8",
+  "version": 1
+}

@@ -1,0 +1,27 @@
+# ---- 大体积 / 可重生成的产物：不进 git ----
+/data/
+__pycache__/
+*.pyc
+*.bak
+*.tmp
+
+# output/ 只保留"文字类"证据（md/json/csv/txt/log），图与视频不入库
+/output/**/*.png
+/output/**/*.jpg
+/output/**/*.jpeg
+/output/**/*.mp4
+/output/**/*.avi
+/output/**/*.npy
+/output/**/*.bin
+/output/**/*.npz
+/output/**/_work/
+
+# 未被采用的实验 run（只保留 manifest/README 级别的说明请见 docs/04-experiments.md）
+/20261204-1512_gainnoramp_v1/
+/20261204-1545_gain_v2/
+/20261204-1615_field_v1/
+/20261204-2020_proxy_v1/
+/20261204-1755_final_v1/
+
+# 局部临时
+/tmp/

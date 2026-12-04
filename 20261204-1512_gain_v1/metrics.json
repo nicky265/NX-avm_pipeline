@@ -1,0 +1,660 @@
+{
+ "schema_version": 1,
+ "schema": 1,
+ "run_id": "20261204-1512_gain_v1",
+ "out": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985
+ },
+ "geom": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985,
+  "fov_h_deg": 360.0,
+  "fov_v_deg": 76.2921,
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered"
+ },
+ "frames": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "f6c675ab21720affdffdd8285943e730271bca62325013d6e49ce1288b02dbc9",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam3.png"
+  ]
+ },
+ "frame_set": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "f6c675ab21720affdffdd8285943e730271bca62325013d6e49ce1288b02dbc9",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames/cam3.png"
+  ]
+ },
+ "band": {
+  "ramp_ref_deg": 8.0,
+  "w_min": 0.05,
+  "px": 735035,
+  "frac": 0.31154844495985246,
+  "source": "analytic_theta_field",
+  "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+ },
+ "gain": {
+  "source": "gain.json",
+  "hash": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "values": [
+   [
+    0.9706493020057678,
+    0.9706493020057678,
+    0.9706493020057678
+   ],
+   [
+    0.8142415881156921,
+    0.8505738973617554,
+    0.8697108626365662
+   ],
+   [
+    1.0381718873977661,
+    1.0381718873977661,
+    1.0381718873977661
+   ],
+   [
+    1.029350757598877,
+    1.029350757598877,
+    1.029350757598877
+   ]
+  ],
+  "domain": "linear_srgb",
+  "reference_camera": 0,
+  "checksum": "sha256:c16a78f823172ccfa19109a423865d8d143562fbde9053dd90bc9dddadf711ea"
+ },
+ "metrics": {
+  "M1": {
+   "mean": 10.638751943962303,
+   "p90": 27.999576568603516,
+   "n": 587318,
+   "frac": 0.2489378187391493,
+   "excluded_frac": 0.3486764695909288
+  },
+  "M1_star": {
+   "pano": 0.5980652448076534,
+   "band": 1.7366330601570088
+  },
+  "M2": {
+   "frac": 0.02885140313042535,
+   "px": 68069,
+   "frac_of_active": 0.1158980313901498
+  },
+  "M2_star": {
+   "frac": 0.1159015835177933,
+   "n": 587300
+  },
+  "M3": {
+   "a_step_p50": 9.280245876193767,
+   "a_step_p95": 95.57397829409605,
+   "a_dE_p50": 0.9885100276279308,
+   "a_dE_p95": 8.17905377495818,
+   "b_step_p50": 24.444176642188875,
+   "b_dE_p50": 3.056844163645056,
+   "rows": 2808,
+   "hard_p95": 6.911376380920411
+  },
+  "M4": {
+   "med": 7.001805817468051,
+   "p90": 12.245594024939479,
+   "med_far": 0.8531889468090451,
+   "p90_far": 0.9533443888999953,
+   "med_dx": 1.2390623953740398,
+   "med_dy": -0.18455250966466963,
+   "frac_near": 0.8796296296296297,
+   "n_blocks": 108
+  },
+  "M5": {
+   "holes": 0,
+   "max_sumdev": 2.9802322387695312e-08,
+   "mean_sumdev": 1.1562869476714846e-08,
+   "band25": 0.1152682834201389,
+   "band05": 0.31155692206488717,
+   "support": 0.7773445977105035,
+   "footprint": [
+    0.44613096449110246,
+    0.44569651285807294,
+    0.44568167792426217,
+    0.44540447658962673
+   ],
+   "wrap_ok": 0.0010099491337314248
+  },
+  "M6": {
+   "psnr": 35.49625813862261,
+   "ssim": 0.9828421049614836,
+   "psnr_far": 28.56202251258443,
+   "psnr_cap": 99.0,
+   "mask_px": 587300
+  }
+ },
+ "checks": {
+  "weight_finite": true,
+  "weight_sum_min": 0.99999994,
+  "weight_sum_max": 1.0,
+  "lut_dims": [
+   3072,
+   768
+  ],
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered",
+  "calib_source": "/home/a1/hik-4/avm_pipeline/20261204-1512_gain_v1",
+  "lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "weight_sha": [
+   "d30ab804c7b9f9dabecd25677abf2f8494f6bb1a1f6f72d222c6b2e7d9aee80f",
+   "7bcf5e71a3c94e41077b033591384ac8002f3772de5294f97b5fb47e1899f86c",
+   "58778df2e7ef20caf3950778a0fc8fc1dd0730f0aa99e9411f523078a6097bf4",
+   "3729c65d627aa9be5b33b112e58b99a70e6765e43902135864f92440cbf460b9"
+  ],
+  "has_seam": false
+ },
+ "seam": {
+  "present": false
+ },
+ "flags": [],
+ "verdict": {
+  "level": "L1",
+  "pass": false,
+  "failed": [
+   "L1:M3b.step(L1):step=24.444%, improvement=-53.4%",
+   "L1:M3a.step:seam local step",
+   "L1:M4.med_far:far-field alignment",
+   "L1:M4.p90_far:far-field alignment p90",
+   "L2:M3b.step(L2):step=24.444%, improvement=-53.4%",
+   "L2:M2(L2):weighted active bad pixels",
+   "L2:M1*band(L2):ghost energy in reference band",
+   "L2:M6.psnr(L2):fidelity vs single-camera seam composite",
+   "L2:M5.band25(L2):reference band25 coverage",
+   "L2:M3a.step:seam local step",
+   "L2:M4.med_far:far-field alignment",
+   "L2:M4.p90_far:far-field alignment p90"
+  ]
+ },
+ "baseline_diff": {
+  "baseline_run_id": "2027-12-4_1_1840",
+  "delta": {
+   "M1.mean": {
+    "value": 10.6388,
+    "baseline": 14.1374,
+    "delta": -3.4986
+   },
+   "M1.p90": {
+    "value": 27.9996,
+    "baseline": 32.103,
+    "delta": -4.1034
+   },
+   "M1_star.band": {
+    "value": 1.7366,
+    "baseline": 3.7898,
+    "delta": -2.0532
+   },
+   "M1_star.pano": {
+    "value": 0.5981,
+    "baseline": 2.4677,
+    "delta": -1.8696
+   },
+   "M2.frac": {
+    "value": 0.0289,
+    "baseline": 0.1103,
+    "delta": -0.0814
+   },
+   "M2_star.frac": {
+    "value": 0.1159,
+    "baseline": 0.1424,
+    "delta": -0.0265
+   },
+   "M3.a_step_p50": {
+    "value": 9.2802,
+    "baseline": 5.4065,
+    "delta": 3.8738
+   },
+   "M3.a_dE_p50": {
+    "value": 0.9885,
+    "baseline": 0.7365,
+    "delta": 0.252
+   },
+   "M3.b_step_p50": {
+    "value": 24.4442,
+    "baseline": 15.9331,
+    "delta": 8.5111
+   },
+   "M3.b_dE_p50": {
+    "value": 3.0568,
+    "baseline": 2.0277,
+    "delta": 1.0291
+   },
+   "M4.med": {
+    "value": 7.0018,
+    "baseline": 7.0889,
+    "delta": -0.0871
+   },
+   "M4.med_far": {
+    "value": 0.8532,
+    "baseline": 0.6422,
+    "delta": 0.211
+   },
+   "M4.p90_far": {
+    "value": 0.9533,
+    "baseline": 0.7858,
+    "delta": 0.1675
+   },
+   "M5.band25": {
+    "value": 0.1153,
+    "baseline": 0.5,
+    "delta": -0.3847
+   },
+   "M5.band05": {
+    "value": 0.3116,
+    "baseline": 0.843,
+    "delta": -0.5315
+   },
+   "M6.psnr": {
+    "value": 35.4963,
+    "baseline": 30.4813,
+    "delta": 5.015
+   },
+   "M6.ssim": {
+    "value": 0.9828,
+    "baseline": 0.9621,
+    "delta": 0.0207
+   }
+  }
+ },
+ "verdicts": {
+  "level": "L1",
+  "L1": {
+   "pass": false,
+   "must_improve": [
+    {
+     "metric": "M3b.step(L1)",
+     "value": 24.4442,
+     "baseline": 15.9331,
+     "threshold": "<=3.0% and improvement>=70.0%",
+     "kind": "must_improve",
+     "pass": false,
+     "reason": "step=24.444%, improvement=-53.4%"
+    },
+    {
+     "metric": "M3.dE(L1)",
+     "value": 0.9885,
+     "baseline": 0.7365,
+     "threshold": "<=3.0",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "Lab dE2000 at k=16"
+    },
+    {
+     "metric": "M2(L1)",
+     "value": 0.0289,
+     "baseline": 0.1103,
+     "threshold": "<=0.45x base and <=0.12%",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "weighted active bad pixels"
+    },
+    {
+     "metric": "M1*band(L1)",
+     "value": 1.7366,
+     "baseline": 3.7898,
+     "threshold": "<=0.50x base",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "ghost energy in reference band"
+    },
+    {
+     "metric": "M6.psnr(L1)",
+     "value": 35.4963,
+     "baseline": 30.4813,
+     "threshold": ">=base+3.0 dB",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "fidelity vs single-camera seam composite"
+    },
+    {
+     "metric": "M5.band25(L1)",
+     "value": 0.1153,
+     "baseline": 0.5,
+     "threshold": "<=0.12%",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "reference band25 coverage"
+    },
+    {
+     "metric": "M1.mean(L1)",
+     "value": 10.6388,
+     "baseline": 14.1374,
+     "threshold": "<=1.6x base (allowed rise)",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "narrow band raises M1 honestly"
+    },
+    {
+     "metric": "M1.p90(L1)",
+     "value": 27.9996,
+     "baseline": 32.103,
+     "threshold": "<=1.5x base (allowed rise)",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "narrow band raises M1 honestly"
+    }
+   ],
+   "must_not_regress": [
+    {
+     "metric": "M3a.step",
+     "value": 9.2802,
+     "baseline": 5.4065,
+     "threshold": "<=3% and <=base+1pp",
+     "kind": "must_not_regress",
+     "pass": false,
+     "reason": "seam local step"
+    },
+    {
+     "metric": "M4.med_far",
+     "value": 0.8532,
+     "baseline": 0.6422,
+     "threshold": "<=0.7 px and <=base+0.1 px",
+     "kind": "must_not_regress",
+     "pass": false,
+     "reason": "far-field alignment"
+    },
+    {
+     "metric": "M4.p90_far",
+     "value": 0.9533,
+     "baseline": 0.7858,
+     "threshold": "<=1.1x base",
+     "kind": "must_not_regress",
+     "pass": false,
+     "reason": "far-field alignment p90"
+    },
+    {
+     "metric": "M2*",
+     "value": 0.1159,
+     "baseline": 0.1424,
+     "threshold": "n/a",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "geometry changed (different lut.bin); M2* weight-invariance not applicable",
+     "skipped": true
+    },
+    {
+     "metric": "M5.holes",
+     "value": 0.0,
+     "baseline": 0.0,
+     "threshold": "==0",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "no uncovered pixels"
+    },
+    {
+     "metric": "M5.max_sumdev",
+     "value": 0.0,
+     "baseline": 0.0,
+     "threshold": "<=1e-6",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "weight closure"
+    },
+    {
+     "metric": "geom.width",
+     "value": 3072.0,
+     "baseline": 3072.0,
+     "threshold": "identical",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "FOV/size must match"
+    },
+    {
+     "metric": "geom.height",
+     "value": 768.0,
+     "baseline": 768.0,
+     "threshold": "identical",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "FOV/size must match"
+    }
+   ]
+  },
+  "L2": {
+   "pass": false,
+   "must_improve": [
+    {
+     "metric": "M3b.step(L2)",
+     "value": 24.4442,
+     "baseline": 15.9331,
+     "threshold": "<=2.0% and improvement>=80.0%",
+     "kind": "must_improve",
+     "pass": false,
+     "reason": "step=24.444%, improvement=-53.4%"
+    },
+    {
+     "metric": "M3.dE(L2)",
+     "value": 0.9885,
+     "baseline": 0.7365,
+     "threshold": "<=2.0",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "Lab dE2000 at k=16"
+    },
+    {
+     "metric": "M2(L2)",
+     "value": 0.0289,
+     "baseline": 0.1103,
+     "threshold": "<=0.10x base and <=0.02%",
+     "kind": "must_improve",
+     "pass": false,
+     "reason": "weighted active bad pixels"
+    },
+    {
+     "metric": "M1*band(L2)",
+     "value": 1.7366,
+     "baseline": 3.7898,
+     "threshold": "<=0.25x base",
+     "kind": "must_improve",
+     "pass": false,
+     "reason": "ghost energy in reference band"
+    },
+    {
+     "metric": "M6.psnr(L2)",
+     "value": 35.4963,
+     "baseline": 30.4813,
+     "threshold": ">=base+6.0 dB",
+     "kind": "must_improve",
+     "pass": false,
+     "reason": "fidelity vs single-camera seam composite"
+    },
+    {
+     "metric": "M5.band25(L2)",
+     "value": 0.1153,
+     "baseline": 0.5,
+     "threshold": "<=0.03%",
+     "kind": "must_improve",
+     "pass": false,
+     "reason": "reference band25 coverage"
+    },
+    {
+     "metric": "M1.mean(L2)",
+     "value": 10.6388,
+     "baseline": 14.1374,
+     "threshold": "<=1.3x base (allowed rise)",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "narrow band raises M1 honestly"
+    },
+    {
+     "metric": "M1.p90(L2)",
+     "value": 27.9996,
+     "baseline": 32.103,
+     "threshold": "<=1.2x base (allowed rise)",
+     "kind": "must_improve",
+     "pass": true,
+     "reason": "narrow band raises M1 honestly"
+    }
+   ],
+   "must_not_regress": [
+    {
+     "metric": "M3a.step",
+     "value": 9.2802,
+     "baseline": 5.4065,
+     "threshold": "<=3% and <=base+1pp",
+     "kind": "must_not_regress",
+     "pass": false,
+     "reason": "seam local step"
+    },
+    {
+     "metric": "M4.med_far",
+     "value": 0.8532,
+     "baseline": 0.6422,
+     "threshold": "<=0.7 px and <=base+0.1 px",
+     "kind": "must_not_regress",
+     "pass": false,
+     "reason": "far-field alignment"
+    },
+    {
+     "metric": "M4.p90_far",
+     "value": 0.9533,
+     "baseline": 0.7858,
+     "threshold": "<=1.1x base",
+     "kind": "must_not_regress",
+     "pass": false,
+     "reason": "far-field alignment p90"
+    },
+    {
+     "metric": "M2*",
+     "value": 0.1159,
+     "baseline": 0.1424,
+     "threshold": "n/a",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "geometry changed (different lut.bin); M2* weight-invariance not applicable",
+     "skipped": true
+    },
+    {
+     "metric": "M5.holes",
+     "value": 0.0,
+     "baseline": 0.0,
+     "threshold": "==0",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "no uncovered pixels"
+    },
+    {
+     "metric": "M5.max_sumdev",
+     "value": 0.0,
+     "baseline": 0.0,
+     "threshold": "<=1e-6",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "weight closure"
+    },
+    {
+     "metric": "geom.width",
+     "value": 3072.0,
+     "baseline": 3072.0,
+     "threshold": "identical",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "FOV/size must match"
+    },
+    {
+     "metric": "geom.height",
+     "value": 768.0,
+     "baseline": 768.0,
+     "threshold": "identical",
+     "kind": "must_not_regress",
+     "pass": true,
+     "reason": "FOV/size must match"
+    }
+   ]
+  },
+  "pass": false,
+  "failed": [
+   "L1:M3b.step(L1):step=24.444%, improvement=-53.4%",
+   "L1:M3a.step:seam local step",
+   "L1:M4.med_far:far-field alignment",
+   "L1:M4.p90_far:far-field alignment p90",
+   "L2:M3b.step(L2):step=24.444%, improvement=-53.4%",
+   "L2:M2(L2):weighted active bad pixels",
+   "L2:M1*band(L2):ghost energy in reference band",
+   "L2:M6.psnr(L2):fidelity vs single-camera seam composite",
+   "L2:M5.band25(L2):reference band25 coverage",
+   "L2:M3a.step:seam local step",
+   "L2:M4.med_far:far-field alignment",
+   "L2:M4.p90_far:far-field alignment p90"
+  ],
+  "geometry_changed": true
+ },
+ "dynamic": null,
+ "baseline_run_id": "2027-12-4_1_1840"
+}

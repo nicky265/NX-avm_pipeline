@@ -1,0 +1,39 @@
+{
+ "A_formula_check_on_shipped_layers": {
+  "M1_mean": {
+   "fast": 14.51959684289453,
+   "lib": 14.51959684289453,
+   "absdiff": 0.0
+  },
+  "M1star_band": {
+   "fast": 0.17734792645533937,
+   "lib": 0.17734792645533937,
+   "absdiff": 0.0
+  },
+  "M2_frac": {
+   "fast": 0.0026957194010416665,
+   "lib": 0.0026957194010416665,
+   "absdiff": 0.0
+  },
+  "M7_p95": {
+   "fast": 0.0,
+   "lib": 0.0,
+   "absdiff": 0.0
+  },
+  "M7_mean": {
+   "fast": 0.15179369038859902,
+   "lib": 0.15179369038859902,
+   "absdiff": 0.0
+  }
+ },
+ "A_match": true,
+ "B_render_path_difference": {
+  "layer_absmax": 4.4629364013671875,
+  "layer_absmean": 0.31881847977638245,
+  "M1_lut_path": 14.501049452450648,
+  "M1_shipped_path": 14.51959684289453,
+  "M1_rel_diff_pct": 0.12774039558101158
+ },
+ "C_csv_delta0_M1": 14.501,
+ "note": "A is the metric-formula validation (must match exactly). B is expected: gain applied as sRGB LUT before remap vs linear light after remap in the shipped renderer; sub-0.2% effect on M1."
+}

@@ -1,0 +1,169 @@
+{
+  "checksum": "sha256:d3f5d9eaf6c5ecde0c6864a65b337f654123f08bb2e22577f1d8ded1252c92c2",
+  "created": "20261204-1456",
+  "diagnostics": {
+    "closure_residual_bgr": [
+      0.05568981223608067,
+      0.05073091179896316,
+      0.07048220406800955
+    ],
+    "closure_residual_luma": 0.05073091179896316,
+    "overexposure": {
+      "g_max": 1.1812942181847255,
+      "scaled": false
+    },
+    "pairs": [
+      {
+        "b_bgr": [
+          0.16554208530492123,
+          0.1304491693231916,
+          0.09637914169580253
+        ],
+        "b_luma": 0.1304491693231916,
+        "count": 188124,
+        "i": 0,
+        "inliers": 155333,
+        "j": 1,
+        "mad_bgr": [
+          0.2904418423401851,
+          0.30047538624439774,
+          0.320330801607082
+        ],
+        "mad_luma": 0.30047538624439774,
+        "usable": true
+      },
+      {
+        "b_bgr": [
+          -0.2652597316509816,
+          -0.22117267491057616,
+          -0.20652347541870897
+        ],
+        "b_luma": -0.22117267491057616,
+        "count": 76935,
+        "i": 1,
+        "inliers": 62530,
+        "j": 2,
+        "mad_bgr": [
+          0.1834052251580932,
+          0.19842773174810224,
+          0.21350987231884588
+        ],
+        "mad_luma": 0.19842773174810224,
+        "usable": true
+      },
+      {
+        "b_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "b_luma": 0.0,
+        "count": 187784,
+        "i": 2,
+        "inliers": 177934,
+        "j": 3,
+        "mad_bgr": [
+          0.2087364352674997,
+          0.21498885374539956,
+          0.23615923182021184
+        ],
+        "mad_luma": 0.21498885374539956,
+        "usable": true
+      },
+      {
+        "b_bgr": [
+          0.0440278341099797,
+          0.039992593788421404,
+          0.03966212965489689
+        ],
+        "b_luma": 0.039992593788421404,
+        "count": 108717,
+        "i": 3,
+        "inliers": 72534,
+        "j": 0,
+        "mad_bgr": [
+          0.39008799081763335,
+          0.3693992372715595,
+          0.35808906560486764
+        ],
+        "mad_luma": 0.3693992372715595,
+        "usable": true
+      }
+    ],
+    "solver": {
+      "channel_conditions": [
+        0,
+        0,
+        0
+      ],
+      "channel_equations": [
+        4,
+        4,
+        4
+      ],
+      "condition": 0.0,
+      "equations": 4
+    },
+    "status": "degraded"
+  },
+  "domain": "linear_srgb",
+  "flat_field": null,
+  "inputs": {
+    "calibration": "geom_v1",
+    "frames_dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+    "tag": "gainA_fullband"
+  },
+  "normalization": "median1",
+  "per_camera": [
+    {
+      "camera": 0,
+      "closure_residual": 0.05073091179896316,
+      "gain_bgr_linear": [
+        1.028760901629354,
+        1.028760901629354,
+        1.028760901629354
+      ],
+      "gain_luma_linear": 1.028760901629354,
+      "inliers": 0,
+      "source": "overlap_ls"
+    },
+    {
+      "camera": 1,
+      "closure_residual": 0.05073091179896316,
+      "gain_bgr_linear": [
+        1.1812942181847255,
+        1.1812942181847255,
+        1.1812942181847255
+      ],
+      "gain_luma_linear": 1.1812942181847255,
+      "inliers": 0,
+      "source": "overlap_ls"
+    },
+    {
+      "camera": 2,
+      "closure_residual": 0.05073091179896316,
+      "gain_bgr_linear": [
+        0.9654413710675465,
+        0.9654413710675465,
+        0.9654413710675465
+      ],
+      "gain_luma_linear": 0.9654413710675465,
+      "inliers": 0,
+      "source": "overlap_ls"
+    },
+    {
+      "camera": 3,
+      "closure_residual": 0.05073091179896316,
+      "gain_bgr_linear": [
+        0.9720431622315716,
+        0.9720431622315716,
+        0.9720431622315716
+      ],
+      "gain_luma_linear": 0.9720431622315716,
+      "inliers": 0,
+      "source": "overlap_ls"
+    }
+  ],
+  "reference_camera": 0,
+  "version": 1
+}

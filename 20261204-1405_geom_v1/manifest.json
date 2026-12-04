@@ -1,0 +1,203 @@
+{
+ "run_id": "20261204-1405_geom_v1",
+ "created": "2026-12-04T14:13:27+08:00",
+ "source_calib": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+ "width": 3072,
+ "height": 768,
+ "focal_px": 488.923985,
+ "fov_deg": 360.0,
+ "sigma_deg_geometry": 35.0,
+ "weight_scheme": "softmax over cameras: w_k = exp(-angle_k/8deg), angle_k = geometric optical-axis field angle acos((R_cw_k*[0,0,1]) . d_pano), masked by source map validity (mapx>=0); normalize, cut w<1e-3, restore uncovered pixels from nearest camera, renormalize. Angle is NOT taken from inverting the LUT maps (tools/lut_weight_ramp.py field_angle): the current buildCylindricalLut fold check accepts distorted radii of rays >90deg behind the camera, so inversion would assign such pixels a small angle and let the wrong camera dominate.",
+ "restored_lonely_pixels": 0,
+ "coverage": {
+  "none": 0.0,
+  "one": 22.266,
+  "two": 77.178,
+  "more": 0.557
+ },
+ "weight_sum_min": 1.0,
+ "weight_sum_max": 1.0,
+ "yml_sha256": {
+  "camera_0/intrinsics.yml": "bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+  "camera_0/extrinsics.yml": "e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+  "camera_1/intrinsics.yml": "3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+  "camera_1/extrinsics.yml": "c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+  "camera_2/intrinsics.yml": "2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+  "camera_2/extrinsics.yml": "54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+  "camera_3/intrinsics.yml": "78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+  "camera_3/extrinsics.yml": "5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b"
+ },
+ "density": {
+  "jacobian_p5": 0.8957,
+  "jacobian_p50": 1.3812,
+  "jacobian_p95": 1.694,
+  "row_step_max": 0.00295,
+  "row_step_max_at": 639,
+  "row_step_rms": 0.00236
+ },
+ "old_lut_diff": [
+  {
+   "camera": 0,
+   "identical_pixels_pct": 54.697,
+   "mapx_p50": 0.0,
+   "mapx_p99": 117.143,
+   "mapx_max": 124.788,
+   "mapy_p50": 0.0,
+   "mapy_p99": 120.806,
+   "mapy_max": 132.357,
+   "bottom_mapx_p50": 47.129,
+   "bottom_mapx_p99": 120.587,
+   "bottom_mapy_p50": 36.206,
+   "bottom_mapy_p99": 125.598
+  },
+  {
+   "camera": 1,
+   "identical_pixels_pct": 54.488,
+   "mapx_p50": 0.0,
+   "mapx_p99": 117.953,
+   "mapx_max": 125.721,
+   "mapy_p50": 0.0,
+   "mapy_p99": 116.926,
+   "mapy_max": 127.734,
+   "bottom_mapx_p50": 45.677,
+   "bottom_mapx_p99": 121.38,
+   "bottom_mapy_p50": 34.554,
+   "bottom_mapy_p99": 121.414
+  },
+  {
+   "camera": 2,
+   "identical_pixels_pct": 54.075,
+   "mapx_p50": 0.0,
+   "mapx_p99": 117.484,
+   "mapx_max": 124.548,
+   "mapy_p50": 0.0,
+   "mapy_p99": 119.131,
+   "mapy_max": 130.618,
+   "bottom_mapx_p50": 48.044,
+   "bottom_mapx_p99": 120.587,
+   "bottom_mapy_p50": 35.073,
+   "bottom_mapy_p99": 123.821
+  },
+  {
+   "camera": 3,
+   "identical_pixels_pct": 54.244,
+   "mapx_p50": 0.0,
+   "mapx_p99": 114.287,
+   "mapx_max": 121.749,
+   "mapy_p50": 0.0,
+   "mapy_p99": 113.755,
+   "mapy_max": 124.436,
+   "bottom_mapx_p50": 45.673,
+   "bottom_mapx_p99": 117.581,
+   "bottom_mapy_p50": 33.722,
+   "bottom_mapy_p99": 118.14
+  }
+ ],
+ "output_sha256": {
+  "camera_0/lut.bin": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+  "camera_0/weight.bin": "1c25317a2bf8fadcf5d18b37838211a68581d1ded2091bb915e9af3c3a7f83e3",
+  "camera_1/lut.bin": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+  "camera_1/weight.bin": "d0f9a2597d095c199cfb3629472835e0b590c0e1cb2427f2ca0da9dd70d46a8d",
+  "camera_2/lut.bin": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+  "camera_2/weight.bin": "6cf0e56fabc6e0be70b0a746c608722de4380db5b5173b86d2445da40feba7b7",
+  "camera_3/lut.bin": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+  "camera_3/weight.bin": "f9554c12ad8e1b1046a9742176f8bba2c05d77d514f23f626cc808f9bea48558"
+ },
+ "role": "candidate rebuild for geometry audit (defect 2); NOT yet wired into live config",
+ "weight_angle_source": "extrinsics R_cw (geometric)",
+ "foldback": [
+  {
+   "camera": 0,
+   "valid_px": 1730232,
+   "valid_pct": 73.34,
+   "spurious_foldback_gt90": 557572,
+   "spurious_foldback_gt97": 520895
+  },
+  {
+   "camera": 1,
+   "valid_px": 1201317,
+   "valid_pct": 50.92,
+   "spurious_foldback_gt90": 33250,
+   "spurious_foldback_gt97": 0
+  },
+  {
+   "camera": 2,
+   "valid_px": 1224038,
+   "valid_pct": 51.88,
+   "spurious_foldback_gt90": 47019,
+   "spurious_foldback_gt97": 0
+  },
+  {
+   "camera": 3,
+   "valid_px": 1582315,
+   "valid_pct": 67.07,
+   "spurious_foldback_gt90": 405369,
+   "spurious_foldback_gt97": 359670
+  }
+ ],
+ "foldback_note": "buildCylindricalLut compares distorted theta_d (radius after k1..k4 polynomial) with fold_radius; rays 90..150 deg behind the camera fold back to theta_d<fold_radius and are marked valid. These entries are inert because weight.bin is 0 there (geometric angle > 90 deg), but a consumer that ignores weight.bin would sample them. Masking them out would deviate from lut_gen output, so they are kept.",
+ "old_lut": {
+  "dir": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+  "lut_md5": [
+   "4cc59b05149988b2d46f8c2da51960ec",
+   "5a29e510072ac30e9ca11e09c9da71db",
+   "e7468c6ee779216090f2149daa2452a2",
+   "12d292ed043269dfbd1e18e4b394d689"
+  ],
+  "ramp8_weight_md5": [
+   "12f62703aae8cce92a3164f636f3be67",
+   "7e07f5fab7f75b1a94a725d76380320b",
+   "c9a6d5ca80265afb7edc6215f78465be",
+   "d5f17f80552079bbfd9689c35f618a90"
+  ],
+  "note": "old 3072x768 is a 1.5x upsample of the 2026 2048x512 LUT with x-76 (identical formula verified) "
+ },
+ "density_table": "output/20261204-1405_geom_v1/density_by_row.csv",
+ "ab": {
+  "input_dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "old_calib": "/home/a1/hik-4/Calibration/2027-12-4_1_1840_ramp8",
+  "new_calib": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "tool": "hik-quad_gpu/build-09-a/hik_quad_stitch",
+  "outputs": [
+   "output/20261204-1405_geom_v1/20261204-1405_geom_v1_ab_old.png",
+   "output/20261204-1405_geom_v1/20261204-1405_geom_v1_pano_new.png",
+   "output/20261204-1405_geom_v1/20261204-1405_geom_v1_ab_bottom.png",
+   "output/20261204-1405_geom_v1/zoom_door.png",
+   "output/20261204-1405_geom_v1/zoom_chair_ghost.png",
+   "output/20261204-1405_geom_v1/zoom_checker.png"
+  ],
+  "pixel_absdiff": {
+   "whole_mean": 10.61,
+   "whole_p50": 0.0,
+   "whole_p99": 118.0,
+   "top_mean": 0.0,
+   "top_p99": 0.0,
+   "bottom_mean": 21.23,
+   "bottom_p99": 139.0
+  },
+  "timing_ms": {
+   "old": 91.9,
+   "new": 129.4
+  }
+ },
+ "verification": {
+  "python_cpp_parity": {
+   "max_abs_mapx_px": 0.0,
+   "max_abs_mapy_px": 0.0,
+   "max_abs_weight": 8.94e-07,
+   "valid_mask_mismatch": 0,
+   "note": "tools/lut_build.py vs build-09-a/tools/lut_gen, 3072x768, all 4 cameras"
+  },
+  "weight_sum": {
+   "min": 1.0,
+   "max": 1.0
+  },
+  "lonely_pixels": 0,
+  "view_limits": {
+   "elevation_top_deg": -38.11,
+   "elevation_bottom_deg": 38.11,
+   "old_bottom_elevation_deg": 48.49,
+   "ground_fov_lost_deg": 10.38
+  }
+ }
+}

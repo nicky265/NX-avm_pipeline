@@ -1,0 +1,65 @@
+{
+ "calibration_dir": "/home/a1/hik-4/avm_pipeline/20261204-2200_alt1n16_v1",
+ "canvas": {
+  "width": 3072,
+  "height": 768,
+  "vfov_deg": 38.146
+ },
+ "contents": {
+  "geometry": "20261204-1405_geom_v1",
+  "weights": "DP seam, feather N=16（20261204-2200_alt1n16_v1）",
+  "photometric": "20261204-1512_gain_v1"
+ },
+ "runtime": {
+  "config": "hik-quad_gpu/config/live-avm-3072x768.json",
+  "offline": "hik_quad_stitch --calib <run> --lut-dir <run>"
+ },
+ "evidence": {
+  "metrics": "output/20261204-1610_eval_v1",
+  "motion": "output/20261204-1740_motionab_v1",
+  "report": "output/20261204-1800_report_v2"
+ },
+ "updated": "2026-12-04T22:05+08:00",
+ "status": "备选方案1（主用候选）= N=16；备选方案2 = 3072×1166（N=16）",
+ "alternate_1": {
+  "run_id": "20261204-2200_alt1n16_v1",
+  "superseded_run": "20261204-1755_final_v1",
+  "why_n16": "成对指标（同物理点两路渲染对比）：N16→N32 只把沿缝台阶 p95 4.60→3.70，却让带内 M1 3.90→12.88（3.3×），gap_frac 不变；静态 M7 0.00→1.10",
+  "structural_checks": {
+   "max_abs_sum_w_minus_1": 0.0,
+   "holes": 0,
+   "weight_pos_but_map_neg": 0,
+   "coverage_frac": 1.0
+  },
+  "runtime_replay": {
+   "frames": 56,
+   "fps": 13.79,
+   "pairs_failed": 0,
+   "stitch_p50_ms": 19.78,
+   "gain_source": "gain.json",
+   "health": "healthy"
+  }
+ },
+ "primary": null,
+ "alternate_2": {
+  "run_id": "20261204-2030_vfov_v1",
+  "status": "备选方案2（3072×1166，vFOV 100.031°）",
+  "pixel_ratio_vs_768": 1.518,
+  "gpu_p50_ms_bench_stitch": 13.34,
+  "gpu_delta_vs_768": "+22.9%",
+  "common_fov_metrics": {
+   "M1_star_band": 0.3769,
+   "M3a_step_pct": 9.449,
+   "M2_frac": 0.0051,
+   "M6_psnr_db": 24.5713
+  },
+  "notes": "质量不退化（共同视场 M1* -12.5%、M3a -31%、M6 +0.45dB）；上半幅无三重影像；仅验静态单帧"
+ },
+ "compromise_978_estimate": {
+  "height": 978,
+  "vfov_deg": 90.0,
+  "gpu_p50_ms": 11.86,
+  "gpu_delta": "+9.3%",
+  "status": "未构建，仅估算"
+ }
+}

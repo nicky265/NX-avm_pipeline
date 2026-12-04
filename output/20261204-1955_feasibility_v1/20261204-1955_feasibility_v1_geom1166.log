@@ -1,0 +1,5 @@
+19:47:20 INFO    avm_build: camera 0: valid=1856515 (51.83%), theta_d max=1.534 rad
+19:47:22 INFO    avm_build: camera 1: valid=1843447 (51.46%), theta_d max=1.530 rad
+19:47:23 INFO    avm_build: camera 2: valid=1871454 (52.25%), theta_d max=1.546 rad
+19:47:24 INFO    avm_build: camera 3: valid=1870433 (52.22%), theta_d max=1.534 rad
+19:47:25 INFO    avm_build: geom finished in 5.78 s; baseline {'pixels': 3581952, 'sum_min': 0.00371722923591733, 'sum_max': 0.011060054559493437, 'max_sum_error': 0.0, 'holes': 0, 'rescue': 0, 'band25_pixels': 0, 'band05_pixels': 0, 'band25_ratio': 0.0, 'band05_ratio': 0.0, 'sigma_deg': 35.0, 'scheme': 'gauss'}

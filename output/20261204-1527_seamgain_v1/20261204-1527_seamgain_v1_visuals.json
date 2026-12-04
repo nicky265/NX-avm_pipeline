@@ -1,0 +1,118 @@
+{
+ "run_id": "20261204-1527_seamgain_v1",
+ "selected_variant": "c96_N16",
+ "seam_paths_medians": [
+  1138,
+  1975,
+  2712,
+  437
+ ],
+ "files": [
+  {
+   "file": "20261204-1527_seamgain_v1_seam0_pair1-0_strip4_450x768x4.png",
+   "kind": "strip4",
+   "seam": 0,
+   "pair": [
+    1,
+    0
+   ],
+   "crop_x0": 913,
+   "size": [
+    1800,
+    768
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_seam1_pair0-3_strip4_450x768x4.png",
+   "kind": "strip4",
+   "seam": 1,
+   "pair": [
+    0,
+    3
+   ],
+   "crop_x0": 1750,
+   "size": [
+    1800,
+    768
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_seam2_pair3-2_strip4_450x768x4.png",
+   "kind": "strip4",
+   "seam": 2,
+   "pair": [
+    3,
+    2
+   ],
+   "crop_x0": 2487,
+   "size": [
+    1800,
+    768
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_seam3_pair2-1_strip4_450x768x4.png",
+   "kind": "strip4",
+   "seam": 3,
+   "pair": [
+    2,
+    1
+   ],
+   "crop_x0": 212,
+   "size": [
+    1800,
+    768
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_zoom4x_doorframe_800x1200.png",
+   "kind": "zoom4x",
+   "crop": [
+    350,
+    140,
+    200,
+    300
+   ],
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_zoom4x_window_blinds_800x1200.png",
+   "kind": "zoom4x",
+   "crop": [
+    1840,
+    250,
+    200,
+    300
+   ],
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_zoom4x_tissue_blackpsu_800x1200.png",
+   "kind": "zoom4x",
+   "crop": [
+    1040,
+    330,
+    200,
+    300
+   ],
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "20261204-1527_seamgain_v1_panorama_seamlines_3072x768.png",
+   "kind": "panorama_seamlines",
+   "size": [
+    3072,
+    768
+   ]
+  }
+ ]
+}

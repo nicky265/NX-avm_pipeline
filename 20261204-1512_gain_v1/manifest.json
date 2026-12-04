@@ -1,0 +1,551 @@
+{
+  "calibration_src": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "checksums": {
+    "README.md": "sha256:f9e40e7394df046bf50d798940717eba53da017c60d71b20e1821580ad11247e",
+    "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+    "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+    "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+    "camera_0/weight.bin": "sha256:d30ab804c7b9f9dabecd25677abf2f8494f6bb1a1f6f72d222c6b2e7d9aee80f",
+    "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+    "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+    "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+    "camera_1/weight.bin": "sha256:7bcf5e71a3c94e41077b033591384ac8002f3772de5294f97b5fb47e1899f86c",
+    "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+    "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+    "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+    "camera_2/weight.bin": "sha256:58778df2e7ef20caf3950778a0fc8fc1dd0730f0aa99e9411f523078a6097bf4",
+    "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+    "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+    "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+    "camera_3/weight.bin": "sha256:3729c65d627aa9be5b33b112e58b99a70e6765e43902135864f92440cbf460b9",
+    "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b"
+  },
+  "created": "2026-12-04T15:11:41+08:00",
+  "feather_N": 16,
+  "file_count": 23,
+  "gain": {
+    "accepted": true,
+    "applied_gain_bgr_linear": [
+      [
+        0.9706492951984876,
+        0.9706492951984876,
+        0.9706492951984876
+      ],
+      [
+        0.8142415731660166,
+        0.8505738901337191,
+        0.8697108745580492
+      ],
+      [
+        1.0381718722198374,
+        1.0381718722198374,
+        1.0381718722198374
+      ],
+      [
+        1.0293507048015125,
+        1.0293507048015125,
+        1.0293507048015125
+      ]
+    ],
+    "applied_semantics": "render/metrics multiply the layer by these linear-sRGB gains; values are the inverse-response correction normalised so median(gain)=1",
+    "artifacts": [
+      "gain.json (root; read by src/metrics.py)",
+      "camera_k/gain.json (same values, runtime copy)"
+    ],
+    "chroma_ratio_clamped_bgr": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0446210537082152,
+        1.0,
+        0.9779961536826193
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "chroma_ratio_raw_bgr": [
+      [
+        1.0013743313544008,
+        0.9989964364754489,
+        1.0024506620790605
+      ],
+      [
+        1.0446210537082152,
+        1.005211088360798,
+        0.9779961536826193
+      ],
+      [
+        0.9996796819065161,
+        1.0027260749213551,
+        0.9967471867925324
+      ],
+      [
+        0.9986275548400149,
+        1.001004571676043,
+        0.9975553289834953
+      ]
+    ],
+    "closure_bgr": [
+      0.05568981223608067,
+      0.05073091179896316,
+      0.07048220406800955
+    ],
+    "closure_gate": "pass<=0.05, degraded<=0.12, reject>0.12 (do not write)",
+    "closure_luma": 0.06379871757268253,
+    "closure_residual": 0.07048220406800955,
+    "convention_note": "src/gain.py returns the response ratio g (camera c vs cam 0) but src/render.py applies the value multiplicatively, so the physically effective correction is 1/g. This run stores 1/g (see diagnostics.pairs in gain.json for the raw ratios).",
+    "estimator": "src/gain.estimate_gain (median per-pair log ratio, x0=0 LS, median-normalised to 1)",
+    "g_max": 1.0381718722198374,
+    "gain_json_sha256": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "mode": "overlap_log_least_squares",
+    "overexposure_guard": "g_max>1.10 -> divide all by g_max; not triggered",
+    "pairs": [
+      {
+        "b_bgr": [
+          0.16554208530492123,
+          0.1304491693231916,
+          0.09637914169580253
+        ],
+        "b_luma": 0.12218901644724511,
+        "count": 188124,
+        "mad_luma": 0.3065783771945625,
+        "pair": [
+          0,
+          1
+        ]
+      },
+      {
+        "b_bgr": [
+          -0.2652597316509816,
+          -0.22117267491057616,
+          -0.20652347541870897
+        ],
+        "b_luma": -0.22356514014030152,
+        "count": 76935,
+        "mad_luma": 0.2010954268925961,
+        "pair": [
+          1,
+          2
+        ]
+      },
+      {
+        "b_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "b_luma": 0.0,
+        "count": 187784,
+        "mad_luma": 0.21805794254274063,
+        "pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "b_bgr": [
+          0.0440278341099797,
+          0.039992593788421404,
+          0.03966212965489689
+        ],
+        "b_luma": 0.03757740612037387,
+        "count": 108717,
+        "mad_luma": 0.36824088936026234,
+        "pair": [
+          3,
+          0
+        ]
+      }
+    ],
+    "response_bgr_linear": [
+      [
+        1.0312096443779077,
+        1.028760901629354,
+        1.0323180436937842
+      ],
+      [
+        1.2276076390600177,
+        1.1812942181847255,
+        1.1493120351827126
+      ],
+      [
+        0.9625082531177739,
+        0.9654413710675465,
+        0.9596847979645653
+      ],
+      [
+        0.969734918066311,
+        0.9720431622315716,
+        0.9686937142180082
+      ]
+    ],
+    "response_luma_linear": [
+      1.0297943656925512,
+      1.1751703019025257,
+      0.9628166607149086,
+      0.9710676551696666
+    ],
+    "source": "far-field overlap-band pixels (w_min=0.02, block disparity |d|<=1 px) of the bright-field static audit-1840 frames",
+    "status": "degraded"
+  },
+  "gain_mode": "per_camera",
+  "git_sha": "unknown",
+  "inputs": {
+    "frames_dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+    "frames_sha256": {
+      "cam0": "97388e1aefe1372185e91afa1391b8894735cbf24af6a1f43752da0841820a03",
+      "cam1": "e2a569da1320ace550908469c271fed347ec0b271cd0a4fe86e0cafd0c8eefcd",
+      "cam2": "e8bf1e082823a31da17ef89b53ea7d3a28cecc46ba5935fd6d655d59bcdef827",
+      "cam3": "6336268cb90ad862e615463b79d36434eb6d0cfe680e67ae1d34c52195db120d"
+    },
+    "frames_stack_sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+    "fullres_frames_dir": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+    "fullres_frames_sha256": {
+      "cam0": "3c162ccc84ba0eb2eb77e814e5aa8512773689031ae45716548a6b09579f07b0",
+      "cam1": "ad08244d2f13e20ea87ff095f6654cca38ab12ef267d3587d1d73742afbf585c",
+      "cam2": "7419fb167f4eb7535b326c189440d5f9a4bd564728683c82ae2b5b235638670d",
+      "cam3": "9056225291ee5a52531f1d3a587d6289c07bf511ab7ce95458f390a874df2a32"
+    },
+    "fullres_frames_stack_sha256": "f6c675ab21720affdffdd8285943e730271bca62325013d6e49ce1288b02dbc9",
+    "lut_sha256": [
+      "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    ],
+    "note": "gain derived ONLY from static far-field overlap pixels of audit-1840; fullres replay frames recorded for traceability only",
+    "weight_sha256": [
+      "1c25317a2bf8fadcf5d18b37838211a68581d1ded2091bb915e9af3c3a7f83e3",
+      "d0f9a2597d095c199cfb3629472835e0b590c0e1cb2427f2ca0da9dd70d46a8d",
+      "6cf0e56fabc6e0be70b0a746c608722de4380db5b5173b86d2445da40feba7b7",
+      "f9554c12ad8e1b1046a9742176f8bba2c05d77d514f23f626cc808f9bea48558"
+    ]
+  },
+  "notes": "root gain.json is what src/metrics.py reads; camera_k/gain.json mirrors it for runtime. metrics.json is evaluated on the fullres replay frame set (canonical §4 comparability); *_audit1840.json holds the gain-source frame set.",
+  "output_h": 768,
+  "output_w": 3072,
+  "project_root": "/home/a1/hik-4",
+  "ramp": 8.0,
+  "ramp_selection": {
+    "baseline_sigma35_fullres": {
+      "M1.mean": 14.137354150236655,
+      "M1.p90": 32.102996826171875,
+      "M1s.band": 3.7898320051645498,
+      "M2": 0.11030069986979167,
+      "M3a": 5.406480312093148,
+      "M3b": 15.933066621438968,
+      "M5.band25": 0.5,
+      "M6.psnr": 30.48125650946959
+    },
+    "chosen_deg": 8.0,
+    "rule": "§2.a: smallest ramp in {4,6,8} with M3a<=3% AND M3b<=3% AND M1*.band<=0.5*base AND M1.p90<=1.5*base; fallback 8 deg if none",
+    "sweep": [
+      {
+        "M1.mean": 35.43591673963558,
+        "M1.p90": 80.94125061035157,
+        "M1s.band": 9.113968397036293,
+        "M1s.pano": 6.733540909145069,
+        "M2": 0.38202328152126735,
+        "M2s": 0.3265182922750359,
+        "M3a": 3.6229554542199898,
+        "M3a_dE": 1.540709667440818,
+        "M3b": 22.830577501309737,
+        "M3b_dE": 6.460611033625646,
+        "M4.med_far": 0.5572002449641625,
+        "M4.p90_far": 0.8901245699675093,
+        "M5.band25": 0.5,
+        "M5.support": 0.9005122714572482,
+        "M6.psnr": 23.29835962408111,
+        "M6.psnr_far": 27.046845157073967,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "trial_sigma35",
+        "tag": "sigma35_audit"
+      },
+      {
+        "M1.mean": 25.477060569299855,
+        "M1.p90": 62.42735290527344,
+        "M1s.band": 4.140305892207021,
+        "M1s.pano": 1.4476476613135274,
+        "M2": 0.07816823323567708,
+        "M2s": 0.31107714937316977,
+        "M3a": 7.969586272699741,
+        "M3a_dE": 2.8600494384105253,
+        "M3b": 27.443119205609005,
+        "M3b_dE": 7.7440250915215625,
+        "M4.med_far": 0.4469701729150335,
+        "M4.p90_far": 0.9507542193000033,
+        "M5.band25": 0.1152682834201389,
+        "M5.support": 0.7773445977105035,
+        "M6.psnr": 27.857203230976687,
+        "M6.psnr_far": 25.277888166255565,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "20261204-1405_geom_v1",
+        "tag": "geom_v1_nogain_audit"
+      },
+      {
+        "M1.mean": 10.11987109639483,
+        "M1.p90": 27.453697967529322,
+        "M1s.band": 1.6264755677737985,
+        "M1s.pano": 0.5641640645868014,
+        "M2": 0.028359307183159724,
+        "M2s": 0.11213662607996111,
+        "M3a": 7.76357469783665,
+        "M3a_dE": 0.981859941148093,
+        "M3b": 20.814984918383374,
+        "M3b_dE": 2.7405975545719454,
+        "M4.med_far": 0.6479599489880669,
+        "M4.p90_far": 0.8756013242547058,
+        "M5.band25": 0.1152682834201389,
+        "M5.support": 0.7773445977105035,
+        "M6.psnr": 35.89070707432429,
+        "M6.psnr_far": 34.51927865249844,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+        "run": "20261204-1405_geom_v1",
+        "tag": "geom_v1_nogain_fullres"
+      },
+      {
+        "M1.mean": 32.497153070207716,
+        "M1.p90": 114.86872863769534,
+        "M1s.band": 3.541173178612807,
+        "M1s.pano": 1.1056298960942712,
+        "M2": 0.043240865071614586,
+        "M2s": 0.3127496728023353,
+        "M3a": 9.106991777867144,
+        "M3a_dE": 3.7392741194617694,
+        "M3b": 27.057832018157953,
+        "M3b_dE": 8.038075972584902,
+        "M4.med_far": 0.7702615671629576,
+        "M4.p90_far": 0.9695908918298191,
+        "M5.band25": 0.05759769015842014,
+        "M5.support": 0.36686113145616317,
+        "M6.psnr": 27.00952015834918,
+        "M6.psnr_far": 29.920847358881183,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "trial_gain_ramp4",
+        "tag": "gain_ramp4_audit"
+      },
+      {
+        "M1.mean": 10.02856863695477,
+        "M1.p90": 30.44183349609375,
+        "M1s.band": 0.8770714083500136,
+        "M1s.pano": 0.2741250915817894,
+        "M2": 0.014723036024305556,
+        "M2s": 0.1159015835177933,
+        "M3a": 11.235928539967635,
+        "M3a_dE": 1.4528726443688242,
+        "M3b": 26.029811404197265,
+        "M3b_dE": 3.1142103076576513,
+        "M4.med_far": 0.8531889468090451,
+        "M4.p90_far": 0.9533443888999953,
+        "M5.band25": 0.05759769015842014,
+        "M5.support": 0.36686113145616317,
+        "M6.psnr": 39.035910269686966,
+        "M6.psnr_far": 30.5270251377885,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+        "run": "trial_gain_ramp4",
+        "tag": "gain_ramp4_fullres"
+      },
+      {
+        "M1.mean": 30.00481844504716,
+        "M1.p90": 94.93100967407227,
+        "M1s.band": 4.937691274805819,
+        "M1s.pano": 1.5795305594952112,
+        "M2": 0.06234571668836805,
+        "M2s": 0.3127496728023353,
+        "M3a": 8.172563922035483,
+        "M3a_dE": 3.2167255921551505,
+        "M3b": 28.166390194475586,
+        "M3b_dE": 8.226414776467259,
+        "M4.med_far": 0.7702615671629576,
+        "M4.p90_far": 0.9695908918298191,
+        "M5.band25": 0.08642747667100695,
+        "M5.support": 0.5622651841905382,
+        "M6.psnr": 25.56217865140358,
+        "M6.psnr_far": 28.123963548141262,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "trial_gain_ramp6",
+        "tag": "gain_ramp6_audit"
+      },
+      {
+        "M1.mean": 10.477406667241747,
+        "M1.p90": 30.483265686035153,
+        "M1s.band": 1.3345143565451625,
+        "M1s.pano": 0.43053862737946436,
+        "M2": 0.023284488254123263,
+        "M2s": 0.1159015835177933,
+        "M3a": 10.39938865845498,
+        "M3a_dE": 1.1205523126020758,
+        "M3b": 25.705257050804832,
+        "M3b_dE": 3.1168954055606117,
+        "M4.med_far": 0.8531889468090451,
+        "M4.p90_far": 0.9533443888999953,
+        "M5.band25": 0.08642747667100695,
+        "M5.support": 0.5622651841905382,
+        "M6.psnr": 36.94783878712962,
+        "M6.psnr_far": 29.384917431810585,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+        "run": "trial_gain_ramp6",
+        "tag": "gain_ramp6_fullres"
+      },
+      {
+        "M1.mean": 28.90841333839289,
+        "M1.p90": 85.19129638671875,
+        "M1s.band": 6.0740773165380215,
+        "M1s.pano": 2.0530221867366927,
+        "M2": 0.08528518676757812,
+        "M2s": 0.3127496728023353,
+        "M3a": 7.436627097886928,
+        "M3a_dE": 2.8365392834203136,
+        "M3b": 28.083834969221886,
+        "M3b_dE": 8.096113413548085,
+        "M4.med_far": 0.7702615671629576,
+        "M4.p90_far": 0.9695908918298191,
+        "M5.band25": 0.1152682834201389,
+        "M5.support": 0.7773445977105035,
+        "M6.psnr": 24.62412860654244,
+        "M6.psnr_far": 26.876520041090277,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "trial_gain_ramp8",
+        "tag": "gain_ramp8_audit"
+      },
+      {
+        "M1.mean": 10.638751943962303,
+        "M1.p90": 27.999576568603516,
+        "M1s.band": 1.7366330601570088,
+        "M1s.pano": 0.5980652448076534,
+        "M2": 0.02885140313042535,
+        "M2s": 0.1159015835177933,
+        "M3a": 9.280245876193767,
+        "M3a_dE": 0.9885100276279308,
+        "M3b": 24.444176642188875,
+        "M3b_dE": 3.056844163645056,
+        "M4.med_far": 0.8531889468090451,
+        "M4.p90_far": 0.9533443888999953,
+        "M5.band25": 0.1152682834201389,
+        "M5.support": 0.7773445977105035,
+        "M6.psnr": 35.49625813862261,
+        "M6.psnr_far": 28.56202251258443,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+        "run": "trial_gain_ramp8",
+        "tag": "gain_ramp8_fullres"
+      },
+      {
+        "M1.mean": 29.45075291710065,
+        "M1.p90": 75.42681884765625,
+        "M1s.band": 7.695542165288353,
+        "M1s.pano": 3.0658070863260107,
+        "M2": 0.15179951985677084,
+        "M2s": 0.3127496728023353,
+        "M3a": 7.10531765455027,
+        "M3a_dE": 2.5840924283451367,
+        "M3b": 28.528918578884692,
+        "M3b_dE": 7.975698071672918,
+        "M4.med_far": 0.7702615671629576,
+        "M4.p90_far": 0.9695908918298191,
+        "M5.band25": 0.17319488525390625,
+        "M5.support": 0.9858097500271268,
+        "M6.psnr": 23.46219961437852,
+        "M6.psnr_far": 25.251480885610196,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "trial_gain_ramp12",
+        "tag": "gain_ramp12_audit"
+      },
+      {
+        "M1.mean": 11.054591145421997,
+        "M1.p90": 25.98853302001953,
+        "M1s.band": 2.3374439395328634,
+        "M1s.pano": 0.9603292033824624,
+        "M2": 0.040775299072265625,
+        "M2s": 0.1159015835177933,
+        "M3a": 8.060744102357312,
+        "M3a_dE": 0.8939812011577071,
+        "M3b": 21.83136938695869,
+        "M3b_dE": 2.8839637595178345,
+        "M4.med_far": 0.8531889468090451,
+        "M4.p90_far": 0.9533443888999953,
+        "M5.band25": 0.17319488525390625,
+        "M5.support": 0.9858097500271268,
+        "M6.psnr": 33.640725754865976,
+        "M6.psnr_far": 27.505447300581324,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+        "run": "trial_gain_ramp12",
+        "tag": "gain_ramp12_fullres"
+      },
+      {
+        "M1.mean": 31.509032030966647,
+        "M1.p90": 74.88533172607428,
+        "M1s.band": 8.733584030316914,
+        "M1s.pano": 4.136422913041439,
+        "M2": 0.24727418687608507,
+        "M2s": 0.3127496728023353,
+        "M3a": 6.997417946183751,
+        "M3a_dE": 2.4562546329002646,
+        "M3b": 29.824705992336078,
+        "M3b_dE": 8.047654702574048,
+        "M4.med_far": 0.7702615671629576,
+        "M4.p90_far": 0.9695908918298191,
+        "M5.band25": 0.23148134019639757,
+        "M5.support": 0.9905607435438368,
+        "M6.psnr": 22.774555857036948,
+        "M6.psnr_far": 24.264899061619683,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+        "run": "trial_gain_ramp16",
+        "tag": "gain_ramp16_audit"
+      },
+      {
+        "M1.mean": 12.380287240270782,
+        "M1.p90": 29.023146629333496,
+        "M1s.band": 2.7320374828592136,
+        "M1s.pano": 1.3350435846727606,
+        "M2": 0.06768544514973958,
+        "M2s": 0.1159015835177933,
+        "M3a": 7.4330398864000475,
+        "M3a_dE": 0.8586963249638355,
+        "M3b": 21.543457549671032,
+        "M3b_dE": 2.740337809763393,
+        "M4.med_far": 0.8531889468090451,
+        "M4.p90_far": 0.9533443888999953,
+        "M5.band25": 0.23148134019639757,
+        "M5.support": 0.9905607435438368,
+        "M6.psnr": 32.55094350029817,
+        "M6.psnr_far": 26.892166258721733,
+        "flags": [],
+        "frames": "/home/a1/hik-4/hik-quad_gpu/data/replay/fullres_frames",
+        "run": "trial_gain_ramp16",
+        "tag": "gain_ramp16_fullres"
+      }
+    ]
+  },
+  "run_id": "20261204-1512_gain_v1",
+  "schema_version": 1,
+  "seam_mode": "soft",
+  "tech": "gain",
+  "version": 1
+}

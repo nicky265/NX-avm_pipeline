@@ -1,0 +1,82 @@
+[16:24:53.514] [INFO] live camera cfg cam0: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:24:53.514] [INFO] live camera cfg cam1: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:24:54.065] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:24:54.076] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:24:54.085] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:24:54.089] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:24:54.091] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.3 at 5000 Mbps
+[16:24:54.541] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:24:54.549] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:24:54.559] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:24:54.567] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:24:54.567] [INFO] opened MV-CB060-10UC-S [DB3391030] via USB 2-1.4 at 5000 Mbps
+[16:24:54.572] [INFO] live grab mode=raw (Camera::grabRaw, zero-copy) watchdog_soft_reconnect=on
+[16:24:54.592] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+[16:24:54.608] [INFO] capture thread cam1 (DB3391030) opened; device tick hz=0 (regression fallback)
+[16:24:54.641] [WARN] incomplete frame from DB3391027: transport=2087700 expected=3385600 lost_packets=0
+[16:24:54.641] [WARN] cam0 dropped an incomplete frame (total=1 run=1 transport=2087700/3385600)
+[16:24:58.852] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:58.852] [WARN] cam0 dropped an incomplete frame (total=2 run=1 transport=3054356/3385600)
+[16:24:58.953] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:58.953] [WARN] cam0 dropped an incomplete frame (total=3 run=2 transport=3054356/3385600)
+[16:24:59.053] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.053] [WARN] cam0 dropped an incomplete frame (total=4 run=3 transport=3054356/3385600)
+[16:24:59.156] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.156] [WARN] cam0 dropped an incomplete frame (total=5 run=4 transport=3054356/3385600)
+[16:24:59.252] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.252] [WARN] cam0 dropped an incomplete frame (total=6 run=5 transport=3054356/3385600)
+[16:24:59.351] [WARN] incomplete frame from DB3391027: transport=3021588 expected=3385600 lost_packets=0
+[16:24:59.351] [WARN] cam0 dropped an incomplete frame (total=7 run=6 transport=3021588/3385600)
+[16:24:59.455] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.455] [WARN] cam0 dropped an incomplete frame (total=8 run=7 transport=3054356/3385600)
+[16:24:59.552] [WARN] incomplete frame from DB3391027: transport=3087124 expected=3385600 lost_packets=0
+[16:24:59.552] [WARN] cam0 dropped an incomplete frame (total=9 run=8 transport=3087124/3385600)
+[16:24:59.654] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.654] [WARN] cam0 dropped an incomplete frame (total=10 run=9 transport=3054356/3385600)
+[16:24:59.752] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.752] [WARN] cam0 dropped an incomplete frame (total=11 run=10 transport=3054356/3385600)
+[16:24:59.853] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:24:59.853] [WARN] cam0 dropped an incomplete frame (total=12 run=11 transport=3054356/3385600)
+[16:24:59.952] [WARN] incomplete frame from DB3391027: transport=3087124 expected=3385600 lost_packets=0
+[16:24:59.952] [WARN] cam0 dropped an incomplete frame (total=13 run=12 transport=3087124/3385600)
+[16:25:00.052] [WARN] incomplete frame from DB3391027: transport=3087124 expected=3385600 lost_packets=0
+[16:25:00.052] [WARN] cam0 dropped an incomplete frame (total=14 run=13 transport=3087124/3385600)
+[16:25:00.158] [WARN] incomplete frame from DB3391027: transport=3070740 expected=3385600 lost_packets=0
+[16:25:00.158] [WARN] cam0 dropped an incomplete frame (total=15 run=14 transport=3070740/3385600)
+[16:25:00.252] [WARN] incomplete frame from DB3391027: transport=3087124 expected=3385600 lost_packets=0
+[16:25:00.252] [WARN] cam0 dropped an incomplete frame (total=16 run=15 transport=3087124/3385600)
+[16:25:00.352] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:25:00.352] [WARN] cam0 dropped an incomplete frame (total=17 run=16 transport=3054356/3385600)
+[16:25:00.452] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:25:00.453] [WARN] cam0 dropped an incomplete frame (total=18 run=17 transport=3054356/3385600)
+[16:25:00.552] [WARN] incomplete frame from DB3391027: transport=3087124 expected=3385600 lost_packets=0
+[16:25:00.553] [WARN] cam0 dropped an incomplete frame (total=19 run=18 transport=3087124/3385600)
+[16:25:00.652] [WARN] incomplete frame from DB3391027: transport=3087124 expected=3385600 lost_packets=0
+[16:25:00.653] [WARN] cam0 dropped an incomplete frame (total=20 run=19 transport=3087124/3385600)
+[16:25:00.752] [WARN] incomplete frame from DB3391027: transport=3054356 expected=3385600 lost_packets=0
+[16:25:00.752] [WARN] cam0 dropped an incomplete frame (total=21 run=20 transport=3054356/3385600)
+[16:25:00.752] [WARN] cam0 (DB3391027) incomplete watchdog: run of incomplete frames; incomplete=21 run=20 transport=3054356/3385600 lost_packets=0 without_complete=2001 ms reconnects=0 watchdog_reconnects=1; soft reconnect in 1000 ms
+[16:25:02.469] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:02.486] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:02.506] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:02.519] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:02.519] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.3 at 5000 Mbps
+[16:25:02.562] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+[16:25:03.970] [WARN] cam1 grab timeout (1 consecutive, 3000 ms each)
+[16:25:03.971] [WARN] cam1 (DB3391030) incomplete watchdog: no complete frame; incomplete=0 run=0 transport=0/0 lost_packets=0 without_complete=3202 ms reconnects=0 watchdog_reconnects=1; soft reconnect in 1000 ms
+[16:25:05.765] [WARN] cam0 grab timeout (1 consecutive, 3000 ms each)
+[16:25:05.765] [WARN] cam0 (DB3391027) incomplete watchdog: no complete frame; incomplete=21 run=0 transport=3054356/3385600 lost_packets=0 without_complete=3203 ms reconnects=1 watchdog_reconnects=2; soft reconnect in 2000 ms
+*******XOpenDisplay Fail ******* 
+capture_bench source=camera(2x BayerRG8 1840x1840 @ 10.000000 fps, software-trigger) cameras=2 size=1840x1840 duration=10s
+
+== capture_bench summary ==
+elapsed_s=10.150 sets=41 pair_ok=0 (0.000%) stale=0 timeouts=12 empty_sets=0 csv=/home/a1/hik-4/avm_pipeline/output/20261204-1640_sync_v1/logs/bench_softtrig_1840_10fps_c2_stagger.csv
+skew_ms: p50=87.005 p95=91.653 p99=98.622 max=98.622 n=41
+capture_to_set_ms: p50=0.057 p95=0.129 p99=6.735 max=6.735
+buffers: distinct=12 reused_slot_events=70 sets/buffer=3.417
+rss_bytes: start=66142208 peak=215064576 delta=148922368
+drop_reasons: skew 81.184097 ms exceeds 50.000000 ms=1 skew 85.314962 ms exceeds 50.000000 ms=1 skew 85.403392 ms exceeds 50.000000 ms=1 skew 85.796748 ms exceeds 50.000000 ms=1 skew 85.858693 ms exceeds 50.000000 ms=1 skew 85.912225 ms exceeds 50.000000 ms=1 skew 85.931192 ms exceeds 50.000000 ms=1 skew 85.961079 ms exceeds 50.000000 ms=1 skew 85.993003 ms exceeds 50.000000 ms=1 skew 86.022521 ms exceeds 50.000000 ms=1 skew 86.075730 ms exceeds 50.000000 ms=1 skew 86.095929 ms exceeds 50.000000 ms=1 skew 86.103639 ms exceeds 50.000000 ms=1 skew 86.117983 ms exceeds 50.000000 ms=1 skew 86.231258 ms exceeds 50.000000 ms=1 skew 86.240601 ms exceeds 50.000000 ms=1 skew 86.647981 ms exceeds 50.000000 ms=1 skew 86.690353 ms exceeds 50.000000 ms=1 skew 86.836099 ms exceeds 50.000000 ms=1 skew 86.951715 ms exceeds 50.000000 ms=1 skew 87.004991 ms exceeds 50.000000 ms=1 skew 87.020284 ms exceeds 50.000000 ms=1 skew 87.060070 ms exceeds 50.000000 ms=1 skew 87.092353 ms exceeds 50.000000 ms=1 skew 87.146243 ms exceeds 50.000000 ms=1 skew 87.148851 ms exceeds 50.000000 ms=1 skew 87.182730 ms exceeds 50.000000 ms=1 skew 87.214417 ms exceeds 50.000000 ms=1 skew 87.257635 ms exceeds 50.000000 ms=1 skew 87.260875 ms exceeds 50.000000 ms=1 skew 87.314846 ms exceeds 50.000000 ms=1 skew 87.369230 ms exceeds 50.000000 ms=1 skew 87.372542 ms exceeds 50.000000 ms=1 skew 87.492805 ms exceeds 50.000000 ms=1 skew 87.565962 ms exceeds 50.000000 ms=1 skew 87.814318 ms exceeds 50.000000 ms=1 skew 90.347835 ms exceeds 50.000000 ms=1 skew 91.652576 ms exceeds 50.000000 ms=2 skew 95.233772 ms exceeds 50.000000 ms=1 skew 98.622400 ms exceeds 50.000000 ms=1
+
+camera,frames,fps,interval_p50_ms,interval_p95_ms,interval_p99_ms
+0,41,10.008,99.946,103.985,190.997
+1,41,9.977,99.978,104.636,185.121

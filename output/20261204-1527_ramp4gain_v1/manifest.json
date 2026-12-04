@@ -1,0 +1,209 @@
+{
+  "calibration_src": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "calibration_src_run": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "checksums": {
+    "README.md": "sha256:f45f7f403fbf25a6ca7a182f942448b6835f280960f612f9b2e16fb8309e36a1",
+    "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+    "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+    "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+    "camera_0/weight.bin": "sha256:d3dc7283e9d5794f1218ccf649ec00eaacd8b843bf288760d04ea564fbcf36ea",
+    "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+    "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+    "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+    "camera_1/weight.bin": "sha256:1a30adc6c009bdada0329cbc27410fbea5034eff286d9e87a7546b6a51302c61",
+    "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+    "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+    "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+    "camera_2/weight.bin": "sha256:4e0bd257b7583ef0053b4ba87a61ac47fae6d2c629cd9299b0fd2ecb5deafba0",
+    "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+    "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+    "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+    "camera_3/weight.bin": "sha256:149f11298d87d156d600a7256711346bdce5f0564d27657e19fe3fcfe9d9c25e",
+    "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "metrics.json": "sha256:c4ace2205f478cfbd23eda3d5dc61f62dfb3789854df151567afc8b5c25a5fff"
+  },
+  "comparison": {
+    "caveats": [
+      "M1/M1*/M2 active pixels depend on the variant weights; a hard seam shrinks the active set and is not directly comparable to soft ramps.",
+      "M3.onpath is measured on the rendered panorama at the run's own seam line/equal-weight locus; a 16 px feather spreads the step.",
+      "evaluator M4/M6 definitions are being revised by another agent; numbers here are the current output, evaluator untouched."
+    ],
+    "frame_set": {
+      "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+      "n": 1,
+      "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85"
+    },
+    "knife_proxy": {
+      "definition": "per-row |I(left camera, round(x)-1) - I(right camera, round(x)+1)| on gain-applied per-camera panoramas",
+      "pooled_4seams": {
+        "new_path": {
+          "gain": {
+            "max": 121.0,
+            "p50": 6.0,
+            "p95": 49.0,
+            "rows_gt30": 298
+          },
+          "nogain": {
+            "max": 124.0,
+            "p50": 5.0,
+            "p95": 52.0,
+            "rows_gt30": 371
+          }
+        },
+        "old_path_on_gain": {
+          "gain": {
+            "max": 141.0,
+            "p50": 8.0,
+            "p95": 46.44999999999982,
+            "rows_gt30": 270
+          },
+          "nogain": {
+            "max": 132.0,
+            "p50": 3.0,
+            "p95": 48.0,
+            "rows_gt30": 299
+          }
+        },
+        "x_eq_line": {
+          "gain": {
+            "max": 248.0,
+            "p50": 10.0,
+            "p95": 165.0,
+            "rows_gt30": 1048
+          },
+          "nogain": {
+            "max": 250.0,
+            "p50": 18.0,
+            "p95": 182.0,
+            "rows_gt30": 1181
+          }
+        }
+      }
+    },
+    "table_markdown": "| 指标 | geom_v1 | ramp6gain | ramp4gain | seamgain |\n|---|---|---|---|---|\n| M1.mean ↓ | 25.48 | 30.00 | 32.50 | 14.52 |\n| M1.p90 ↓ | 62.43 | 94.93 | 114.87 | 43.66 |\n| M1*.band ↓ | 4.1403 | 4.9377 | 3.5412 | 0.1773 |\n| M2.frac ↓ | 0.0782 | 0.0623 | 0.0432 | 0.0027 |\n| M2*.frac (weight-invariant) ↓ | 0.3111 | 0.3127 | 0.3127 | 0.3127 |\n| M3.onpath.step p50 (灰阶) ↓ | 1.10 | 1.13 | 1.23 | 1.08 |\n| M3.onpath.step p95 (灰阶) ↓ | 6.39 | 6.25 | 6.39 | 4.60 |\n| M3.onpath.rows>30 | 2 | 2 | 1 | 1 |\n| M3a.step p50 (%) | 7.97 | 8.17 | 9.11 | 14.79 |\n| M5.holes | 0 | 0 | 0 | 0 |\n| M6.psnr (dB) | 24.44 | 25.34 | 26.82 | 24.27 |\n| M6.ssim | 0.9474 | 0.9577 | 0.9691 | 0.9471 |",
+    "variants": [
+      "geom_v1",
+      "ramp6gain",
+      "ramp4gain",
+      "seamgain"
+    ]
+  },
+  "created": "2026-12-04T15:27:13+08:00",
+  "feather_N": 16,
+  "file_count": 24,
+  "gain": {
+    "applied_gain_bgr_linear": {
+      "0": [
+        0.9706492951984876,
+        0.9706492951984876,
+        0.9706492951984876
+      ],
+      "1": [
+        0.8142415731660166,
+        0.8505738901337191,
+        0.8697108745580492
+      ],
+      "2": [
+        1.0381718722198374,
+        1.0381718722198374,
+        1.0381718722198374
+      ],
+      "3": [
+        1.0293507048015125,
+        1.0293507048015125,
+        1.0293507048015125
+      ]
+    },
+    "closure_residual_bgr": [
+      0.05568981223608067,
+      0.05073091179896316,
+      0.07048220406800955
+    ],
+    "closure_residual_luma": 0.06379871757268253,
+    "gain_json_sha256": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "note": "calibrated product; applied multiplicatively by render.py; no value edited.",
+    "source_run": "/home/a1/hik-4/avm_pipeline/20261204-1512_gain_v1",
+    "values_changed": false
+  },
+  "gain_mode": "per_camera",
+  "geometry": {
+    "geometry_unchanged": true,
+    "lut_byte_identical_to_geom_v1": true,
+    "lut_sha256": {
+      "camera_0/lut.bin": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "camera_1/lut.bin": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "camera_2/lut.bin": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "camera_3/lut.bin": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    },
+    "lut_source_run": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+    "note": "lut.bin / intrinsics.yml / extrinsics.yml copied byte-for-byte from 20261204-1405_geom_v1; only weight.bin and gain.json are new."
+  },
+  "git_sha": "unknown",
+  "output_h": 768,
+  "output_w": 3072,
+  "project_root": "/home/a1/hik-4",
+  "ramp": 4.0,
+  "run_id": "20261204-1527_ramp4gain_v1",
+  "schema_version": 1,
+  "seam": {
+    "mode": "soft",
+    "note": "no seam DP; photometric gain only"
+  },
+  "seam_mode": "soft",
+  "tech": "ramp4gain",
+  "verification": {
+    "lut_bin_sha256": {
+      "camera_0": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "camera_1": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "camera_2": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "camera_3": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    },
+    "lut_byte_identical_to_geom_v1": true,
+    "pack_verify_manifest": "ok",
+    "weights": {
+      "assertions": {
+        "holes": 0,
+        "map_invalid_where_weight_positive": 0,
+        "max_abs_sum_error": 2.9802322387695312e-08,
+        "negative_pixels": 0,
+        "sum_max": 1.0000000298023224,
+        "sum_min": 0.9999999701976776,
+        "weight_gt_one_pixels": 0,
+        "weight_sha256": [
+          "sha256:e137af71ba0e4e12c16d8f5b10741292e65289e94cfadd7723eebd9a7c51624d",
+          "sha256:b165626e94ac678ff72400688027d8c62ff311efeb2120445b3cc74de8347434",
+          "sha256:26641f9ca8553a00a12b1035e91d1e317a9c51d9b547094c47356ce07e428a51",
+          "sha256:f15142716f310ddefcce10268df42093efcff544de2fd04d5701e905dac3e127"
+        ],
+        "zero_coverage_pixels": 0
+      },
+      "scheme": "softmax ramp 4 deg",
+      "stats": null
+    }
+  },
+  "version": 1,
+  "weights": {
+    "assertions": {
+      "holes": 0,
+      "map_invalid_where_weight_positive": 0,
+      "max_abs_sum_error": 2.9802322387695312e-08,
+      "negative_pixels": 0,
+      "sum_max": 1.0000000298023224,
+      "sum_min": 0.9999999701976776,
+      "weight_gt_one_pixels": 0,
+      "weight_sha256": [
+        "sha256:e137af71ba0e4e12c16d8f5b10741292e65289e94cfadd7723eebd9a7c51624d",
+        "sha256:b165626e94ac678ff72400688027d8c62ff311efeb2120445b3cc74de8347434",
+        "sha256:26641f9ca8553a00a12b1035e91d1e317a9c51d9b547094c47356ce07e428a51",
+        "sha256:f15142716f310ddefcce10268df42093efcff544de2fd04d5701e905dac3e127"
+      ],
+      "zero_coverage_pixels": 0
+    },
+    "scheme": "softmax ramp 4 deg",
+    "stats": null
+  }
+}

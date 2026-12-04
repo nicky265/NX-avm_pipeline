@@ -1,0 +1,1861 @@
+{
+ "runs": {
+  "base_v1": {
+   "run_dir": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+   "metrics": {
+    "M1": {
+     "mean": 35.43591673963558,
+     "p90": 80.94125061035157,
+     "n": 1772155,
+     "frac": 0.751137203640408,
+     "excluded_frac": 0.1940697564019097
+    },
+    "M1_star": {
+     "pano": 6.733540909145069,
+     "band": 9.113968397036293
+    },
+    "M2": {
+     "frac": 0.38202328152126735,
+     "px": 901306,
+     "frac_of_active": 0.5085932099618826
+    },
+    "M2_star": {
+     "frac": 0.3265182922750359,
+     "n": 612909
+    },
+    "M3": {
+     "a_step_p50": 3.6229554542199898,
+     "a_step_p95": 56.11929474520922,
+     "a_dE_p50": 1.540709667440818,
+     "a_dE_p95": 16.47774244974475,
+     "b_step_p50": 22.830577501309737,
+     "b_dE_p50": 6.460611033625646,
+     "rows": 2949,
+     "hard_p95": 26.54005279541015,
+     "onpath": {
+      "step_p50": 0.9948806762695312,
+      "step_p75": 1.9178333282470703,
+      "step_p95": 7.104323577880859,
+      "step_max": 38.53556823730469,
+      "rows": 2940,
+      "rows_gt30": 4,
+      "frac_rows_gt30": 0.0013605442176870747,
+      "grad_ratio_p50": 0.7660450222934996,
+      "grad_ratio_p95": 2.5769419984168427,
+      "abrupt_rows": 96,
+      "abrupt_frac": 0.0326530612244898,
+      "abrupt_threshold": 3.0,
+      "step_threshold": 30.0,
+      "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+     }
+    },
+    "M3c": {
+     "shift_p50": 69.05070600652827,
+     "shift_p90": 160.11246047700348,
+     "dy_p50": 0.0,
+     "dx_p50": 32.0,
+     "resid_zero_p50": 14.631627991149475,
+     "resid_best_p50": 7.126220032218453,
+     "explained_frac": 0.4569983079261024,
+     "rows": 2947,
+     "flat_rows": 125,
+     "low_resp_rows": 0,
+     "no_window_rows": 0,
+     "boundary_rows": 503,
+     "dy_p90_abs": 24.0,
+     "near_shift_p50": 68.26419266350405,
+     "near_shift_p90": 158.14920621052033,
+     "near_dy_p50": 1.0115146870476428,
+     "near_dx_p50": 42.0,
+     "near_resid_zero_p50": 10.950537725595327,
+     "near_resid_best_p50": 5.548863804423726,
+     "near_explained_frac": 0.4354080227667527,
+     "near_rows": 1257,
+     "near_flat_rows": 3,
+     "near_low_resp_rows": 0,
+     "near_no_window_rows": 0,
+     "near_boundary_rows": 150,
+     "near_dy_p90_abs": 21.889991784660474,
+     "far_shift_p50": 103.57605900979242,
+     "far_shift_p90": 161.00931650062986,
+     "far_dy_p50": -5.5,
+     "far_dx_p50": 72.0,
+     "far_resid_zero_p50": 13.167722646006338,
+     "far_resid_best_p50": 7.814354759162956,
+     "far_explained_frac": 0.25732402833166046,
+     "far_rows": 1161,
+     "far_flat_rows": 99,
+     "far_low_resp_rows": 0,
+     "far_no_window_rows": 0,
+     "far_boundary_rows": 351,
+     "far_dy_p90_abs": 26.67486161799511,
+     "per_seam": [
+      {
+       "rows": 742,
+       "flat_rows": 26,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 62.914355780391304,
+       "shift_p90": 157.96738435960296,
+       "dx_p50": -6.5,
+       "dy_p50": -2.222802106151841,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 16.922740207352007,
+       "resid_best_p50": 10.799851101428478,
+       "explained_frac": 0.40854741336623007,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 78,
+       "seam": 0,
+       "pair": [
+        0,
+        3
+       ],
+       "mid_deg": 45.3
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 65.29931086925804,
+       "shift_p90": 156.9373267587804,
+       "dx_p50": -11.0,
+       "dy_p50": 2.09533605600574,
+       "dy_p90_abs": 24.85262548580374,
+       "resid_zero_p50": 6.12839607292122,
+       "resid_best_p50": 3.9061574829208268,
+       "explained_frac": 0.21279474257377018,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 63,
+       "seam": 1,
+       "pair": [
+        3,
+        2
+       ],
+       "mid_deg": 135.136
+      },
+      {
+       "rows": 669,
+       "flat_rows": 99,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 69.01849414748229,
+       "shift_p90": 160.17568479641346,
+       "dx_p50": 28.0,
+       "dy_p50": 0.06567193087437864,
+       "dy_p90_abs": 25.237836853167824,
+       "resid_zero_p50": 52.687140057970595,
+       "resid_best_p50": 13.91899649880149,
+       "explained_frac": 0.6493955568334853,
+       "explained_frac_p10": 0.051863699985001156,
+       "boundary_rows": 81,
+       "seam": 2,
+       "pair": [
+        2,
+        1
+       ],
+       "mid_deg": 225.054
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 137.5870525734273,
+       "shift_p90": 160.70478851262692,
+       "dx_p50": 122.0,
+       "dy_p50": 0.07911092217495651,
+       "dy_p90_abs": 21.042602465416305,
+       "resid_zero_p50": 11.160752420492106,
+       "resid_best_p50": 5.438325594521903,
+       "explained_frac": 0.4657029584705165,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 281,
+       "seam": 3,
+       "pair": [
+        1,
+        0
+       ],
+       "mid_deg": 315.219
+      }
+     ],
+     "params": {
+      "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+      "core_hc": 24,
+      "core_hr": 5,
+      "max_dx": 160,
+      "max_dy": 24,
+      "dy_step": 6,
+      "flat_grad_p95": 4.0,
+      "min_valid_frac": 0.7,
+      "min_resp": 0.1,
+      "near_phi_deg": -8.0,
+      "far_phi_deg": 8.0
+     },
+     "definition": {
+      "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+      "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+      "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+      "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+      "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+      "rows": "rows with a usable textured core",
+      "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+     }
+    },
+    "M4": {
+     "med": 5.791938681516283,
+     "p90": 12.679074482446119,
+     "med_far": 0.565701316094195,
+     "p90_far": 0.8985824470516687,
+     "med_dx": -0.03100769454951191,
+     "med_dy": 0.12163151592764798,
+     "frac_near": 0.8553054662379421,
+     "n_blocks": 311
+    },
+    "M5": {
+     "holes": 0,
+     "max_sumdev": 8.940696716308594e-08,
+     "mean_sumdev": 2.6826965460808378e-08,
+     "band25": 0.5,
+     "band05": 0.8430345323350694,
+     "support": 0.9005122714572482,
+     "footprint": [
+      0.4728376600477431,
+      0.47124014960394967,
+      0.47920778062608504,
+      0.478485107421875
+     ],
+     "wrap_ok": 0.004949141293764114
+    },
+    "M6": {
+     "psnr": 18.834364963084425,
+     "ssim": 0.8217801119552198,
+     "psnr_far": 21.97129991617523,
+     "psnr_cap": 99.0,
+     "mask_px": 646600,
+     "truth_basis": "ref: 20261204-1405_geom_v1"
+    },
+    "M7": {
+     "residual_p95": 37.85095939636229,
+     "residual_mean": 10.732045559270682,
+     "band_w_min": 0.02,
+     "band_px": 979440,
+     "n": 826194,
+     "ghost_ratio": 1.5018232488862469,
+     "seam_energy": 2.14435076713562,
+     "global_median": 1.4278316497802734,
+     "heuristic": true
+    },
+    "B": {
+     "gap_frac": 0.959349593495935,
+     "gap_frac_median": 0.43510990665462207,
+     "coverage": 0.12659594503325022,
+     "gap_frac_frame_min": 0.2229373682625715,
+     "inband_M1": 64.23870849609375,
+     "inband_M1_median": 54.22981262207031,
+     "split_px": 52.46394174402103,
+     "split_px_measured": 52.0,
+     "cover_frac": 0.12659594503325022,
+     "seam_index": 2,
+     "seam_pair": [
+      2,
+      1
+     ],
+     "seam_x_p50": 383.94,
+     "depth_mm": 3000.0,
+     "frames": 20,
+     "definition": {
+      "gap_frac": "fraction of the object's nominal +-40 px footprint NOT covered by dY>40 gray, i.e. the MISSING fraction (lower is better); matches the motion lab's historical gap_frac_at_nominal (ramp8 0.926, N=32 0.778).  A soft blend dilutes the object into two half-transparent copies, so a large gap_frac can mean 'ghosted', not 'gone' -- never read it alone",
+      "coverage": "1 - gap_frac, median over frames",
+      "inband_M1": "mean min(w_a,w_b)*|Y_a-Y_b| over the object's pixels inside the seam band (+-16 px): the ghost energy the fuser injects; lower is better",
+      "split_px": "distance between the object's two halves (median of per-camera column medians); geometry only, weight-invariant",
+      "cover_frac": "object pixels observed anywhere in +-200 px at dY>40, over the whole 768-row frame (diluted by the object's vertical extent, so ~0.15 for a bar)",
+      "pair_rule": "improvement requires gap_frac down AND inband_M1 down; one alone does not count"
+     }
+    }
+   },
+   "out": {
+    "out": {
+     "w": 3072,
+     "h": 768,
+     "focal": 488.923985
+    },
+    "frames": {
+     "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+     "n": 1,
+     "skew_ms": 0.0,
+     "median_dev": 0.0,
+     "mode": "image",
+     "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+     "sources": [
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+     ]
+    },
+    "band": {
+     "ramp_ref_deg": 8.0,
+     "w_min": 0.05,
+     "px": 735035,
+     "frac": 0.31154844495985246,
+     "source": "analytic_theta_field",
+     "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+    }
+   },
+   "seconds": 45.1
+  },
+  "geom_v1_ramp8": {
+   "run_dir": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+   "metrics": {
+    "M1": {
+     "mean": 25.477060569299855,
+     "p90": 62.42735290527344,
+     "n": 592841,
+     "frac": 0.25127877129448783,
+     "excluded_frac": 0.22680367363823783
+    },
+    "M1_star": {
+     "pano": 1.4476476613135274,
+     "band": 4.140305892207021
+    },
+    "M2": {
+     "frac": 0.07816823323567708,
+     "px": 184422,
+     "frac_of_active": 0.3110817234300597
+    },
+    "M2_star": {
+     "frac": 0.31107714937316977,
+     "n": 592824
+    },
+    "M3": {
+     "a_step_p50": 7.969586272699741,
+     "a_step_p95": 58.686044363311346,
+     "a_dE_p50": 2.8600494384105253,
+     "a_dE_p95": 17.801522538965006,
+     "b_step_p50": 27.443119205609005,
+     "b_dE_p50": 7.7440250915215625,
+     "rows": 3037,
+     "hard_p95": 21.737299346923823,
+     "onpath": {
+      "step_p50": 1.10137939453125,
+      "step_p75": 2.04730224609375,
+      "step_p95": 6.387841796875002,
+      "step_max": 32.54417419433594,
+      "rows": 2933,
+      "rows_gt30": 2,
+      "frac_rows_gt30": 0.0006818956699624957,
+      "grad_ratio_p50": 0.7891008956366115,
+      "grad_ratio_p95": 2.650084914727448,
+      "abrupt_rows": 90,
+      "abrupt_frac": 0.03068530514831231,
+      "abrupt_threshold": 3.0,
+      "step_threshold": 30.0,
+      "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+     }
+    },
+    "M3c": {
+     "shift_p50": 70.0094260146657,
+     "shift_p90": 154.00000218542243,
+     "dy_p50": 0.0,
+     "dx_p50": -18.0,
+     "resid_zero_p50": 19.38688997922244,
+     "resid_best_p50": 6.95152674054766,
+     "explained_frac": 0.5104104214915579,
+     "rows": 3046,
+     "flat_rows": 26,
+     "low_resp_rows": 0,
+     "no_window_rows": 0,
+     "boundary_rows": 223,
+     "dy_p90_abs": 24.0,
+     "near_shift_p50": 68.26419266350405,
+     "near_shift_p90": 158.14920621052033,
+     "near_dy_p50": 1.0115146870476428,
+     "near_dx_p50": 42.0,
+     "near_resid_zero_p50": 10.950537725595327,
+     "near_resid_best_p50": 5.548863804423726,
+     "near_explained_frac": 0.4354080227667527,
+     "near_rows": 1257,
+     "near_flat_rows": 3,
+     "near_low_resp_rows": 0,
+     "near_no_window_rows": 0,
+     "near_boundary_rows": 150,
+     "near_dy_p90_abs": 21.889991784660474,
+     "far_shift_p50": 96.71865999674255,
+     "far_shift_p90": 149.08028639206782,
+     "far_dy_p50": -5.571520897998369,
+     "far_dx_p50": -42.0,
+     "far_resid_zero_p50": 43.676864849437365,
+     "far_resid_best_p50": 8.213552029649694,
+     "far_explained_frac": 0.5698685809699869,
+     "far_rows": 1260,
+     "far_flat_rows": 0,
+     "far_low_resp_rows": 0,
+     "far_no_window_rows": 0,
+     "far_boundary_rows": 70,
+     "far_dy_p90_abs": 27.216598784734146,
+     "per_seam": [
+      {
+       "rows": 742,
+       "flat_rows": 26,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 57.096253082753904,
+       "shift_p90": 143.46805012740657,
+       "dx_p50": 0.0,
+       "dy_p50": -1.5479684944962535,
+       "dy_p90_abs": 25.581615051538414,
+       "resid_zero_p50": 34.965920172204505,
+       "resid_best_p50": 13.752904510164594,
+       "explained_frac": 0.43864954151417196,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 22,
+       "seam": 0,
+       "pair": [
+        0,
+        3
+       ],
+       "mid_deg": 45.3
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 65.69886117395049,
+       "shift_p90": 153.02634610075245,
+       "dx_p50": -35.0,
+       "dy_p50": 2.8830502493153314,
+       "dy_p90_abs": 24.184058886354098,
+       "resid_zero_p50": 3.9269391266616074,
+       "resid_best_p50": 2.637875362209507,
+       "explained_frac": 0.1366571974636922,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 64,
+       "seam": 1,
+       "pair": [
+        3,
+        2
+       ],
+       "mid_deg": 135.136
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 70.00689080305736,
+       "shift_p90": 135.1332675546625,
+       "dx_p50": -69.0,
+       "dy_p50": -1.0698684845970794,
+       "dy_p90_abs": 22.449319458076907,
+       "resid_zero_p50": 62.73372882762989,
+       "resid_best_p50": 12.075228006856424,
+       "explained_frac": 0.7188868264345138,
+       "explained_frac_p10": 0.16572011202573536,
+       "boundary_rows": 17,
+       "seam": 2,
+       "pair": [
+        2,
+        1
+       ],
+       "mid_deg": 225.054
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 103.98527388608713,
+       "shift_p90": 159.66820451250337,
+       "dx_p50": 98.0,
+       "dy_p50": -0.303997760001152,
+       "dy_p90_abs": 23.735988329949876,
+       "resid_zero_p50": 13.142446600640572,
+       "resid_best_p50": 5.091844134564166,
+       "explained_frac": 0.48155719978115313,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 120,
+       "seam": 3,
+       "pair": [
+        1,
+        0
+       ],
+       "mid_deg": 315.219
+      }
+     ],
+     "params": {
+      "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+      "core_hc": 24,
+      "core_hr": 5,
+      "max_dx": 160,
+      "max_dy": 24,
+      "dy_step": 6,
+      "flat_grad_p95": 4.0,
+      "min_valid_frac": 0.7,
+      "min_resp": 0.1,
+      "near_phi_deg": -8.0,
+      "far_phi_deg": 8.0
+     },
+     "definition": {
+      "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+      "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+      "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+      "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+      "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+      "rows": "rows with a usable textured core",
+      "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+     }
+    },
+    "M4": {
+     "med": 5.331327853338879,
+     "p90": 11.956398341638419,
+     "med_far": 0.4469701729150335,
+     "p90_far": 0.9507542193000033,
+     "med_dx": -0.00837693441196663,
+     "med_dy": -0.16155105893025024,
+     "frac_near": 0.8690909090909091,
+     "n_blocks": 275
+    },
+    "M5": {
+     "holes": 0,
+     "max_sumdev": 2.9802322387695312e-08,
+     "mean_sumdev": 1.1579501308429169e-08,
+     "band25": 0.1152682834201389,
+     "band05": 0.31155692206488717,
+     "support": 0.7773445977105035,
+     "footprint": [
+      0.44613096449110246,
+      0.44569651285807294,
+      0.44568167792426217,
+      0.44540447658962673
+     ],
+     "wrap_ok": 0.0010099492501467466
+    },
+    "M6": {
+     "psnr": 24.441735835976907,
+     "ssim": 0.9474306301904019,
+     "psnr_far": 25.248808441385204,
+     "psnr_cap": 99.0,
+     "mask_px": 650977,
+     "truth_basis": "ref: 20261204-1405_geom_v1"
+    },
+    "M7": {
+     "residual_p95": 16.87007656097412,
+     "residual_mean": 4.033980056093355,
+     "band_w_min": 0.02,
+     "band_px": 979440,
+     "n": 803199,
+     "ghost_ratio": 1.495469598435693,
+     "seam_energy": 2.328136920928955,
+     "global_median": 1.556793212890625,
+     "heuristic": true
+    },
+    "B": {
+     "gap_frac": 0.9239686841312857,
+     "gap_frac_median": 0.44431270701595904,
+     "coverage": 0.12749051849542808,
+     "gap_frac_frame_min": 0.39991719361638056,
+     "inband_M1": 56.736019134521484,
+     "inband_M1_median": 54.912322998046875,
+     "split_px": 52.46394174402103,
+     "split_px_measured": 52.0,
+     "cover_frac": 0.12749051849542808,
+     "seam_index": 2,
+     "seam_pair": [
+      2,
+      1
+     ],
+     "seam_x_p50": 383.94,
+     "depth_mm": 3000.0,
+     "frames": 20,
+     "definition": {
+      "gap_frac": "fraction of the object's nominal +-40 px footprint NOT covered by dY>40 gray, i.e. the MISSING fraction (lower is better); matches the motion lab's historical gap_frac_at_nominal (ramp8 0.926, N=32 0.778).  A soft blend dilutes the object into two half-transparent copies, so a large gap_frac can mean 'ghosted', not 'gone' -- never read it alone",
+      "coverage": "1 - gap_frac, median over frames",
+      "inband_M1": "mean min(w_a,w_b)*|Y_a-Y_b| over the object's pixels inside the seam band (+-16 px): the ghost energy the fuser injects; lower is better",
+      "split_px": "distance between the object's two halves (median of per-camera column medians); geometry only, weight-invariant",
+      "cover_frac": "object pixels observed anywhere in +-200 px at dY>40, over the whole 768-row frame (diluted by the object's vertical extent, so ~0.15 for a bar)",
+      "pair_rule": "improvement requires gap_frac down AND inband_M1 down; one alone does not count"
+     }
+    }
+   },
+   "out": {
+    "out": {
+     "w": 3072,
+     "h": 768,
+     "focal": 488.923985
+    },
+    "frames": {
+     "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+     "n": 1,
+     "skew_ms": 0.0,
+     "median_dev": 0.0,
+     "mode": "image",
+     "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+     "sources": [
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+     ]
+    },
+    "band": {
+     "ramp_ref_deg": 8.0,
+     "w_min": 0.05,
+     "px": 735035,
+     "frac": 0.31154844495985246,
+     "source": "analytic_theta_field",
+     "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+    }
+   },
+   "seconds": 45.1
+  },
+  "seam_v1": {
+   "run_dir": "/home/a1/hik-4/avm_pipeline/output/20261204-1505_seam_v1",
+   "metrics": {
+    "M1": {
+     "mean": 13.091278411554681,
+     "p90": 38.05833053588869,
+     "n": 34222,
+     "frac": 0.014505174424913194,
+     "excluded_frac": 0.44355901082356775
+    },
+    "M1_star": {
+     "pano": 0.04914298598045119,
+     "band": 0.1577378631653385
+    },
+    "M2": {
+     "frac": 0.002189212375217014,
+     "px": 5165,
+     "frac_of_active": 0.1509263047162644
+    },
+    "M2_star": {
+     "frac": 0.31107714937316977,
+     "n": 592824
+    },
+    "M3": {
+     "a_step_p50": 13.130445435587482,
+     "a_step_p95": 98.57462935611794,
+     "a_dE_p50": 3.99043443014669,
+     "a_dE_p95": 26.82096753433329,
+     "b_step_p50": 32.079818222827704,
+     "b_dE_p50": 7.95889502040831,
+     "rows": 2889,
+     "hard_p95": 53.279254150390585,
+     "onpath": {
+      "step_p50": 1.0932483673095703,
+      "step_p75": 2.142375946044922,
+      "step_p95": 5.1056579589843665,
+      "step_max": 32.349063873291016,
+      "rows": 2417,
+      "rows_gt30": 1,
+      "frac_rows_gt30": 0.0004137360364087712,
+      "grad_ratio_p50": 0.6791158133465077,
+      "grad_ratio_p95": 2.135930426055894,
+      "abrupt_rows": 26,
+      "abrupt_frac": 0.01075713694662805,
+      "abrupt_threshold": 3.0,
+      "step_threshold": 30.0,
+      "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+     }
+    },
+    "M3c": {
+     "shift_p50": 70.03570517957252,
+     "shift_p90": 150.93163658411302,
+     "dy_p50": 0.006859139881014156,
+     "dx_p50": -27.0,
+     "resid_zero_p50": 14.73139479377053,
+     "resid_best_p50": 5.027653152625877,
+     "explained_frac": 0.3926802853098043,
+     "rows": 2944,
+     "flat_rows": 128,
+     "low_resp_rows": 0,
+     "no_window_rows": 0,
+     "boundary_rows": 136,
+     "dy_p90_abs": 24.73039605405273,
+     "near_shift_p50": 46.647615158762406,
+     "near_shift_p90": 155.98636201171428,
+     "near_dy_p50": 0.0,
+     "near_dx_p50": -12.0,
+     "near_resid_zero_p50": 8.904814822857197,
+     "near_resid_best_p50": 4.060794530214963,
+     "near_explained_frac": 0.384638439602731,
+     "near_rows": 1260,
+     "near_flat_rows": 0,
+     "near_low_resp_rows": 0,
+     "near_no_window_rows": 0,
+     "near_boundary_rows": 83,
+     "near_dy_p90_abs": 25.259021343668056,
+     "far_shift_p50": 93.63909243390616,
+     "far_shift_p90": 152.0690632574555,
+     "far_dy_p50": 0.0,
+     "far_dx_p50": -33.0,
+     "far_resid_zero_p50": 12.336019676048439,
+     "far_resid_best_p50": 5.7758235477901,
+     "far_explained_frac": 0.023833591467248283,
+     "far_rows": 1132,
+     "far_flat_rows": 128,
+     "far_low_resp_rows": 0,
+     "far_no_window_rows": 0,
+     "far_boundary_rows": 45,
+     "far_dy_p90_abs": 26.18306350005408,
+     "per_seam": [
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 42.152594054995,
+       "shift_p90": 139.4117940855331,
+       "dx_p50": -11.0,
+       "dy_p50": -2.3399376743637017,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 27.835705606420557,
+       "resid_best_p50": 9.311578726601766,
+       "explained_frac": 0.46899108427138336,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 27,
+       "seam": 0,
+       "pair": [
+        0,
+        3
+       ],
+       "mid_deg": 45.3
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 44.00829476757632,
+       "shift_p90": 129.33078068602128,
+       "dx_p50": -41.0,
+       "dy_p50": 1.1106854028196014,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 4.505698573505962,
+       "resid_best_p50": 3.320819896084445,
+       "explained_frac": 0.23306759934778892,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 21,
+       "seam": 1,
+       "pair": [
+        3,
+        2
+       ],
+       "mid_deg": 135.136
+      },
+      {
+       "rows": 640,
+       "flat_rows": 128,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 72.00694410957877,
+       "shift_p90": 114.18860274377295,
+       "dx_p50": -70.0,
+       "dy_p50": 0.7946341348065996,
+       "dy_p90_abs": 24.995190940828476,
+       "resid_zero_p50": 47.31029344572054,
+       "resid_best_p50": 6.605496866719706,
+       "explained_frac": 0.834076816826028,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 0,
+       "seam": 2,
+       "pair": [
+        2,
+        1
+       ],
+       "mid_deg": 225.054
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 95.07656346751953,
+       "shift_p90": 159.11316727411344,
+       "dx_p50": 69.5,
+       "dy_p50": 0.41505764801613937,
+       "dy_p90_abs": 28.259760477411184,
+       "resid_zero_p50": 6.59331593546834,
+       "resid_best_p50": 5.612075765649756,
+       "explained_frac": 0.11983332298777194,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 88,
+       "seam": 3,
+       "pair": [
+        1,
+        0
+       ],
+       "mid_deg": 315.219
+      }
+     ],
+     "params": {
+      "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+      "core_hc": 24,
+      "core_hr": 5,
+      "max_dx": 160,
+      "max_dy": 24,
+      "dy_step": 6,
+      "flat_grad_p95": 4.0,
+      "min_valid_frac": 0.7,
+      "min_resp": 0.1,
+      "near_phi_deg": -8.0,
+      "far_phi_deg": 8.0
+     },
+     "definition": {
+      "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+      "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+      "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+      "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+      "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+      "rows": "rows with a usable textured core",
+      "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+     }
+    },
+    "M4": {
+     "med": 5.331327853338879,
+     "p90": 11.956398341638419,
+     "med_far": 0.4469701729150335,
+     "p90_far": 0.9507542193000033,
+     "med_dx": -0.00837693441196663,
+     "med_dy": -0.16155105893025024,
+     "frac_near": 0.8690909090909091,
+     "n_blocks": 275
+    },
+    "M5": {
+     "holes": 0,
+     "max_sumdev": 0.0,
+     "mean_sumdev": 0.0,
+     "band25": 0.011208428276909722,
+     "band05": 0.019154866536458332,
+     "support": 0.020041571723090276,
+     "footprint": [
+      0.26688724093967015,
+      0.23324796888563368,
+      0.27100584242078996,
+      0.24890051947699654
+     ],
+     "wrap_ok": 0.0
+    },
+    "M6": {
+     "psnr": 24.408283678531525,
+     "ssim": 0.943483416618058,
+     "psnr_far": 20.451533015815198,
+     "psnr_cap": 99.0,
+     "mask_px": 647790,
+     "truth_basis": "ref: 20261204-1405_geom_v1"
+    },
+    "M7": {
+     "residual_p95": 0.0,
+     "residual_mean": 0.14435133414005444,
+     "band_w_min": 0.02,
+     "band_px": 979440,
+     "n": 803199,
+     "ghost_ratio": 1.5188534031820118,
+     "seam_energy": 2.6118271350860596,
+     "global_median": 1.7196044921875,
+     "heuristic": true
+    },
+    "B": {
+     "gap_frac": 0.7773261065943993,
+     "gap_frac_median": 0.49685712134899124,
+     "coverage": 0.13033172277639235,
+     "gap_frac_frame_min": 0.3981105088828666,
+     "inband_M1": 9.565832138061523,
+     "inband_M1_median": 3.867358446121216,
+     "split_px": 52.46352199349741,
+     "split_px_measured": 52.0,
+     "cover_frac": 0.13033172277639235,
+     "seam_index": 2,
+     "seam_pair": [
+      2,
+      1
+     ],
+     "seam_x_p50": 461.0,
+     "depth_mm": 3000.0,
+     "frames": 20,
+     "definition": {
+      "gap_frac": "fraction of the object's nominal +-40 px footprint NOT covered by dY>40 gray, i.e. the MISSING fraction (lower is better); matches the motion lab's historical gap_frac_at_nominal (ramp8 0.926, N=32 0.778).  A soft blend dilutes the object into two half-transparent copies, so a large gap_frac can mean 'ghosted', not 'gone' -- never read it alone",
+      "coverage": "1 - gap_frac, median over frames",
+      "inband_M1": "mean min(w_a,w_b)*|Y_a-Y_b| over the object's pixels inside the seam band (+-16 px): the ghost energy the fuser injects; lower is better",
+      "split_px": "distance between the object's two halves (median of per-camera column medians); geometry only, weight-invariant",
+      "cover_frac": "object pixels observed anywhere in +-200 px at dY>40, over the whole 768-row frame (diluted by the object's vertical extent, so ~0.15 for a bar)",
+      "pair_rule": "improvement requires gap_frac down AND inband_M1 down; one alone does not count"
+     }
+    }
+   },
+   "out": {
+    "out": {
+     "w": 3072,
+     "h": 768,
+     "focal": 488.923985
+    },
+    "frames": {
+     "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+     "n": 1,
+     "skew_ms": 0.0,
+     "median_dev": 0.0,
+     "mode": "image",
+     "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+     "sources": [
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+     ]
+    },
+    "band": {
+     "ramp_ref_deg": 8.0,
+     "w_min": 0.05,
+     "px": 735035,
+     "frac": 0.31154844495985246,
+     "source": "analytic_theta_field",
+     "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+    }
+   },
+   "seconds": 44.3
+  },
+  "seamgain_v1": {
+   "run_dir": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_seamgain_v1",
+   "metrics": {
+    "M1": {
+     "mean": 14.51959684289453,
+     "p90": 43.65934448242188,
+     "n": 36022,
+     "frac": 0.015268113878038194,
+     "excluded_frac": 0.44349543253580725
+    },
+    "M1_star": {
+     "pano": 0.055252470704015254,
+     "band": 0.17734792645533937
+    },
+    "M2": {
+     "frac": 0.0026957194010416665,
+     "px": 6360,
+     "frac_of_active": 0.17655876964077508
+    },
+    "M2_star": {
+     "frac": 0.3127496728023353,
+     "n": 643342
+    },
+    "M3": {
+     "a_step_p50": 14.786740391494682,
+     "a_step_p95": 97.31941651972456,
+     "a_dE_p50": 4.287154217441366,
+     "a_dE_p95": 29.072713316053534,
+     "b_step_p50": 36.30337352126751,
+     "b_dE_p50": 9.241627576149758,
+     "rows": 2979,
+     "hard_p95": 35.24976501464843,
+     "onpath": {
+      "step_p50": 1.0849761962890625,
+      "step_p75": 1.8376903533935547,
+      "step_p95": 4.599728775024413,
+      "step_max": 31.72443389892578,
+      "rows": 2987,
+      "rows_gt30": 1,
+      "frac_rows_gt30": 0.00033478406427854036,
+      "grad_ratio_p50": 0.5217246200290537,
+      "grad_ratio_p95": 1.999959567655179,
+      "abrupt_rows": 29,
+      "abrupt_frac": 0.009708737864077669,
+      "abrupt_threshold": 3.0,
+      "step_threshold": 30.0,
+      "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+     }
+    },
+    "M3c": {
+     "shift_p50": 71.03993741726127,
+     "shift_p90": 150.4636247595436,
+     "dy_p50": 0.0,
+     "dx_p50": -21.0,
+     "resid_zero_p50": 15.883412243769719,
+     "resid_best_p50": 7.763906039974906,
+     "explained_frac": 0.33799304790303974,
+     "rows": 3072,
+     "flat_rows": 0,
+     "low_resp_rows": 0,
+     "no_window_rows": 0,
+     "boundary_rows": 158,
+     "dy_p90_abs": 24.0,
+     "near_shift_p50": 50.32891812864648,
+     "near_shift_p90": 156.46085772486356,
+     "near_dy_p50": 0.16306876991329322,
+     "near_dx_p50": 15.0,
+     "near_resid_zero_p50": 7.644021697144408,
+     "near_resid_best_p50": 4.7010532245769365,
+     "near_explained_frac": 0.2474707385850496,
+     "near_rows": 1260,
+     "near_flat_rows": 0,
+     "near_low_resp_rows": 0,
+     "near_no_window_rows": 0,
+     "near_boundary_rows": 95,
+     "near_dy_p90_abs": 24.338859142645457,
+     "far_shift_p50": 93.10051305311893,
+     "far_shift_p90": 152.0690632574555,
+     "far_dy_p50": -0.6824099581144738,
+     "far_dx_p50": -45.0,
+     "far_resid_zero_p50": 26.350802652318997,
+     "far_resid_best_p50": 12.951362767252888,
+     "far_explained_frac": 0.20059615552287613,
+     "far_rows": 1260,
+     "far_flat_rows": 0,
+     "far_low_resp_rows": 0,
+     "far_no_window_rows": 0,
+     "far_boundary_rows": 55,
+     "far_dy_p90_abs": 24.015619971464318,
+     "per_seam": [
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 41.79108559907395,
+       "shift_p90": 137.0426648151922,
+       "dx_p50": -11.0,
+       "dy_p50": -2.7301252174765827,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 29.036960743190527,
+       "resid_best_p50": 10.254671451595279,
+       "explained_frac": 0.36486870669788835,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 27,
+       "seam": 0,
+       "pair": [
+        0,
+        3
+       ],
+       "mid_deg": 45.3
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 45.39823785126467,
+       "shift_p90": 130.4341917456082,
+       "dx_p50": -41.0,
+       "dy_p50": 0.8845659122149356,
+       "dy_p90_abs": 23.838950063887115,
+       "resid_zero_p50": 4.796583613148936,
+       "resid_best_p50": 3.587882660152195,
+       "explained_frac": 0.23480835053142313,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 22,
+       "seam": 1,
+       "pair": [
+        3,
+        2
+       ],
+       "mid_deg": 135.136
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 76.15773105863909,
+       "shift_p90": 143.0,
+       "dx_p50": -70.0,
+       "dy_p50": 0.8213025198530672,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 35.907298609593525,
+       "resid_best_p50": 15.774842599722056,
+       "explained_frac": 0.541736221382716,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 3,
+       "seam": 2,
+       "pair": [
+        2,
+        1
+       ],
+       "mid_deg": 225.054
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 94.0,
+       "shift_p90": 159.45218719101973,
+       "dx_p50": 77.0,
+       "dy_p50": 0.8183025408470964,
+       "dy_p90_abs": 26.77179140155963,
+       "resid_zero_p50": 5.738551319895924,
+       "resid_best_p50": 5.091320982179441,
+       "explained_frac": 0.0,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 106,
+       "seam": 3,
+       "pair": [
+        1,
+        0
+       ],
+       "mid_deg": 315.219
+      }
+     ],
+     "params": {
+      "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+      "core_hc": 24,
+      "core_hr": 5,
+      "max_dx": 160,
+      "max_dy": 24,
+      "dy_step": 6,
+      "flat_grad_p95": 4.0,
+      "min_valid_frac": 0.7,
+      "min_resp": 0.1,
+      "near_phi_deg": -8.0,
+      "far_phi_deg": 8.0
+     },
+     "definition": {
+      "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+      "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+      "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+      "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+      "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+      "rows": "rows with a usable textured core",
+      "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+     }
+    },
+    "M4": {
+     "med": 6.036131800328161,
+     "p90": 12.192504189730935,
+     "med_far": 0.6073999900088383,
+     "p90_far": 0.9706400640508678,
+     "med_dx": -0.03351080332764056,
+     "med_dy": -0.07436086578383794,
+     "frac_near": 0.8855218855218855,
+     "n_blocks": 297
+    },
+    "M5": {
+     "holes": 0,
+     "max_sumdev": 0.0,
+     "mean_sumdev": 0.0,
+     "band25": 0.011136796739366319,
+     "band05": 0.019107818603515625,
+     "support": 0.02011320326063368,
+     "footprint": [
+      0.27803802490234375,
+      0.23468738132052952,
+      0.2625312805175781,
+      0.24485651652018228
+     ],
+     "wrap_ok": 0.0
+    },
+    "M6": {
+     "psnr": 24.273119518973747,
+     "ssim": 0.9470605560447114,
+     "psnr_far": 20.617878335597265,
+     "psnr_cap": 99.0,
+     "mask_px": 646978,
+     "truth_basis": "ref: 20261204-1405_geom_v1"
+    },
+    "M7": {
+     "residual_p95": 0.0,
+     "residual_mean": 0.15179369038859902,
+     "band_w_min": 0.02,
+     "band_px": 979440,
+     "n": 858777,
+     "ghost_ratio": 1.6312141819267298,
+     "seam_energy": 2.835017442703247,
+     "global_median": 1.7379798889160156,
+     "heuristic": true
+    },
+    "B": {
+     "gap_frac": 0.7841764528756399,
+     "gap_frac_median": 0.4594436916591388,
+     "coverage": 0.13230595386533667,
+     "gap_frac_frame_min": 0.4007452574525745,
+     "inband_M1": 3.898237943649292,
+     "inband_M1_median": 3.1935964822769165,
+     "split_px": 52.45884135359702,
+     "split_px_measured": 52.5,
+     "cover_frac": 0.13230595386533667,
+     "seam_index": 2,
+     "seam_pair": [
+      2,
+      1
+     ],
+     "seam_x_p50": 436.61,
+     "depth_mm": 3000.0,
+     "frames": 20,
+     "definition": {
+      "gap_frac": "fraction of the object's nominal +-40 px footprint NOT covered by dY>40 gray, i.e. the MISSING fraction (lower is better); matches the motion lab's historical gap_frac_at_nominal (ramp8 0.926, N=32 0.778).  A soft blend dilutes the object into two half-transparent copies, so a large gap_frac can mean 'ghosted', not 'gone' -- never read it alone",
+      "coverage": "1 - gap_frac, median over frames",
+      "inband_M1": "mean min(w_a,w_b)*|Y_a-Y_b| over the object's pixels inside the seam band (+-16 px): the ghost energy the fuser injects; lower is better",
+      "split_px": "distance between the object's two halves (median of per-camera column medians); geometry only, weight-invariant",
+      "cover_frac": "object pixels observed anywhere in +-200 px at dY>40, over the whole 768-row frame (diluted by the object's vertical extent, so ~0.15 for a bar)",
+      "pair_rule": "improvement requires gap_frac down AND inband_M1 down; one alone does not count"
+     }
+    }
+   },
+   "out": {
+    "out": {
+     "w": 3072,
+     "h": 768,
+     "focal": 488.923985
+    },
+    "frames": {
+     "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+     "n": 1,
+     "skew_ms": 0.0,
+     "median_dev": 0.0,
+     "mode": "image",
+     "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+     "sources": [
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+     ]
+    },
+    "band": {
+     "ramp_ref_deg": 8.0,
+     "w_min": 0.05,
+     "px": 735035,
+     "frac": 0.31154844495985246,
+     "source": "analytic_theta_field",
+     "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+    }
+   },
+   "seconds": 46.5
+  },
+  "seamgain32_v1": {
+   "run_dir": "/home/a1/hik-4/avm_pipeline/output/20261204-1725_seamgain32_v1",
+   "metrics": {
+    "M1": {
+     "mean": 17.699313470129233,
+     "p90": 53.126803207397465,
+     "n": 72108,
+     "frac": 0.0305633544921875,
+     "excluded_frac": 0.44230524698893225
+    },
+    "M1_star": {
+     "pano": 0.13425211659200703,
+     "band": 0.430918910891394
+    },
+    "M2": {
+     "frac": 0.006667243109809028,
+     "px": 15730,
+     "frac_of_active": 0.2181450047151495
+    },
+    "M2_star": {
+     "frac": 0.3127496728023353,
+     "n": 643342
+    },
+    "M3": {
+     "a_step_p50": 13.684721853336463,
+     "a_step_p95": 93.94489758040118,
+     "a_dE_p50": 4.061302522394527,
+     "a_dE_p95": 27.774329352028246,
+     "b_step_p50": 36.30337352126751,
+     "b_dE_p50": 9.241627576149758,
+     "rows": 2988,
+     "hard_p95": 31.72235488891601,
+     "onpath": {
+      "step_p50": 0.7855377197265625,
+      "step_p75": 1.6023101806640625,
+      "step_p95": 3.6988803863525392,
+      "step_max": 29.630970001220703,
+      "rows": 2987,
+      "rows_gt30": 0,
+      "frac_rows_gt30": 0.0,
+      "grad_ratio_p50": 0.4902181043216037,
+      "grad_ratio_p95": 2.028820293564013,
+      "abrupt_rows": 41,
+      "abrupt_frac": 0.013726146635420154,
+      "abrupt_threshold": 3.0,
+      "step_threshold": 30.0,
+      "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+     }
+    },
+    "M3c": {
+     "shift_p50": 71.03993741726127,
+     "shift_p90": 150.4636247595436,
+     "dy_p50": 0.0,
+     "dx_p50": -21.0,
+     "resid_zero_p50": 15.883412243769719,
+     "resid_best_p50": 7.763906039974906,
+     "explained_frac": 0.33799304790303974,
+     "rows": 3072,
+     "flat_rows": 0,
+     "low_resp_rows": 0,
+     "no_window_rows": 0,
+     "boundary_rows": 158,
+     "dy_p90_abs": 24.0,
+     "near_shift_p50": 50.32891812864648,
+     "near_shift_p90": 156.46085772486356,
+     "near_dy_p50": 0.16306876991329322,
+     "near_dx_p50": 15.0,
+     "near_resid_zero_p50": 7.644021697144408,
+     "near_resid_best_p50": 4.7010532245769365,
+     "near_explained_frac": 0.2474707385850496,
+     "near_rows": 1260,
+     "near_flat_rows": 0,
+     "near_low_resp_rows": 0,
+     "near_no_window_rows": 0,
+     "near_boundary_rows": 95,
+     "near_dy_p90_abs": 24.338859142645457,
+     "far_shift_p50": 93.10051305311893,
+     "far_shift_p90": 152.0690632574555,
+     "far_dy_p50": -0.6824099581144738,
+     "far_dx_p50": -45.0,
+     "far_resid_zero_p50": 26.350802652318997,
+     "far_resid_best_p50": 12.951362767252888,
+     "far_explained_frac": 0.20059615552287613,
+     "far_rows": 1260,
+     "far_flat_rows": 0,
+     "far_low_resp_rows": 0,
+     "far_no_window_rows": 0,
+     "far_boundary_rows": 55,
+     "far_dy_p90_abs": 24.015619971464318,
+     "per_seam": [
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 41.79108559907395,
+       "shift_p90": 137.0426648151922,
+       "dx_p50": -11.0,
+       "dy_p50": -2.7301252174765827,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 29.036960743190527,
+       "resid_best_p50": 10.254671451595279,
+       "explained_frac": 0.36486870669788835,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 27,
+       "seam": 0,
+       "pair": [
+        0,
+        3
+       ],
+       "mid_deg": 45.3
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 45.39823785126467,
+       "shift_p90": 130.4341917456082,
+       "dx_p50": -41.0,
+       "dy_p50": 0.8845659122149356,
+       "dy_p90_abs": 23.838950063887115,
+       "resid_zero_p50": 4.796583613148936,
+       "resid_best_p50": 3.587882660152195,
+       "explained_frac": 0.23480835053142313,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 22,
+       "seam": 1,
+       "pair": [
+        3,
+        2
+       ],
+       "mid_deg": 135.136
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 76.15773105863909,
+       "shift_p90": 143.0,
+       "dx_p50": -70.0,
+       "dy_p50": 0.8213025198530672,
+       "dy_p90_abs": 24.0,
+       "resid_zero_p50": 35.907298609593525,
+       "resid_best_p50": 15.774842599722056,
+       "explained_frac": 0.541736221382716,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 3,
+       "seam": 2,
+       "pair": [
+        2,
+        1
+       ],
+       "mid_deg": 225.054
+      },
+      {
+       "rows": 768,
+       "flat_rows": 0,
+       "low_resp_rows": 0,
+       "no_window_rows": 0,
+       "shift_p50": 94.0,
+       "shift_p90": 159.45218719101973,
+       "dx_p50": 77.0,
+       "dy_p50": 0.8183025408470964,
+       "dy_p90_abs": 26.77179140155963,
+       "resid_zero_p50": 5.738551319895924,
+       "resid_best_p50": 5.091320982179441,
+       "explained_frac": 0.0,
+       "explained_frac_p10": 0.0,
+       "boundary_rows": 106,
+       "seam": 3,
+       "pair": [
+        1,
+        0
+       ],
+       "mid_deg": 315.219
+      }
+     ],
+     "params": {
+      "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+      "core_hc": 24,
+      "core_hr": 5,
+      "max_dx": 160,
+      "max_dy": 24,
+      "dy_step": 6,
+      "flat_grad_p95": 4.0,
+      "min_valid_frac": 0.7,
+      "min_resp": 0.1,
+      "near_phi_deg": -8.0,
+      "far_phi_deg": 8.0
+     },
+     "definition": {
+      "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+      "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+      "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+      "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+      "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+      "rows": "rows with a usable textured core",
+      "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+     }
+    },
+    "M4": {
+     "med": 6.036131800328161,
+     "p90": 12.192504189730935,
+     "med_far": 0.6073999900088383,
+     "p90_far": 0.9706400640508678,
+     "med_dx": -0.03351080332764056,
+     "med_dy": -0.07436086578383794,
+     "frac_near": 0.8855218855218855,
+     "n_blocks": 297
+    },
+    "M5": {
+     "holes": 0,
+     "max_sumdev": 0.0,
+     "mean_sumdev": 0.0,
+     "band25": 0.021553463406032987,
+     "band05": 0.03763622707790799,
+     "support": 0.04094653659396701,
+     "footprint": [
+      0.28324635823567706,
+      0.23989571465386283,
+      0.26773961385091144,
+      0.2500648498535156
+     ],
+     "wrap_ok": 0.0
+    },
+    "M6": {
+     "psnr": 24.12493025586723,
+     "ssim": 0.9478986214062893,
+     "psnr_far": 20.685579245318884,
+     "psnr_cap": 99.0,
+     "mask_px": 647515,
+     "truth_basis": "ref: 20261204-1405_geom_v1"
+    },
+    "M7": {
+     "residual_p95": 1.10236206054687,
+     "residual_mean": 0.3688274007548642,
+     "band_w_min": 0.02,
+     "band_px": 979440,
+     "n": 858777,
+     "ghost_ratio": 1.6188329611745023,
+     "seam_energy": 2.7904465198516846,
+     "global_median": 1.7237396240234375,
+     "heuristic": true
+    },
+    "B": {
+     "gap_frac": 0.7841764528756399,
+     "gap_frac_median": 0.4594436916591388,
+     "coverage": 0.13230595386533667,
+     "gap_frac_frame_min": 0.4007452574525745,
+     "inband_M1": 12.880006790161133,
+     "inband_M1_median": 7.3879358768463135,
+     "split_px": 52.45884135359702,
+     "split_px_measured": 52.5,
+     "cover_frac": 0.13230595386533667,
+     "seam_index": 2,
+     "seam_pair": [
+      2,
+      1
+     ],
+     "seam_x_p50": 436.61,
+     "depth_mm": 3000.0,
+     "frames": 20,
+     "definition": {
+      "gap_frac": "fraction of the object's nominal +-40 px footprint NOT covered by dY>40 gray, i.e. the MISSING fraction (lower is better); matches the motion lab's historical gap_frac_at_nominal (ramp8 0.926, N=32 0.778).  A soft blend dilutes the object into two half-transparent copies, so a large gap_frac can mean 'ghosted', not 'gone' -- never read it alone",
+      "coverage": "1 - gap_frac, median over frames",
+      "inband_M1": "mean min(w_a,w_b)*|Y_a-Y_b| over the object's pixels inside the seam band (+-16 px): the ghost energy the fuser injects; lower is better",
+      "split_px": "distance between the object's two halves (median of per-camera column medians); geometry only, weight-invariant",
+      "cover_frac": "object pixels observed anywhere in +-200 px at dY>40, over the whole 768-row frame (diluted by the object's vertical extent, so ~0.15 for a bar)",
+      "pair_rule": "improvement requires gap_frac down AND inband_M1 down; one alone does not count"
+     }
+    }
+   },
+   "out": {
+    "out": {
+     "w": 3072,
+     "h": 768,
+     "focal": 488.923985
+    },
+    "frames": {
+     "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+     "n": 1,
+     "skew_ms": 0.0,
+     "median_dev": 0.0,
+     "mode": "image",
+     "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+     "sources": [
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+      "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+     ]
+    },
+    "band": {
+     "ramp_ref_deg": 8.0,
+     "w_min": 0.05,
+     "px": 735035,
+     "frac": 0.31154844495985246,
+     "source": "analytic_theta_field",
+     "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+    }
+   },
+   "seconds": 45.8
+  }
+ },
+ "same_seam": {
+  "geom_v1_ramp8": {
+   "M3a": {
+    "a_step_p50": 8.082001863299066,
+    "a_step_p95": 78.58986447669795,
+    "a_dE_p50": 2.590210034702143,
+    "a_dE_p95": 18.357023361326604,
+    "b_step_p50": 36.40843398693797,
+    "b_dE_p50": 9.325119539341063,
+    "rows": 2838,
+    "hard_p95": 28.06504535675049
+   },
+   "M3c": {
+    "shift_p50": 71.90628163588278,
+    "shift_p90": 150.73623346797987,
+    "dy_p50": 0.0,
+    "dx_p50": -21.0,
+    "resid_zero_p50": 20.008606735976425,
+    "resid_best_p50": 5.724229420481862,
+    "explained_frac": 0.5270686151101356,
+    "rows": 3072,
+    "flat_rows": 0,
+    "low_resp_rows": 0,
+    "no_window_rows": 0,
+    "boundary_rows": 158,
+    "dy_p90_abs": 24.0,
+    "near_shift_p50": 50.32891812864648,
+    "near_shift_p90": 156.10825505632093,
+    "near_dy_p50": 0.2639293845887444,
+    "near_dx_p50": 15.0,
+    "near_resid_zero_p50": 8.260162799008242,
+    "near_resid_best_p50": 5.038722266350593,
+    "near_explained_frac": 0.4044365483868636,
+    "near_rows": 1260,
+    "near_flat_rows": 0,
+    "near_low_resp_rows": 0,
+    "near_no_window_rows": 0,
+    "near_boundary_rows": 95,
+    "near_dy_p90_abs": 23.918622270763944,
+    "far_shift_p50": 93.10969305268489,
+    "far_shift_p90": 152.0690632574555,
+    "far_dy_p50": -1.496334566905288,
+    "far_dx_p50": -45.0,
+    "far_resid_zero_p50": 25.591291827755374,
+    "far_resid_best_p50": 6.100170007452265,
+    "far_explained_frac": 0.5014718104241646,
+    "far_rows": 1260,
+    "far_flat_rows": 0,
+    "far_low_resp_rows": 0,
+    "far_no_window_rows": 0,
+    "far_boundary_rows": 55,
+    "far_dy_p90_abs": 25.282286371909986,
+    "per_seam": [
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 41.7612260356422,
+      "shift_p90": 137.04263722311225,
+      "dx_p50": -11.0,
+      "dy_p50": -2.603223987774154,
+      "dy_p90_abs": 24.0,
+      "resid_zero_p50": 27.835705606420557,
+      "resid_best_p50": 9.319882872054627,
+      "explained_frac": 0.3936221062503532,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 27,
+      "seam": 0,
+      "pair": [
+       0,
+       3
+      ],
+      "mid_deg": 45.3
+     },
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 45.020633211182044,
+      "shift_p90": 130.171799538952,
+      "dx_p50": -41.0,
+      "dy_p50": 0.8958058986611861,
+      "dy_p90_abs": 23.82706692717122,
+      "resid_zero_p50": 4.583622578974371,
+      "resid_best_p50": 3.4015126555116026,
+      "explained_frac": 0.2259345251562037,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 22,
+      "seam": 1,
+      "pair": [
+       3,
+       2
+      ],
+      "mid_deg": 135.136
+     },
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 77.06587789452493,
+      "shift_p90": 143.0,
+      "dx_p50": -70.0,
+      "dy_p50": 0.0,
+      "dy_p90_abs": 26.86603737132423,
+      "resid_zero_p50": 37.741349701781374,
+      "resid_best_p50": 7.034686439354103,
+      "explained_frac": 0.7913176943898228,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 3,
+      "seam": 2,
+      "pair": [
+       2,
+       1
+      ],
+      "mid_deg": 225.054
+     },
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 93.7709976485267,
+      "shift_p90": 159.4264442003,
+      "dx_p50": 77.0,
+      "dy_p50": 0.6719942151111964,
+      "dy_p90_abs": 24.0,
+      "resid_zero_p50": 10.914482436813675,
+      "resid_best_p50": 5.72187907078883,
+      "explained_frac": 0.5191887898019019,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 106,
+      "seam": 3,
+      "pair": [
+       1,
+       0
+      ],
+      "mid_deg": 315.219
+     }
+    ],
+    "params": {
+     "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+     "core_hc": 24,
+     "core_hr": 5,
+     "max_dx": 160,
+     "max_dy": 24,
+     "dy_step": 6,
+     "flat_grad_p95": 4.0,
+     "min_valid_frac": 0.7,
+     "min_resp": 0.1,
+     "near_phi_deg": -8.0,
+     "far_phi_deg": 8.0
+    },
+    "definition": {
+     "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+     "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+     "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+     "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+     "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+     "rows": "rows with a usable textured core",
+     "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+    }
+   }
+  },
+  "seamgain32_v1": {
+   "M3a": {
+    "a_step_p50": 13.684721853336463,
+    "a_step_p95": 93.94489758040118,
+    "a_dE_p50": 4.061302522394527,
+    "a_dE_p95": 27.774329352028246,
+    "b_step_p50": 36.30337352126751,
+    "b_dE_p50": 9.241627576149758,
+    "rows": 2988,
+    "hard_p95": 31.72235488891601
+   },
+   "M3c": {
+    "shift_p50": 71.03993741726127,
+    "shift_p90": 150.4636247595436,
+    "dy_p50": 0.0,
+    "dx_p50": -21.0,
+    "resid_zero_p50": 15.883412243769719,
+    "resid_best_p50": 7.763906039974906,
+    "explained_frac": 0.33799304790303974,
+    "rows": 3072,
+    "flat_rows": 0,
+    "low_resp_rows": 0,
+    "no_window_rows": 0,
+    "boundary_rows": 158,
+    "dy_p90_abs": 24.0,
+    "near_shift_p50": 50.32891812864648,
+    "near_shift_p90": 156.46085772486356,
+    "near_dy_p50": 0.16306876991329322,
+    "near_dx_p50": 15.0,
+    "near_resid_zero_p50": 7.644021697144408,
+    "near_resid_best_p50": 4.7010532245769365,
+    "near_explained_frac": 0.2474707385850496,
+    "near_rows": 1260,
+    "near_flat_rows": 0,
+    "near_low_resp_rows": 0,
+    "near_no_window_rows": 0,
+    "near_boundary_rows": 95,
+    "near_dy_p90_abs": 24.338859142645457,
+    "far_shift_p50": 93.10051305311893,
+    "far_shift_p90": 152.0690632574555,
+    "far_dy_p50": -0.6824099581144738,
+    "far_dx_p50": -45.0,
+    "far_resid_zero_p50": 26.350802652318997,
+    "far_resid_best_p50": 12.951362767252888,
+    "far_explained_frac": 0.20059615552287613,
+    "far_rows": 1260,
+    "far_flat_rows": 0,
+    "far_low_resp_rows": 0,
+    "far_no_window_rows": 0,
+    "far_boundary_rows": 55,
+    "far_dy_p90_abs": 24.015619971464318,
+    "per_seam": [
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 41.79108559907395,
+      "shift_p90": 137.0426648151922,
+      "dx_p50": -11.0,
+      "dy_p50": -2.7301252174765827,
+      "dy_p90_abs": 24.0,
+      "resid_zero_p50": 29.036960743190527,
+      "resid_best_p50": 10.254671451595279,
+      "explained_frac": 0.36486870669788835,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 27,
+      "seam": 0,
+      "pair": [
+       0,
+       3
+      ],
+      "mid_deg": 45.3
+     },
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 45.39823785126467,
+      "shift_p90": 130.4341917456082,
+      "dx_p50": -41.0,
+      "dy_p50": 0.8845659122149356,
+      "dy_p90_abs": 23.838950063887115,
+      "resid_zero_p50": 4.796583613148936,
+      "resid_best_p50": 3.587882660152195,
+      "explained_frac": 0.23480835053142313,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 22,
+      "seam": 1,
+      "pair": [
+       3,
+       2
+      ],
+      "mid_deg": 135.136
+     },
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 76.15773105863909,
+      "shift_p90": 143.0,
+      "dx_p50": -70.0,
+      "dy_p50": 0.8213025198530672,
+      "dy_p90_abs": 24.0,
+      "resid_zero_p50": 35.907298609593525,
+      "resid_best_p50": 15.774842599722056,
+      "explained_frac": 0.541736221382716,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 3,
+      "seam": 2,
+      "pair": [
+       2,
+       1
+      ],
+      "mid_deg": 225.054
+     },
+     {
+      "rows": 768,
+      "flat_rows": 0,
+      "low_resp_rows": 0,
+      "no_window_rows": 0,
+      "shift_p50": 94.0,
+      "shift_p90": 159.45218719101973,
+      "dx_p50": 77.0,
+      "dy_p50": 0.8183025408470964,
+      "dy_p90_abs": 26.77179140155963,
+      "resid_zero_p50": 5.738551319895924,
+      "resid_best_p50": 5.091320982179441,
+      "explained_frac": 0.0,
+      "explained_frac_p10": 0.0,
+      "boundary_rows": 106,
+      "seam": 3,
+      "pair": [
+       1,
+       0
+      ],
+      "mid_deg": 315.219
+     }
+    ],
+    "params": {
+     "search": "SSD (cv2.matchTemplate) over a +-96 px strip, parabolic sub-pixel, then +-0.5 px MAD refine",
+     "core_hc": 24,
+     "core_hr": 5,
+     "max_dx": 160,
+     "max_dy": 24,
+     "dy_step": 6,
+     "flat_grad_p95": 4.0,
+     "min_valid_frac": 0.7,
+     "min_resp": 0.1,
+     "near_phi_deg": -8.0,
+     "far_phi_deg": 8.0
+    },
+    "definition": {
+     "shift": "|s| in pano px, s solves A(p) ~= B(p+s); local disparity between the two cameras' views of the same surface",
+     "dy_p50": "signed s_y (px); constant across rows => unmodelled pitch",
+     "resid_zero_p50": "mean |Y_a - Y_b| (gray levels) over the core window with no shift (the M3a/M3b style comparison)",
+     "resid_best_p50": "mean |Y_a - Y_b(p+s)| at the optimal shift (photometric residual after geometry is removed)",
+     "explained_frac": "median over rows of 1 - resid_best/resid_zero; >=0.8 geometry-dominated, <=0.3 photometry-dominated",
+     "rows": "rows with a usable textured core",
+     "note": "rows with flat texture / low phase response / clipped validity are counted, never silently dropped"
+    }
+   }
+  }
+ }
+}

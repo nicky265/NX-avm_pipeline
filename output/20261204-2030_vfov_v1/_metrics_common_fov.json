@@ -1,0 +1,464 @@
+{
+  "title": "3072x1166 vs delivered 3072x768 — common vertical FOV comparison",
+  "scope": "common FOV = 1166 rows 199..966 == delivered 768 rows 0..767 (same focal 488.923985 px, same vertical mapping; only row count was extended)",
+  "method": {
+    "frames": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840 (single 1840x1840 frame set, static)",
+    "baseline": "avm_pipeline/20261204-1405_geom_v1",
+    "m6_truth": "fixed reference weights: --ref-weights avm_pipeline/20261204-1405_geom_v1 (never the run itself)",
+    "delivered_candidate": "avm_pipeline/20261204-1755_final_v1 evaluated at 3072x768",
+    "vfov_candidate_common_fov": "/tmp/vfov_work/common768 = rows 199..966 of avm_pipeline/20261204-2030_vfov_v1 (lut/weight cropped, seam_paths cropped), so both candidates are 3072x768 with the identical fixed-truth run",
+    "eval_cli": "avm_pipeline/tools/avm_eval.py --run <run> --baseline avm_pipeline/20261204-1405_geom_v1 --ref-weights avm_pipeline/20261204-1405_geom_v1 --frames hik-quad_gpu/data/audit-1840 --out <outdir> --no-run-json",
+    "raw_outputs": [
+      "/tmp/vfov_work/eval_final768/20261204-1755_final_v1/20261204-1755_final_v1_metrics.json",
+      "/tmp/vfov_work/eval_common768/common768/common768_metrics.json"
+    ]
+  },
+  "table": [
+    {
+      "metric": "M1*.band (ghost energy in fixed ref band, lower=better)",
+      "delivered_768": 0.430918910891394,
+      "vfov_1166_shared_rows": 0.3769069084131772,
+      "delta": -0.0540120024782168,
+      "delta_pct_of_delivered": -12.534145314367425,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M1*.pano",
+      "delivered_768": 0.13425211659200703,
+      "vfov_1166_shared_rows": 0.11742476121075088,
+      "delta": -0.016827355381256154,
+      "delta_pct_of_delivered": -12.534145314367434,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M1.mean",
+      "delivered_768": 17.699313470129233,
+      "vfov_1166_shared_rows": 15.561666225230594,
+      "delta": -2.1376472448986394,
+      "delta_pct_of_delivered": -12.077571531270422,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M7.residual p95 (lower=better)",
+      "delivered_768": 1.10236206054687,
+      "vfov_1166_shared_rows": 1.2332115173339764,
+      "delta": 0.13084945678710636,
+      "delta_pct_of_delivered": 11.869916561006583,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M7.residual mean",
+      "delivered_768": 0.3688274007548642,
+      "vfov_1166_shared_rows": 0.32259802535303345,
+      "delta": -0.04622937540183075,
+      "delta_pct_of_delivered": -12.534148847730659,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M7.ghost ratio",
+      "delivered_768": 1.6188329611745023,
+      "vfov_1166_shared_rows": 1.6109918715683404,
+      "delta": -0.00784108960616181,
+      "delta_pct_of_delivered": -0.48436681203185483,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M3.onpath.step p50 %",
+      "delivered_768": 0.7855377197265625,
+      "vfov_1166_shared_rows": 0.6957168579101562,
+      "delta": -0.08982086181640625,
+      "delta_pct_of_delivered": -11.434315572735573,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M3.onpath.step p95 %",
+      "delivered_768": 3.6988803863525392,
+      "vfov_1166_shared_rows": 3.768817138671871,
+      "delta": 0.06993675231933194,
+      "delta_pct_of_delivered": 1.8907546342231538,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M3.onpath.grad_ratio p95",
+      "delivered_768": 2.028820293564013,
+      "vfov_1166_shared_rows": 2.019069459396429,
+      "delta": -0.009750834167584266,
+      "delta_pct_of_delivered": -0.4806159618235605,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M3.onpath.abrupt frac",
+      "delivered_768": 0.013726146635420154,
+      "vfov_1166_shared_rows": 0.012395309882747068,
+      "delta": -0.0013308367526730855,
+      "delta_pct_of_delivered": -9.695632634718308,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M3a.step p50 %",
+      "delivered_768": 13.684721853336463,
+      "vfov_1166_shared_rows": 9.449178565754584,
+      "delta": -4.235543287581878,
+      "delta_pct_of_delivered": -30.950890584226332,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M3b.step p50 %",
+      "delivered_768": 36.30337352126751,
+      "vfov_1166_shared_rows": 36.566988648264925,
+      "delta": 0.26361512699741496,
+      "delta_pct_of_delivered": 0.726144987167603,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M2.frac",
+      "delivered_768": 0.006667243109809028,
+      "vfov_1166_shared_rows": 0.005133310953776042,
+      "delta": -0.001533932156032986,
+      "delta_pct_of_delivered": -23.006993006993003,
+      "better_when": "lower"
+    },
+    {
+      "metric": "M4.med_far px",
+      "delivered_768": 0.6073999900088383,
+      "vfov_1166_shared_rows": 0.6073999900088383,
+      "delta": 0.0,
+      "delta_pct_of_delivered": 0.0,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M5.band05",
+      "delivered_768": 0.03763622707790799,
+      "vfov_1166_shared_rows": 0.037624359130859375,
+      "delta": -1.1867947048611882e-05,
+      "delta_pct_of_delivered": -0.0315333070555795,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M6.psnr dB (fixed truth ref=20261204-1405_geom_v1)",
+      "delivered_768": 24.12493025586723,
+      "vfov_1166_shared_rows": 24.571277341856565,
+      "delta": 0.44634708598933415,
+      "delta_pct_of_delivered": 1.850148710298475,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M6.ssim",
+      "delivered_768": 0.9478986214062893,
+      "vfov_1166_shared_rows": 0.9530365995823806,
+      "delta": 0.005137978176091296,
+      "delta_pct_of_delivered": 0.5420387855896089,
+      "better_when": "higher"
+    },
+    {
+      "metric": "M6.psnr_far dB",
+      "delivered_768": 20.685579245318884,
+      "vfov_1166_shared_rows": 20.75370791642626,
+      "delta": 0.06812867110737741,
+      "delta_pct_of_delivered": 0.32935346068587773,
+      "better_when": "higher"
+    }
+  ],
+  "acceptance": {
+    "delivered": {
+      "L1_pass": false,
+      "L2_pass": false,
+      "note": "wide dynamic metrics M3a/M3b/M2/M1*band are 'must_improve vs geom_v1 baseline' gates; both candidates fail the same gates, which is the documented window-crossing metric artifact"
+    },
+    "vfov_common_fov": {
+      "L1_pass": false,
+      "L2_pass": false
+    },
+    "comparison_is_relative": "the two candidates are compared to each other on the identical geometry/frames/truth; the L1/L2 gates compare each run to the source-geometry baseline and are not a candidate-vs-candidate verdict"
+  },
+  "vfov16_unique_rows_only_diagnostic": {
+    "note": "no baseline exists for the added rows; numbers are diagnostics, not gate metrics",
+    "added_rows_upper_y0_198": {
+      "rows": [
+        0,
+        198
+      ],
+      "pixels": 611328,
+      "nonzero_weight_cams_hist": {
+        "1": 586327,
+        "2": 25001
+      },
+      "valid_cams_hist": {
+        "2": 508178,
+        "3": 103150
+      },
+      "coverage": 1.0,
+      "three_cam_valid_pixels": 103150,
+      "three_cam_nonzero_weight_pixels": 0,
+      "max_nonzero_weight_cams": 2,
+      "winner_switch_boundary_px": 807,
+      "winner_switch_step_p50": 1.0,
+      "winner_switch_step_p95": 2.4729995727539062,
+      "single_cam_step_p50": null,
+      "single_cam_step_p95": null,
+      "pair_01_overlap_px": 5757,
+      "pair_01_d_p50": 1.897003173828125,
+      "pair_01_ghost": 0.5733345746994019,
+      "pair_03_overlap_px": 5749,
+      "pair_03_d_p50": 7.69000244140625,
+      "pair_03_ghost": 2.1920409202575684,
+      "pair_12_overlap_px": 5761,
+      "pair_12_d_p50": 3.673004150390625,
+      "pair_12_ghost": 1.1967426538467407,
+      "pair_23_overlap_px": 5746,
+      "pair_23_d_p50": 4.0,
+      "pair_23_ghost": 1.0928372144699097,
+      "overlap_px": 23013,
+      "ghost_mean": 1.2637388408184052
+    },
+    "shared_rows_y199_966": {
+      "rows": [
+        199,
+        966
+      ],
+      "pixels": 2359296,
+      "nonzero_weight_cams_hist": {
+        "1": 2262570,
+        "2": 96726
+      },
+      "valid_cams_hist": {
+        "1": 22270,
+        "2": 2175970,
+        "3": 161056
+      },
+      "coverage": 1.0,
+      "three_cam_valid_pixels": 161056,
+      "three_cam_nonzero_weight_pixels": 0,
+      "max_nonzero_weight_cams": 2,
+      "winner_switch_boundary_px": 3503,
+      "winner_switch_step_p50": 1.2880020141601562,
+      "winner_switch_step_p95": 6.587005233764648,
+      "single_cam_step_p50": 2.948507308959961,
+      "single_cam_step_p95": 29.292401218414287,
+      "pair_01_overlap_px": 22159,
+      "pair_01_d_p50": 5.1569976806640625,
+      "pair_01_ghost": 4.476376533508301,
+      "pair_03_overlap_px": 22194,
+      "pair_03_d_p50": 10.897001266479492,
+      "pair_03_ghost": 6.383722305297852,
+      "pair_12_overlap_px": 22241,
+      "pair_12_d_p50": 0.0,
+      "pair_12_ghost": 5.634129524230957,
+      "pair_23_overlap_px": 22173,
+      "pair_23_d_p50": 2.9999961853027344,
+      "pair_23_ghost": 1.4787415266036987,
+      "overlap_px": 88767,
+      "ghost_mean": 4.493242472410202
+    },
+    "added_rows_floor_y967_1165": {
+      "rows": [
+        967,
+        1165
+      ],
+      "pixels": 611328,
+      "nonzero_weight_cams_hist": {
+        "1": 586376,
+        "2": 24952
+      },
+      "valid_cams_hist": {
+        "2": 575319,
+        "3": 36009
+      },
+      "coverage": 1.0,
+      "three_cam_valid_pixels": 36009,
+      "three_cam_nonzero_weight_pixels": 0,
+      "max_nonzero_weight_cams": 2,
+      "winner_switch_boundary_px": 840,
+      "winner_switch_step_p50": 1.18499755859375,
+      "winner_switch_step_p95": 3.700989532470703,
+      "single_cam_step_p50": null,
+      "single_cam_step_p95": null,
+      "pair_01_overlap_px": 5750,
+      "pair_01_d_p50": 6.4355010986328125,
+      "pair_01_ghost": 2.8541059494018555,
+      "pair_03_overlap_px": 5767,
+      "pair_03_d_p50": 3.05999755859375,
+      "pair_03_ghost": 0.8854104280471802,
+      "pair_12_overlap_px": 5751,
+      "pair_12_d_p50": 70.56501007080078,
+      "pair_12_ghost": 19.74215316772461,
+      "pair_23_overlap_px": 5751,
+      "pair_23_d_p50": 1.4840011596679688,
+      "pair_23_ghost": 0.477321058511734,
+      "overlap_px": 23019,
+      "ghost_mean": 5.989747650921345
+    },
+    "seam_step_along_dp_path": {
+      "cam0-cam3": {
+        "path_top": 2005.0,
+        "path_bottom": 1981.0,
+        "upper_band_y0_300_step_p50": 2.0214996337890625,
+        "upper_band_y0_300_step_p95": 7.011301422119141,
+        "shared_y199_967_step_p50": 3.2990026473999023,
+        "shared_y199_967_step_p95": 19.809653091430654,
+        "floor_band_y967_1166_step_p50": 1.1740036010742188,
+        "floor_band_y967_1166_step_p95": 3.4740997314453126
+      },
+      "cam3-cam2": {
+        "path_top": 2744.0,
+        "path_bottom": 2644.0,
+        "upper_band_y0_300_step_p50": 0.8859996795654297,
+        "upper_band_y0_300_step_p95": 3.1796962738037124,
+        "shared_y199_967_step_p50": 1.3204994201660156,
+        "shared_y199_967_step_p95": 5.701000213623047,
+        "floor_band_y967_1166_step_p50": 0.8860015869140625,
+        "floor_band_y967_1166_step_p95": 2.075302505493164
+      },
+      "cam2-cam1": {
+        "path_top": 326.0,
+        "path_bottom": 474.0,
+        "upper_band_y0_300_step_p50": 1.33099365234375,
+        "upper_band_y0_300_step_p95": 3.766299057006836,
+        "shared_y199_967_step_p50": 1.701019287109375,
+        "shared_y199_967_step_p95": 8.41302490234375,
+        "floor_band_y967_1166_step_p50": 7.102996826171875,
+        "floor_band_y967_1166_step_p95": 13.723403930664062
+      },
+      "cam1-cam0": {
+        "path_top": 1169.0,
+        "path_bottom": 1233.0,
+        "upper_band_y0_300_step_p50": 1.1139984130859375,
+        "upper_band_y0_300_step_p95": 3.0140014648437505,
+        "shared_y199_967_step_p50": 1.7010021209716797,
+        "shared_y199_967_step_p95": 9.932908630371093,
+        "floor_band_y967_1166_step_p50": 1.7010040283203125,
+        "floor_band_y967_1166_step_p95": 4.876101684570313
+      }
+    },
+    "structural_fact": "weight synthesis assigns every pixel at most 2 non-zero cameras (|V|==1 one-hot, |V|==2 pair feather, |V|>=3 one-hot to the smallest field angle), so a 3-camera blend — and therefore a triple image — is structurally impossible; measured max_nonzero_weight_cams = 2 in all rows",
+    "coverage": {
+      "upper": 1.0,
+      "shared": 1.0,
+      "floor": 1.0
+    }
+  },
+  "run_selfcheck": {
+    "band05_ratio": 0.03763283260077187,
+    "band25_ratio": 0.021550540040737563,
+    "coverage_frac": 1.0,
+    "coverage_frac_lower_half": 1.0,
+    "coverage_frac_upper_half": 1.0,
+    "coverage_pixels_ge1": 3581952,
+    "feather_N": 32,
+    "fold_angle_deg": [
+      108.593,
+      143.239,
+      143.239,
+      121.212
+    ],
+    "gpix": {
+      "focal_px": 488.9239851783025,
+      "half_vfov_deg": 68.3203125,
+      "height": 1166,
+      "pixels": 3581952,
+      "px_per_deg": 8.533333333333333,
+      "vfov_deg": 136.640625,
+      "width": 3072
+    },
+    "holes": 0,
+    "holes_sum_lt_1e-4": 0,
+    "holes_sum_lt_1e-6": 0,
+    "map_invalid_where_weight_gt_1e-6": 0,
+    "max_abs_sum_error": 0.0,
+    "negative_pixels": 0,
+    "runtime_gate": {
+      "holes_0": true,
+      "sum_within_1e-4": true,
+      "weight_gt_1e-6_on_invalid_map_0": true,
+      "weight_in_0_1": true
+    },
+    "sum_error_pixels_gt_1e-4": 0,
+    "sum_max": 1.0,
+    "sum_min": 1.0,
+    "support_by_camera": [
+      964759,
+      905267,
+      981455,
+      877150
+    ],
+    "synthesize": {
+      "non_adjacent_pair_pixels": 0,
+      "pair_pixels": {
+        "0": 802991,
+        "1": 831124,
+        "2": 817680,
+        "3": 807672
+      },
+      "path_rows_missing": 0,
+      "pixels_many": 300215,
+      "pixels_one": 22270,
+      "pixels_two": 3259467,
+      "pixels_zero": 0,
+      "seam_replaced_pixels": 0,
+      "soft_rows_missing_path": 0,
+      "sum_error_pixels": 0,
+      "uncovered_pixels": 0,
+      "zero_camera_pixels": 0
+    },
+    "theta_below_fold": true,
+    "theta_c_max_deg": [
+      97.579,
+      97.304,
+      97.114,
+      97.49
+    ],
+    "valid_cameras_histogram": {
+      "1": 22270,
+      "2": 3259467,
+      "3": 300215
+    },
+    "valid_cameras_histogram_upper": {
+      "1": 12434,
+      "2": 1573636,
+      "3": 204906
+    },
+    "valid_cameras_lower_mean": 2.0477242576114922,
+    "valid_cameras_upper_mean": 2.107467660091481,
+    "weight_gt_1e-6_by_camera": [
+      964759,
+      905267,
+      981455,
+      877150
+    ],
+    "weight_gt_one_pixels": 0
+  },
+  "geometry_identity_vs_delivered_768": {
+    "delivered_only_valid_pixels": 880524,
+    "interpretation": "The delivered 768 LUT carries 880,524 extra camera-pixels (18.1% of its 5,737,902 valid camera-pixels; mean 2.432 cameras/px) whose rays point 117-180 deg from the optical axis, i.e. behind the camera past the fisheye fold. The current fold-safe generator rejects them, so this run has 4,857,378 valid camera-pixels in the same 768 rows (mean 2.059 cameras/px). This is redundant coverage only: canvas union coverage is 100.0% in BOTH LUT sets, no canvas pixel loses coverage, and where both LUTs are valid the maps are bit-exact.",
+    "method": "mapx/mapy of camera_k/lut.bin vs avm_pipeline/20261204-1755_final_v1 compared in the shared rows (H1166 rows 199..966 == H768 rows 0..767)",
+    "per_camera": {
+      "camera_0": {
+        "all_beyond_fold_deg": 108.59,
+        "delivered_only": 520854,
+        "ray_angle_deg": {
+          "max": 150.6,
+          "min": 117.5,
+          "p50": 136.8
+        }
+      },
+      "camera_1": {
+        "delivered_only": 0
+      },
+      "camera_2": {
+        "delivered_only": 0
+      },
+      "camera_3": {
+        "all_beyond_fold_deg": 121.21,
+        "delivered_only": 359670,
+        "ray_angle_deg": {
+          "max": 180.0,
+          "min": 139.8,
+          "p50": 152.9
+        }
+      }
+    },
+    "valid_camera_pixels_1166_shared_rows": 4857378,
+    "valid_camera_pixels_delivered_768": 5737902,
+    "where_both_valid": "bit-exact (max|dmapx|=0, max|dmapy|=0)"
+  }
+}

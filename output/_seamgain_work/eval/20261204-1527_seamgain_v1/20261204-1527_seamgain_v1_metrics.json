@@ -1,0 +1,516 @@
+{
+ "schema_version": 1,
+ "schema": 1,
+ "run_id": "20261204-1527_seamgain_v1",
+ "out": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985
+ },
+ "geom": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985,
+  "fov_h_deg": 360.0,
+  "fov_v_deg": 76.2921,
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered"
+ },
+ "frames": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+  ]
+ },
+ "frame_set": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+  ]
+ },
+ "band": {
+  "ramp_ref_deg": 8.0,
+  "w_min": 0.05,
+  "px": 735035,
+  "frac": 0.31154844495985246,
+  "source": "analytic_theta_field",
+  "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+ },
+ "gain": {
+  "source": "gain.json",
+  "hash": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "values": [
+   [
+    0.9706493020057678,
+    0.9706493020057678,
+    0.9706493020057678
+   ],
+   [
+    0.8142415881156921,
+    0.8505738973617554,
+    0.8697108626365662
+   ],
+   [
+    1.0381718873977661,
+    1.0381718873977661,
+    1.0381718873977661
+   ],
+   [
+    1.029350757598877,
+    1.029350757598877,
+    1.029350757598877
+   ]
+  ],
+  "domain": "linear_srgb",
+  "reference_camera": 0,
+  "checksum": "sha256:c16a78f823172ccfa19109a423865d8d143562fbde9053dd90bc9dddadf711ea"
+ },
+ "metrics": {
+  "M1": {
+   "mean": 14.51959684289453,
+   "p90": 43.65934448242188,
+   "n": 36022,
+   "frac": 0.015268113878038194,
+   "excluded_frac": 0.44349543253580725
+  },
+  "M1_star": {
+   "pano": 0.055252470704015254,
+   "band": 0.17734792645533937
+  },
+  "M2": {
+   "frac": 0.0026957194010416665,
+   "px": 6360,
+   "frac_of_active": 0.17655876964077508
+  },
+  "M2_star": {
+   "frac": 0.3127496728023353,
+   "n": 643342
+  },
+  "M3": {
+   "a_step_p50": 14.786740391494682,
+   "a_step_p95": 97.31941651972456,
+   "a_dE_p50": 4.287154217441366,
+   "a_dE_p95": 29.072713316053534,
+   "b_step_p50": 36.30337352126751,
+   "b_dE_p50": 9.241627576149758,
+   "rows": 2979,
+   "hard_p95": 35.24976501464843,
+   "onpath": {
+    "step_p50": 1.0849761962890625,
+    "step_p75": 1.8376903533935547,
+    "step_p95": 4.599728775024413,
+    "step_max": 31.72443389892578,
+    "rows": 2987,
+    "rows_gt30": 1,
+    "frac_rows_gt30": 0.00033478406427854036,
+    "grad_ratio_p50": 0.5217246200290537,
+    "grad_ratio_p95": 1.999959567655179,
+    "abrupt_rows": 29,
+    "abrupt_frac": 0.009708737864077669,
+    "abrupt_threshold": 3.0,
+    "step_threshold": 30.0,
+    "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+   }
+  },
+  "M4": {
+   "med": 6.036131800328161,
+   "p90": 12.192504189730935,
+   "med_far": 0.6073999900088383,
+   "p90_far": 0.9706400640508678,
+   "med_dx": -0.03351080332764056,
+   "med_dy": -0.07436086578383794,
+   "frac_near": 0.8855218855218855,
+   "n_blocks": 297
+  },
+  "M5": {
+   "holes": 0,
+   "max_sumdev": 0.0,
+   "mean_sumdev": 0.0,
+   "band25": 0.011136796739366319,
+   "band05": 0.019107818603515625,
+   "support": 0.02011320326063368,
+   "footprint": [
+    0.27803802490234375,
+    0.23468738132052952,
+    0.2625312805175781,
+    0.24485651652018228
+   ],
+   "wrap_ok": 0.0
+  },
+  "M6": {
+   "psnr": 24.273119518973747,
+   "ssim": 0.9470605560447114,
+   "psnr_far": 20.617878335597265,
+   "psnr_cap": 99.0,
+   "mask_px": 646978,
+   "truth_basis": "ref: 20261204-1405_geom_v1"
+  },
+  "M7": {
+   "residual_p95": 0.0,
+   "residual_mean": 0.15179369038859902,
+   "band_w_min": 0.02,
+   "band_px": 979440,
+   "n": 858777,
+   "ghost_ratio": 1.6312141819267298,
+   "seam_energy": 2.835017442703247,
+   "global_median": 1.7379798889160156,
+   "heuristic": true
+  }
+ },
+ "checks": {
+  "weight_finite": true,
+  "weight_sum_min": 1.0,
+  "weight_sum_max": 1.0,
+  "lut_dims": [
+   3072,
+   768
+  ],
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered",
+  "calib_source": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_seamgain_v1",
+  "lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "weight_sha": [
+   "e0b0e06555c5d20d4ad578b920477ef5e7619834ac0aa6c7ce952e1b1abc1317",
+   "163d35c06124b7a1189fe6f2a8d50e32a1032187a5d04f40b8124fa010edc23e",
+   "c050ee5bcd3d40f36ef3b6c83279a5238a282926d444268bd9ad10c4380ef0b8",
+   "e01c8a1e3bebe7bbcc479a1723ac7ca23fec8ee13203f899b110dc2ad6445840"
+  ],
+  "has_seam": true
+ },
+ "seam": {
+  "present": true,
+  "used": true,
+  "paths": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_seamgain_v1/seam_paths.npy",
+  "shape": [
+   768,
+   4
+  ],
+  "dtype": "float32",
+  "seam_json": {
+   "column_order": {
+    "pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "source": "metrics.compute_seams cyclic panorama order starting at cam0"
+   },
+   "created": "2026-12-04T15:27:12+08:00",
+   "diagnostics": {
+    "knife_stats": {
+     "cut": {
+      "N": 16,
+      "max": 244.0,
+      "p50": 10.0,
+      "p95": 111.0,
+      "rows": 3072,
+      "rows_gt30": 853,
+      "rows_gt60": 494,
+      "seam_p95": [
+       71.0,
+       172.0,
+       49.0,
+       111.0
+      ]
+     },
+     "definition": {
+      "cut": "nearest pure-camera columns outside the N px feather: |I_a(floor(xs-N/2)-1) - I_b(ceil(xs+N/2)+1)|",
+      "near": "nearest columns across the seam centre: |I_a(round(xs)-1) - I_b(round(xs)+1)|"
+     },
+     "near": {
+      "N": 16,
+      "max": 121.0,
+      "p50": 6.0,
+      "p95": 49.0,
+      "rows": 3072,
+      "rows_gt30": 298,
+      "rows_gt60": 80,
+      "seam_p95": [
+       69.0,
+       54.0,
+       13.649999999999977,
+       40.59999999999991
+      ]
+     }
+    },
+    "weights": {
+     "non_adjacent_pair_pixels": 0,
+     "pair_pixels": {
+      "0": 534050,
+      "1": 554921,
+      "2": 548820,
+      "3": 538179
+     },
+     "path_rows_missing": 0,
+     "pixels_many": 161056,
+     "pixels_one": 22270,
+     "pixels_two": 2175970,
+     "pixels_zero": 0,
+     "seam_replaced_pixels": 0,
+     "soft_rows_missing_path": 0,
+     "sum_error_pixels": 0,
+     "uncovered_pixels": 0,
+     "zero_camera_pixels": 0
+    }
+   },
+   "dp": {
+    "band_w_min": 0.05,
+    "corridor_px": 96,
+    "energy_weights": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "kappa": 0.05,
+    "lambda": 0.05,
+    "path_source": "strict-valid DP on gain-applied per-camera panoramas (Ec/Eg/Ed recomputed after gain)",
+    "sigma_d_px": 24.0,
+    "variant_ranking": [
+     {
+      "cut_p95": 111.0,
+      "excluded_rows": 0,
+      "max": 121.0,
+      "mean_abs_dev_px": 39.298084175145135,
+      "name": "c96_N16",
+      "near_p95": 49.0,
+      "rows_gt30": 298
+     },
+     {
+      "cut_p95": 93.0,
+      "excluded_rows": 0,
+      "max": 121.0,
+      "mean_abs_dev_px": 39.298084175145135,
+      "name": "c96_N8",
+      "near_p95": 49.0,
+      "rows_gt30": 298
+     },
+     {
+      "cut_p95": 110.0,
+      "excluded_rows": 0,
+      "max": 121.0,
+      "mean_abs_dev_px": 42.17021521153269,
+      "name": "c128_N16",
+      "near_p95": 51.0,
+      "rows_gt30": 361
+     },
+     {
+      "cut_p95": 93.0,
+      "excluded_rows": 0,
+      "max": 121.0,
+      "mean_abs_dev_px": 42.17021521153269,
+      "name": "c128_N8",
+      "near_p95": 51.0,
+      "rows_gt30": 361
+     }
+    ],
+    "variant_selected": "c96_N16"
+   },
+   "feather_px": 16,
+   "mode": "dp_on_gain",
+   "out_height": 768,
+   "out_width": 3072,
+   "seams": [
+    {
+     "knife_cut_p95": 172.0,
+     "knife_near_max": 121.0,
+     "knife_near_p50": 9.0,
+     "knife_near_p95": 54.0,
+     "knife_near_rows_gt30": 138,
+     "mean_abs_dev_px": 57.21761608123771,
+     "mean_offset_px": 57.21761608123771,
+     "pair": [
+      0,
+      3
+     ],
+     "path_bottom": 1982.9999999999995,
+     "path_max": 2024.0,
+     "path_median": 1975.2777777777778,
+     "path_min": 1943.0,
+     "path_row": 0,
+     "path_top": 2022.0000000000002,
+     "rows_with_inset_run": 0,
+     "swing_px": 81.0,
+     "x_eq_bottom": 1913.5623779296875,
+     "x_eq_top": 1930.8018798828125
+    },
+    {
+     "knife_cut_p95": 49.0,
+     "knife_near_max": 40.0,
+     "knife_near_p50": 2.0,
+     "knife_near_p95": 13.649999999999977,
+     "knife_near_rows_gt30": 7,
+     "mean_abs_dev_px": 31.174870667634096,
+     "mean_offset_px": 27.4045785268146,
+     "pair": [
+      3,
+      2
+     ],
+     "path_bottom": 2676.0,
+     "path_max": 2778.777777777778,
+     "path_median": 2712.0,
+     "path_min": 2675.0,
+     "path_row": 1,
+     "path_top": 2714.0000000000005,
+     "rows_with_inset_run": 0,
+     "swing_px": 103.77777777777783,
+     "x_eq_bottom": 2688.093505859375,
+     "x_eq_top": 2689.2587890625
+    },
+    {
+     "knife_cut_p95": 111.0,
+     "knife_near_max": 92.0,
+     "knife_near_p50": 18.0,
+     "knife_near_p95": 40.59999999999991,
+     "knife_near_rows_gt30": 43,
+     "mean_abs_dev_px": 51.22255468368528,
+     "mean_offset_px": 51.22255468368528,
+     "pair": [
+      2,
+      1
+     ],
+     "path_bottom": 450.9999999999999,
+     "path_max": 458.0,
+     "path_median": 436.61111111111103,
+     "path_min": 414.9999999999999,
+     "path_row": 2,
+     "path_top": 416.0,
+     "rows_with_inset_run": 0,
+     "swing_px": 43.000000000000114,
+     "x_eq_bottom": 384.927734375,
+     "x_eq_top": 382.9448547363281
+    },
+    {
+     "knife_cut_p95": 71.0,
+     "knife_near_max": 103.0,
+     "knife_near_p50": 4.0,
+     "knife_near_p95": 69.0,
+     "knife_near_rows_gt30": 110,
+     "mean_abs_dev_px": 17.57729526802346,
+     "mean_offset_px": -12.510187784830814,
+     "pair": [
+      1,
+      0
+     ],
+     "path_bottom": 1176.0,
+     "path_max": 1176.0,
+     "path_median": 1138.0,
+     "path_min": 1104.4444444444443,
+     "path_row": 3,
+     "path_top": 1133.0,
+     "rows_with_inset_run": 0,
+     "swing_px": 71.55555555555566,
+     "x_eq_bottom": 1161.527099609375,
+     "x_eq_top": 1144.97509765625
+    }
+   ],
+   "version": 1
+  }
+ },
+ "truth": {
+  "basis": "ref: 20261204-1405_geom_v1",
+  "ref_run_id": "20261204-1405_geom_v1",
+  "ref_lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "fixed": true
+ },
+ "flags": [
+  "M7_double_edge_hint"
+ ],
+ "verdict": {
+  "level": null,
+  "pass": true,
+  "failed": [],
+  "note": "no baseline supplied; structural checks only"
+ },
+ "baseline_diff": null,
+ "verdicts": null,
+ "dynamic": null
+}

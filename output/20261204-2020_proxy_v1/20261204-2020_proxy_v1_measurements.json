@@ -1,0 +1,667 @@
+{
+ "experiment": "G3a proxy-plane (single-depth bowl) reprojection",
+ "date": "2026-12-04",
+ "frames": "hik-quad_gpu/data/audit-1840 cam0..3 (1840x1840 static, bright)",
+ "calib": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+ "panorama": {
+  "width": 3072,
+  "height": 768,
+  "focal_px": 488.924,
+  "fov_h_deg": 360,
+  "vfov_deg": 76.2
+ },
+ "sign_check": {
+  "verdict": "T_cw = camera centre in world frame (confirmed)",
+  "abs_T_mm": [
+   227.184,
+   220.663,
+   228.603,
+   219.852
+  ],
+  "centroid_mm": [
+   0.0,
+   3.6105,
+   0.0
+  ],
+  "centroid_note": "task quoted ~(0,14.5,0); 14.442 is the sum over the four cameras, divided by 4 it is 3.61 mm",
+  "edge_01_mm": 271.366,
+  "edge_23_mm": 272.235,
+  "edge_12_mm": 357.699,
+  "edge_30_mm": 354.966,
+  "diag_02_mm": 455.751,
+  "diag_13_mm": 440.428,
+  "optical_axis_azimuth_deg": [
+   0.0,
+   -89.5629,
+   179.6719,
+   90.5997
+  ],
+  "centre_position_azimuth_deg": [
+   -6.588,
+   -81.162,
+   173.286,
+   98.535
+  ],
+  "axis_minus_position_deg": [
+   6.588,
+   -8.401,
+   6.386,
+   -7.935
+  ],
+  "inference": "axis points radially outward (+/- a few deg from the rectangle normal), not inward; inward would be ~180 deg off",
+  "axis_vs_inward_deg": [
+   -173.412,
+   171.599,
+   -173.614,
+   172.065
+  ]
+ },
+ "axis_note": "panorama +y is DOWN (image convention): row 0 = ceiling, row 767 = floor; geometric phi>0 (rows>=384) is the floor. The task spec writes the floor as phi<0 (y-up); the bowl is applied on geom phi>0.",
+ "bowl": {
+  "rho": "rho(phi)=h/sin(phi) for phi>0 (planes at P_y=h below the panorama centre), inf for phi<=0",
+  "best_h_m": 0.8,
+  "h_grid": "0.6..3.0 step 0.1 plus h=inf baseline",
+  "h_curve_note": "per-seam optima differ: 3-2 near band 0.80 (sharp: 0.085 at 0.80 vs 1.159 at 0.90); 2-1 near band 1.00 (0.384), mid band 0.90 (0.195); 0-3 and 1-0 keep improving towards h=0.4 (near band 0.444 / 0.572 at h=0.4, i.e. the table top ~0.4-0.5 m below the cameras) while 3-2/2-1 get worse there. So the scene has ~3 horizontal layers (table ~0.4 m, floor ~0.8 m and ~1.0 m) and one rho cannot serve them."
+ },
+ "coverage": {
+  "all_h_union_covered_frac": 1.0,
+  "all_h_no_camera_px": 0,
+  "delivered_h08": {
+   "no_camera_px": 0,
+   "one_frac": 0.05601,
+   "two_frac": 0.898708,
+   "three_frac": 0.045283,
+   "covered": 1.0,
+   "per_camera_valid_frac": [
+    0.494902,
+    0.492123,
+    0.501115,
+    0.501133
+   ]
+  },
+  "note": "union coverage is 100% at every h tested; per-camera validity for cam0/cam3 is lower than the shipped geometry LUT because the shipped LUT was made by the C++ tool whose fold rule accepts rays with theta_c>fold_angle but theta_d<=fold_radius; those extra pixels carry weight 0 in geom_v1, so the rendered panorama is unaffected"
+ },
+ "criteria": {
+  "c1_residual_le_50pct": {
+   "verdict": "FAIL",
+   "low_band_median_hp": {
+    "base": 0.8945,
+    "h08": 0.6835,
+    "ratio": 0.764
+   },
+   "low_band_median_raw": {
+    "base": 0.616,
+    "h08": 0.483,
+    "ratio": 0.784
+   },
+   "per_seam_reduction_hp_pct": {
+    "0-3": 2.7,
+    "3-2": 65.6,
+    "2-1": 46.7,
+    "1-0": 0.4
+   },
+   "note": "median over the 4 seams is 76% of baseline -> FAIL. 3-2 reaches 34% and 2-1 53% of baseline in the low band; 3-2 reaches 8.5% of baseline in the near band (rows 680-767). 0-3/1-0 only improve in the near band and only at h<=0.5 (table top)."
+  },
+  "c2_displacement_le_10px": {
+   "verdict": "FAIL",
+   "measured_hp_shift": {
+    "base|1-0|far": {
+     "dx": 80.61,
+     "dy": -3.94,
+     "d": 80.7,
+     "ncc": 0.52,
+     "resid": 1.0
+    },
+    "base|1-0|mid": {
+     "dx": 129.18,
+     "dy": 12.92,
+     "d": 129.83,
+     "ncc": 0.397,
+     "resid": 1.035
+    },
+    "base|1-0|near": {
+     "dx": 115.92,
+     "dy": 1.17,
+     "d": 115.93,
+     "ncc": 0.358,
+     "resid": 0.841
+    },
+    "base|1-0|low": {
+     "dx": 83.74,
+     "dy": -26.0,
+     "d": 87.68,
+     "ncc": 0.369,
+     "resid": 0.933
+    },
+    "base|0-3|far": {
+     "dx": -95.12,
+     "dy": -4.59,
+     "d": 95.23,
+     "ncc": 0.343,
+     "resid": 0.738
+    },
+    "base|0-3|mid": {
+     "dx": 126.57,
+     "dy": 22.98,
+     "d": 128.64,
+     "ncc": 0.634,
+     "resid": 0.303
+    },
+    "base|0-3|near": {
+     "dx": 108.7,
+     "dy": 15.0,
+     "d": 109.73,
+     "ncc": 0.53,
+     "resid": 0.744
+    },
+    "base|0-3|low": {
+     "dx": 133.87,
+     "dy": 26.0,
+     "d": 136.37,
+     "ncc": 0.471,
+     "resid": 0.574
+    },
+    "base|3-2|far": {
+     "dx": -69.47,
+     "dy": -17.4,
+     "d": 71.62,
+     "ncc": 0.74,
+     "resid": 0.214
+    },
+    "base|3-2|mid": {
+     "dx": -86.8,
+     "dy": 0.72,
+     "d": 86.81,
+     "ncc": 0.722,
+     "resid": 0.292
+    },
+    "base|3-2|near": {
+     "dx": -116.13,
+     "dy": -12.38,
+     "d": 116.79,
+     "ncc": 0.66,
+     "resid": 0.347
+    },
+    "base|3-2|low": {
+     "dx": -82.45,
+     "dy": 26.0,
+     "d": 86.46,
+     "ncc": 0.643,
+     "resid": 0.314
+    },
+    "base|2-1|far": {
+     "dx": -81.87,
+     "dy": -0.69,
+     "d": 81.87,
+     "ncc": 0.614,
+     "resid": 0.151
+    },
+    "base|2-1|mid": {
+     "dx": -102.16,
+     "dy": 13.59,
+     "d": 103.06,
+     "ncc": 0.934,
+     "resid": 0.081
+    },
+    "base|2-1|near": {
+     "dx": -104.61,
+     "dy": 9.8,
+     "d": 105.06,
+     "ncc": 0.968,
+     "resid": 0.077
+    },
+    "base|2-1|low": {
+     "dx": -99.93,
+     "dy": 23.22,
+     "d": 102.59,
+     "ncc": 0.86,
+     "resid": 0.119
+    },
+    "h0.80|1-0|far": {
+     "dx": 99.46,
+     "dy": -6.77,
+     "d": 99.69,
+     "ncc": 0.546,
+     "resid": 0.896
+    },
+    "h0.80|1-0|mid": {
+     "dx": 138.06,
+     "dy": -6.91,
+     "d": 138.23,
+     "ncc": 0.634,
+     "resid": 0.983
+    },
+    "h0.80|1-0|near": {
+     "dx": 141.59,
+     "dy": 15.0,
+     "d": 142.38,
+     "ncc": 0.513,
+     "resid": 0.58
+    },
+    "h0.80|1-0|low": {
+     "dx": 152.68,
+     "dy": 18.39,
+     "d": 153.78,
+     "ncc": 0.584,
+     "resid": 1.071
+    },
+    "h0.80|0-3|far": {
+     "dx": -42.31,
+     "dy": 0.75,
+     "d": 42.32,
+     "ncc": 0.563,
+     "resid": 0.516
+    },
+    "h0.80|0-3|mid": {
+     "dx": 165.0,
+     "dy": -0.78,
+     "d": 165.0,
+     "ncc": 0.534,
+     "resid": 0.437
+    },
+    "h0.80|0-3|near": {
+     "dx": -65.58,
+     "dy": 15.0,
+     "d": 67.28,
+     "ncc": 0.819,
+     "resid": 0.396
+    },
+    "h0.80|0-3|low": {
+     "dx": 113.25,
+     "dy": 21.85,
+     "d": 115.34,
+     "ncc": 0.641,
+     "resid": 0.379
+    },
+    "h0.80|3-2|far": {
+     "dx": -52.69,
+     "dy": -26.0,
+     "d": 58.75,
+     "ncc": 0.642,
+     "resid": 0.429
+    },
+    "h0.80|3-2|mid": {
+     "dx": -116.0,
+     "dy": -26.0,
+     "d": 118.88,
+     "ncc": 0.434,
+     "resid": 0.621
+    },
+    "h0.80|3-2|near": {
+     "dx": 0.93,
+     "dy": 1.94,
+     "d": 2.15,
+     "ncc": 0.304,
+     "resid": 0.938
+    },
+    "h0.80|3-2|low": {
+     "dx": -118.05,
+     "dy": -19.37,
+     "d": 119.63,
+     "ncc": 0.593,
+     "resid": 0.461
+    },
+    "h0.80|2-1|far": {
+     "dx": -0.23,
+     "dy": -6.69,
+     "d": 6.7,
+     "ncc": 0.946,
+     "resid": 0.05
+    },
+    "h0.80|2-1|mid": {
+     "dx": 15.86,
+     "dy": -26.0,
+     "d": 30.45,
+     "ncc": 0.939,
+     "resid": 0.043
+    },
+    "h0.80|2-1|near": {
+     "dx": 29.27,
+     "dy": -3.42,
+     "d": 29.47,
+     "ncc": 0.783,
+     "resid": 0.138
+    },
+    "h0.80|2-1|low": {
+     "dx": 11.42,
+     "dy": -26.0,
+     "d": 28.4,
+     "ncc": 0.938,
+     "resid": 0.055
+    },
+    "h0.90|1-0|far": {
+     "dx": 97.1,
+     "dy": -6.5,
+     "d": 97.32,
+     "ncc": 0.527,
+     "resid": 0.923
+    },
+    "h0.90|1-0|mid": {
+     "dx": 150.2,
+     "dy": -7.25,
+     "d": 150.37,
+     "ncc": 0.61,
+     "resid": 1.019
+    },
+    "h0.90|1-0|near": {
+     "dx": 165.0,
+     "dy": 15.0,
+     "d": 165.68,
+     "ncc": 0.448,
+     "resid": 0.594
+    },
+    "h0.90|1-0|low": {
+     "dx": 155.14,
+     "dy": 22.64,
+     "d": 156.78,
+     "ncc": 0.575,
+     "resid": 1.054
+    },
+    "h0.90|0-3|far": {
+     "dx": -46.48,
+     "dy": -0.22,
+     "d": 46.48,
+     "ncc": 0.539,
+     "resid": 0.521
+    },
+    "h0.90|0-3|mid": {
+     "dx": 165.0,
+     "dy": 0.79,
+     "d": 165.0,
+     "ncc": 0.625,
+     "resid": 0.348
+    },
+    "h0.90|0-3|near": {
+     "dx": -76.17,
+     "dy": 15.0,
+     "d": 77.63,
+     "ncc": 0.777,
+     "resid": 0.507
+    },
+    "h0.90|0-3|low": {
+     "dx": 105.27,
+     "dy": 23.37,
+     "d": 107.83,
+     "ncc": 0.617,
+     "resid": 0.418
+    },
+    "h0.90|3-2|far": {
+     "dx": -59.61,
+     "dy": -26.0,
+     "d": 65.04,
+     "ncc": 0.666,
+     "resid": 0.391
+    },
+    "h0.90|3-2|mid": {
+     "dx": -122.39,
+     "dy": -24.5,
+     "d": 124.82,
+     "ncc": 0.434,
+     "resid": 0.56
+    },
+    "h0.90|3-2|near": {
+     "dx": -123.9,
+     "dy": -0.01,
+     "d": 123.9,
+     "ncc": 0.396,
+     "resid": 0.653
+    },
+    "h0.90|3-2|low": {
+     "dx": -121.84,
+     "dy": -26.0,
+     "d": 124.58,
+     "ncc": 0.547,
+     "resid": 0.454
+    },
+    "h0.90|2-1|far": {
+     "dx": -9.69,
+     "dy": -4.66,
+     "d": 10.75,
+     "ncc": 0.97,
+     "resid": 0.027
+    },
+    "h0.90|2-1|mid": {
+     "dx": 4.32,
+     "dy": -26.0,
+     "d": 26.36,
+     "ncc": 0.962,
+     "resid": 0.03
+    },
+    "h0.90|2-1|near": {
+     "dx": 15.05,
+     "dy": -4.16,
+     "d": 15.61,
+     "ncc": 0.826,
+     "resid": 0.096
+    },
+    "h0.90|2-1|low": {
+     "dx": 0.65,
+     "dy": -26.0,
+     "d": 26.01,
+     "ncc": 0.962,
+     "resid": 0.036
+    }
+   },
+   "note": "baseline measured |d| 82-136 px (matches the 30-100 px claim); at h=0.80 the only reliable seam 2-1 is 28.4 px (low band) / 29.5 px (near); 3-2 near = 2.1 px but its free-search NCC is 0.30 (unreliable; the residual 0.085 is the trustworthy evidence); 0-3 near 109.7->67.3 px; 1-0 gets worse (87.7->153.8 px)."
+  },
+  "c3_no_holes": {
+   "verdict": "PASS",
+   "values": "no_camera_px=0 at every h (h=inf,0.6..3.0), delivered h=0.80: 0"
+  },
+  "c4_coverage_ge_99pct": {
+   "verdict": "PASS",
+   "values": "union coverage 100.000% at every h; delivered 100%"
+  },
+  "c5_upper_half_identical": {
+   "verdict": "PASS",
+   "values": {
+    "camera_0": {
+     "upper_weight_px": 534109,
+     "upper_bit_identical": true,
+     "weight_pos_proxy_invalid_px": 11400,
+     "weight_pos_proxy_invalid_frac": 0.00483
+    },
+    "camera_1": {
+     "upper_weight_px": 526769,
+     "upper_bit_identical": true,
+     "weight_pos_proxy_invalid_px": 14930,
+     "weight_pos_proxy_invalid_frac": 0.00633
+    },
+    "camera_2": {
+     "upper_weight_px": 529340,
+     "upper_bit_identical": true,
+     "weight_pos_proxy_invalid_px": 10173,
+     "weight_pos_proxy_invalid_frac": 0.00431
+    },
+    "camera_3": {
+     "upper_weight_px": 526164,
+     "upper_bit_identical": true,
+     "weight_pos_proxy_invalid_px": 12280,
+     "weight_pos_proxy_invalid_frac": 0.0052
+    }
+   },
+   "note": "rows 0-383 are bit-identical to the geom.py mapping on every pixel with weight>0; the only differences vs the shipped geom_v1 lut are fold-back pixels that carry weight 0"
+  }
+ },
+ "delivery": {
+  "run": "/home/a1/hik-4/avm_pipeline/20261204-2020_proxy_v1",
+  "h": 0.8,
+  "weights": "copied from 20261204-1405_geom_v1 (NOT re-solved for the proxy maps)",
+  "weight_conflict_px": {
+   "cam0": 11400,
+   "cam1": 14930,
+   "cam2": 10173,
+   "cam3": 12280
+  },
+  "weight_conflict_frac": {
+   "cam0": 0.00483,
+   "cam1": 0.00633,
+   "cam2": 0.00431,
+   "cam3": 0.0052
+  }
+ },
+ "per_seam": {
+  "0-3": {
+   "x": 1931,
+   "low": {
+    "base": 0.97,
+    "h0.8": 0.9444
+   },
+   "mid": {
+    "base": 1.0644,
+    "h0.8": 1.1434
+   },
+   "near": {
+    "base": 1.0266,
+    "h0.8": 0.8945
+   },
+   "far": {
+    "base": 1.0293,
+    "h0.8": 0.8827
+   },
+   "low_reduction_pct": 2.65,
+   "near_best": {
+    "0.4": 0.4439,
+    "0.5": 0.5056,
+    "0.6": 0.4959,
+    "0.7": 0.7564,
+    "0.8": 0.8945,
+    "0.9": 0.9627,
+    "1.0": 0.9872,
+    "1.1": 1.028,
+    "1.2": 1.0366
+   },
+   "near_best_h": "0.4"
+  },
+  "3-2": {
+   "x": 2689,
+   "low": {
+    "base": 0.8331,
+    "h0.8": 0.2871
+   },
+   "mid": {
+    "base": 0.972,
+    "h0.8": 0.1687
+   },
+   "near": {
+    "base": 1.0027,
+    "h0.8": 0.0846
+   },
+   "far": {
+    "base": 0.5473,
+    "h0.8": 0.2121
+   },
+   "low_reduction_pct": 65.54,
+   "near_best": {
+    "0.4": 0.9493,
+    "0.5": 0.959,
+    "0.6": 1.069,
+    "0.7": 1.3089,
+    "0.8": 0.0846,
+    "0.9": 1.1592,
+    "1.0": 1.262,
+    "1.1": 1.183,
+    "1.2": 1.0958
+   },
+   "near_best_h": "0.8"
+  },
+  "2-1": {
+   "x": 383,
+   "low": {
+    "base": 0.8954,
+    "h0.8": 0.4767
+   },
+   "mid": {
+    "base": 1.002,
+    "h0.8": 0.633
+   },
+   "near": {
+    "base": 0.9961,
+    "h0.8": 0.7711
+   },
+   "far": {
+    "base": 0.9747,
+    "h0.8": 0.1433
+   },
+   "low_reduction_pct": 46.76,
+   "near_best": {
+    "0.4": 0.9309,
+    "0.5": 0.984,
+    "0.6": 0.9561,
+    "0.7": 0.892,
+    "0.8": 0.7711,
+    "0.9": 0.5804,
+    "1.0": 0.3836,
+    "1.1": 0.4039,
+    "1.2": 0.5859
+   },
+   "near_best_h": "1.0"
+  },
+  "1-0": {
+   "x": 1145,
+   "low": {
+    "base": 0.8942,
+    "h0.8": 0.89
+   },
+   "mid": {
+    "base": 1.1389,
+    "h0.8": 1.0506
+   },
+   "near": {
+    "base": 0.974,
+    "h0.8": 0.8134
+   },
+   "far": {
+    "base": 0.8997,
+    "h0.8": 0.8967
+   },
+   "low_reduction_pct": 0.48,
+   "near_best": {
+    "0.4": 0.5723,
+    "0.5": 0.651,
+    "0.6": 0.7286,
+    "0.7": 0.8159,
+    "0.8": 0.8134,
+    "0.9": 0.8661,
+    "1.0": 0.8613,
+    "1.1": 0.8999,
+    "1.2": 0.8804
+   },
+   "near_best_h": "0.4"
+  },
+  "_supplementary_h04_05": {
+   "0.4|1-0|low": 0.8134,
+   "0.4|1-0|near": 0.5723,
+   "0.4|1-0|mid": 0.7163,
+   "0.4|0-3|low": 0.9979,
+   "0.4|0-3|near": 0.4439,
+   "0.4|0-3|mid": 1.2274,
+   "0.4|3-2|low": 0.6959,
+   "0.4|3-2|near": 0.9493,
+   "0.4|3-2|mid": 0.95,
+   "0.4|2-1|low": 0.8859,
+   "0.4|2-1|near": 0.9309,
+   "0.4|2-1|mid": 0.935,
+   "0.5|1-0|low": 0.8573,
+   "0.5|1-0|near": 0.651,
+   "0.5|1-0|mid": 0.9019,
+   "0.5|0-3|low": 1.107,
+   "0.5|0-3|near": 0.5056,
+   "0.5|0-3|mid": 1.3104,
+   "0.5|3-2|low": 0.66,
+   "0.5|3-2|near": 0.959,
+   "0.5|3-2|mid": 1.0278,
+   "0.5|2-1|low": 0.8913,
+   "0.5|2-1|near": 0.984,
+   "0.5|2-1|mid": 1.0127
+  },
+  "_seam_index_map": {
+   "1-0": 0,
+   "0-3": 1,
+   "3-2": 2,
+   "2-1": 3
+  },
+  "_note": "CSV seam column follows common.SEAM_PAIRS=((1,0),(0,3),(3,2),(2,1)); map by the pair column, not by the index"
+ },
+ "conclusion": "single-depth bowl cannot meet criteria 1-2 on this scene; mechanism confirmed on 2 of 4 seams; do not ship as a drop-in"
+}

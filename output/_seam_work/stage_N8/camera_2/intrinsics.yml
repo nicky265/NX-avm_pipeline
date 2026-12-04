@@ -1,0 +1,29 @@
+%YAML:1.0
+---
+model: fisheye
+K: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 629.45239196245097, 0., 941.93578213292926, 0.,
+       629.38481037026509, 900.94116287032671, 0., 0., 1. ]
+D: !!opencv-matrix
+   rows: 1
+   cols: 4
+   dt: d
+   data: [ -0.019838587038612718, -0.0021320244035450487,
+       -0.0017356421579025638, 0.00041331751814073004 ]
+image_width: 1840
+image_height: 1840
+pattern_cols: 8
+pattern_rows: 11
+square_mm: 100.
+circle_center: !!opencv-matrix
+   rows: 1
+   cols: 2
+   dt: d
+   data: [ 926.40000000000009, 922.13333333333321 ]
+circle_radius: 947.20000000000005
+fold_radius: 2.4991458726326328
+rms: 0.68192511813189716
+mean_error: 0.42405454069375992

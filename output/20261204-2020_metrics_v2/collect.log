@@ -1,0 +1,8 @@
+base_v1            45.1 s  M3c.shift_p50=69.05 explained=0.457 B.gap=0.959 B.M1=64.24
+geom_v1_ramp8      45.1 s  M3c.shift_p50=70.01 explained=0.510 B.gap=0.924 B.M1=56.74
+seam_v1            44.3 s  M3c.shift_p50=70.04 explained=0.393 B.gap=0.777 B.M1=9.57
+seamgain_v1        46.5 s  M3c.shift_p50=71.04 explained=0.338 B.gap=0.784 B.M1=3.90
+seamgain32_v1      45.8 s  M3c.shift_p50=71.04 explained=0.338 B.gap=0.784 B.M1=12.88
+same-seam geom_v1_ramp8  M3a.step_p50=8.082 M3b.step_p50=36.408 M3c.shift_p50=71.91 dy=0.00 expl=0.527
+same-seam seamgain32_v1  M3a.step_p50=13.685 M3b.step_p50=36.303 M3c.shift_p50=71.04 dy=0.00 expl=0.338
+wrote raw json

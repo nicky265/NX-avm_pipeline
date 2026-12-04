@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "schema": 1,
+ "run_id": "20261204-1405_geom_v1",
+ "out": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985
+ },
+ "geom": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985,
+  "fov_h_deg": 360.0,
+  "fov_v_deg": 76.2921,
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered"
+ },
+ "frames": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+  ]
+ },
+ "frame_set": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+  ]
+ },
+ "band": {
+  "ramp_ref_deg": 8.0,
+  "w_min": 0.05,
+  "px": 735035,
+  "frac": 0.31154844495985246,
+  "source": "analytic_theta_field",
+  "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+ },
+ "gain": {
+  "source": "none",
+  "hash": null,
+  "values": [
+   [
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0,
+    1.0
+   ]
+  ]
+ },
+ "metrics": {
+  "M1": {
+   "mean": 25.477060569299855,
+   "p90": 62.42735290527344,
+   "n": 592841,
+   "frac": 0.25127877129448783,
+   "excluded_frac": 0.22680367363823783
+  },
+  "M1_star": {
+   "pano": 1.4476476613135274,
+   "band": 4.140305892207021
+  },
+  "M2": {
+   "frac": 0.07816823323567708,
+   "px": 184422,
+   "frac_of_active": 0.3110817234300597
+  },
+  "M2_star": {
+   "frac": 0.31107714937316977,
+   "n": 592824
+  },
+  "M3": {
+   "a_step_p50": 7.969586272699741,
+   "a_step_p95": 58.686044363311346,
+   "a_dE_p50": 2.8600494384105253,
+   "a_dE_p95": 17.801522538965006,
+   "b_step_p50": 27.443119205609005,
+   "b_dE_p50": 7.7440250915215625,
+   "rows": 3037,
+   "hard_p95": 21.737299346923823,
+   "onpath": {
+    "step_p50": 1.10137939453125,
+    "step_p75": 2.04730224609375,
+    "step_p95": 6.387841796875002,
+    "step_max": 32.54417419433594,
+    "rows": 2933,
+    "rows_gt30": 2,
+    "frac_rows_gt30": 0.0006818956699624957,
+    "grad_ratio_p50": 0.7891008956366115,
+    "grad_ratio_p95": 2.650084914727448,
+    "abrupt_rows": 90,
+    "abrupt_frac": 0.03068530514831231,
+    "abrupt_threshold": 3.0,
+    "step_threshold": 30.0,
+    "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+   }
+  },
+  "M4": {
+   "med": 5.331327853338879,
+   "p90": 11.956398341638419,
+   "med_far": 0.4469701729150335,
+   "p90_far": 0.9507542193000033,
+   "med_dx": -0.00837693441196663,
+   "med_dy": -0.16155105893025024,
+   "frac_near": 0.8690909090909091,
+   "n_blocks": 275
+  },
+  "M5": {
+   "holes": 0,
+   "max_sumdev": 2.9802322387695312e-08,
+   "mean_sumdev": 1.1579501308429169e-08,
+   "band25": 0.1152682834201389,
+   "band05": 0.31155692206488717,
+   "support": 0.7773445977105035,
+   "footprint": [
+    0.44613096449110246,
+    0.44569651285807294,
+    0.44568167792426217,
+    0.44540447658962673
+   ],
+   "wrap_ok": 0.0010099492501467466
+  },
+  "M6": {
+   "psnr": 24.441735835976907,
+   "ssim": 0.9474306301904019,
+   "psnr_far": 25.248808441385204,
+   "psnr_cap": 99.0,
+   "mask_px": 650977,
+   "truth_basis": "ref: 20261204-1405_geom_v1"
+  },
+  "M7": {
+   "residual_p95": 16.87007656097412,
+   "residual_mean": 4.033980056093355,
+   "band_w_min": 0.02,
+   "band_px": 979440,
+   "n": 803199,
+   "ghost_ratio": 1.495469598435693,
+   "seam_energy": 2.328136920928955,
+   "global_median": 1.556793212890625,
+   "heuristic": true
+  }
+ },
+ "checks": {
+  "weight_finite": true,
+  "weight_sum_min": 0.99999994,
+  "weight_sum_max": 1.0,
+  "lut_dims": [
+   3072,
+   768
+  ],
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered",
+  "calib_source": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "weight_sha": [
+   "1c25317a2bf8fadcf5d18b37838211a68581d1ded2091bb915e9af3c3a7f83e3",
+   "d0f9a2597d095c199cfb3629472835e0b590c0e1cb2427f2ca0da9dd70d46a8d",
+   "6cf0e56fabc6e0be70b0a746c608722de4380db5b5173b86d2445da40feba7b7",
+   "f9554c12ad8e1b1046a9742176f8bba2c05d77d514f23f626cc808f9bea48558"
+  ],
+  "has_seam": false
+ },
+ "seam": {
+  "present": false
+ },
+ "truth": {
+  "basis": "ref: 20261204-1405_geom_v1",
+  "ref_run_id": "20261204-1405_geom_v1",
+  "ref_lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "fixed": true
+ },
+ "flags": [],
+ "verdict": {
+  "level": null,
+  "pass": true,
+  "failed": [],
+  "note": "no baseline supplied; structural checks only"
+ },
+ "baseline_diff": null,
+ "verdicts": null,
+ "dynamic": null
+}

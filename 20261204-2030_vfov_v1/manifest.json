@@ -1,0 +1,230 @@
+{
+  "calibration_src": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+  "canvas": {
+    "focal_px": 488.9239851783025,
+    "half_vfov_deg": 50.01563833983992,
+    "height": 1166,
+    "note": "rows 199..966 are the 3072x768 delivered canvas (same vertical mapping, centre row 583 == 768 centre row 383.5)",
+    "px_per_deg": 8.533333333333333,
+    "shared_fov_rows": [
+      199,
+      967
+    ],
+    "vfov_deg": 100.03127667967983,
+    "width": 3072
+  },
+  "checksums": {
+    "README.md": "sha256:15f3c100135f92ac6ec11b033cca93edc5c4c23e2bab60bd7c2faf03ae0aa4e6",
+    "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+    "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+    "camera_0/lut.bin": "sha256:62360eb6151b6e62476df9daaad3e2fe232b57aa4a3cac7e240d48a9e381e8d3",
+    "camera_0/weight.bin": "sha256:6baee9fcdf10d8855473947c3e8ae051569dd9d389175d9c8353ffedca0d1f2c",
+    "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+    "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+    "camera_1/lut.bin": "sha256:4b3e0282a54271f3714c8e810609bace2ba9cd3579effb15ba458123950eb9bc",
+    "camera_1/weight.bin": "sha256:f98c31ac1ba311265078aceb80b4febe370a7622a8f27f0968cdab5ee7f0d1bf",
+    "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+    "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+    "camera_2/lut.bin": "sha256:561719c9e6d34d83cbb2b4f57c0b42c95b05449628034c19b85e7e3778c112f1",
+    "camera_2/weight.bin": "sha256:46c99d6ff1de6515899f76814573808045ce0fe5a6fc73689d12c431e31b4169",
+    "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+    "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+    "camera_3/lut.bin": "sha256:e5c6a0c8619fb7e52d019c30f6c4832d867c2b9d61ab12d7611f39c40c497873",
+    "camera_3/weight.bin": "sha256:c224ead690589ff56c82426ce139ca1c2e8c31a2e2418dfc5bb82ae49ee3a54c",
+    "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+    "seam.json": "sha256:5e9a82f6b653ae59ee8edcc118176b09954049362df9494989ea293200e86551",
+    "seam_paths.npy": "sha256:10ec38ec85d0c75abd579611017590cddbdb7f08df27ecfe5967757a20eee754"
+  },
+  "created": "2026-12-04T20:33:36+08:00",
+  "feather_N": 32,
+  "file_count": 25,
+  "files": {
+    "camera_0": [
+      "intrinsics.yml",
+      "extrinsics.yml",
+      "lut.bin",
+      "weight.bin",
+      "gain.json"
+    ],
+    "camera_1": [
+      "intrinsics.yml",
+      "extrinsics.yml",
+      "lut.bin",
+      "weight.bin",
+      "gain.json"
+    ],
+    "camera_2": [
+      "intrinsics.yml",
+      "extrinsics.yml",
+      "lut.bin",
+      "weight.bin",
+      "gain.json"
+    ],
+    "camera_3": [
+      "intrinsics.yml",
+      "extrinsics.yml",
+      "lut.bin",
+      "weight.bin",
+      "gain.json"
+    ],
+    "root": [
+      "gain.json",
+      "seam.json",
+      "seam_paths.npy"
+    ]
+  },
+  "gain_mode": "per_camera",
+  "geometry_identity_vs_delivered_768": {
+    "delivered_only_valid_pixels": 880524,
+    "interpretation": "The delivered 768 LUT carries 880,524 extra camera-pixels (18.1% of its 5,737,902 valid camera-pixels; mean 2.432 cameras/px) whose rays point 117-180 deg from the optical axis, i.e. behind the camera past the fisheye fold. The current fold-safe generator rejects them, so this run has 4,857,378 valid camera-pixels in the same 768 rows (mean 2.059 cameras/px). This is redundant coverage only: canvas union coverage is 100.0% in BOTH LUT sets, no canvas pixel loses coverage, and where both LUTs are valid the maps are bit-exact.",
+    "method": "mapx/mapy of camera_k/lut.bin vs avm_pipeline/20261204-1755_final_v1 compared in the shared rows (H1166 rows 199..966 == H768 rows 0..767)",
+    "per_camera": {
+      "camera_0": {
+        "all_beyond_fold_deg": 108.59,
+        "delivered_only": 520854,
+        "ray_angle_deg": {
+          "max": 150.6,
+          "min": 117.5,
+          "p50": 136.8
+        }
+      },
+      "camera_1": {
+        "delivered_only": 0
+      },
+      "camera_2": {
+        "delivered_only": 0
+      },
+      "camera_3": {
+        "all_beyond_fold_deg": 121.21,
+        "delivered_only": 359670,
+        "ray_angle_deg": {
+          "max": 180.0,
+          "min": 139.8,
+          "p50": 152.9
+        }
+      }
+    },
+    "valid_camera_pixels_1166_shared_rows": 4857378,
+    "valid_camera_pixels_delivered_768": 5737902,
+    "where_both_valid": "bit-exact (max|dmapx|=0, max|dmapy|=0)"
+  },
+  "git_sha": "unknown",
+  "notes": [
+    "LUT/weights/calibration/gain only; no symlinks, no hardlinks, self-contained.",
+    "Map pixels identical to 20261204-1755_final_v1 in rows 199..966 wherever both are valid (bit-exact). The delivered 768 LUT has 880,524 extra valid pixels (cam0 520,854 + cam3 359,670) in behind-fold azimuth fringes that the current fold-safe generator rejects; those rows are therefore not bit-identical there.",
+    "Runtime gate: |sum-1| <= 1e-4, holes 0, weight>1e-6 on map<0 == 0."
+  ],
+  "output_h": 1166,
+  "output_w": 3072,
+  "project_root": "/home/a1/hik-4",
+  "provenance": {
+    "calibration": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+    "feather_px": 32,
+    "gain": "copied verbatim from avm_pipeline/20261204-1755_final_v1/gain.json (sha256 4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b); NOT re-estimated",
+    "geometry": "avm_build.py geom --calib Calibration/2027-12-4_1_1840 (current src/geom.py, fold-safe: rejects behind-fold rays)",
+    "reference_delivered_run": "avm_pipeline/20261204-1755_final_v1",
+    "seam": "DP seam on gain-applied one-hot panoramas (audit-1840 frame), src/seam.solve_seam N=32 lam=0.05 kappa=0.05 corridor=96, energy = 0.4Ec+0.4Eg+0.2Ed normalised p5/p95 inside band (delivered seamgain recipe)"
+  },
+  "purpose": "垂直视野实验版：3072x1166 (vfov +/-50.02 deg) vs 交付版 3072x768 (+/-38.15 deg)",
+  "ramp": 8.0,
+  "run_id": "20261204-2030_vfov_v1",
+  "schema_version": 1,
+  "seam_mode": "dp",
+  "selfcheck": {
+    "band05_ratio": 0.03763283260077187,
+    "band25_ratio": 0.021550540040737563,
+    "coverage_frac": 1.0,
+    "coverage_frac_lower_half": 1.0,
+    "coverage_frac_upper_half": 1.0,
+    "coverage_pixels_ge1": 3581952,
+    "feather_N": 32,
+    "fold_angle_deg": [
+      108.593,
+      143.239,
+      143.239,
+      121.212
+    ],
+    "gpix": {
+      "focal_px": 488.9239851783025,
+      "half_vfov_deg": 68.3203125,
+      "height": 1166,
+      "pixels": 3581952,
+      "px_per_deg": 8.533333333333333,
+      "vfov_deg": 136.640625,
+      "width": 3072
+    },
+    "holes": 0,
+    "holes_sum_lt_1e-4": 0,
+    "holes_sum_lt_1e-6": 0,
+    "map_invalid_where_weight_gt_1e-6": 0,
+    "max_abs_sum_error": 0.0,
+    "negative_pixels": 0,
+    "runtime_gate": {
+      "holes_0": true,
+      "sum_within_1e-4": true,
+      "weight_gt_1e-6_on_invalid_map_0": true,
+      "weight_in_0_1": true
+    },
+    "sum_error_pixels_gt_1e-4": 0,
+    "sum_max": 1.0,
+    "sum_min": 1.0,
+    "support_by_camera": [
+      964759,
+      905267,
+      981455,
+      877150
+    ],
+    "synthesize": {
+      "non_adjacent_pair_pixels": 0,
+      "pair_pixels": {
+        "0": 802991,
+        "1": 831124,
+        "2": 817680,
+        "3": 807672
+      },
+      "path_rows_missing": 0,
+      "pixels_many": 300215,
+      "pixels_one": 22270,
+      "pixels_two": 3259467,
+      "pixels_zero": 0,
+      "seam_replaced_pixels": 0,
+      "soft_rows_missing_path": 0,
+      "sum_error_pixels": 0,
+      "uncovered_pixels": 0,
+      "zero_camera_pixels": 0
+    },
+    "theta_below_fold": true,
+    "theta_c_max_deg": [
+      97.579,
+      97.304,
+      97.114,
+      97.49
+    ],
+    "valid_cameras_histogram": {
+      "1": 22270,
+      "2": 3259467,
+      "3": 300215
+    },
+    "valid_cameras_histogram_upper": {
+      "1": 12434,
+      "2": 1573636,
+      "3": 204906
+    },
+    "valid_cameras_lower_mean": 2.0477242576114922,
+    "valid_cameras_upper_mean": 2.107467660091481,
+    "weight_gt_1e-6_by_camera": [
+      964759,
+      905267,
+      981455,
+      877150
+    ],
+    "weight_gt_one_pixels": 0
+  },
+  "tech": "vfov",
+  "verify": [],
+  "version": 1
+}

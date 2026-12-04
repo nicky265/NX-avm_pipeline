@@ -1,0 +1,277 @@
+{
+ "schema_version": 1,
+ "schema": 1,
+ "run_id": "20261204-1527_ramp6gain_v1",
+ "out": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985
+ },
+ "geom": {
+  "w": 3072,
+  "h": 768,
+  "focal": 488.923985,
+  "fov_h_deg": 360.0,
+  "fov_v_deg": 76.2921,
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered"
+ },
+ "frames": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+  ]
+ },
+ "frame_set": {
+  "dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+  "n": 1,
+  "skew_ms": 0.0,
+  "median_dev": 0.0,
+  "mode": "image",
+  "sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "sources": [
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam0.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam1.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam2.png",
+   "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam3.png"
+  ]
+ },
+ "band": {
+  "ramp_ref_deg": 8.0,
+  "w_min": 0.05,
+  "px": 735035,
+  "frac": 0.31154844495985246,
+  "source": "analytic_theta_field",
+  "note": "doc table quotes 29.9% at 3072x768; the analytic geometry of the 2027 yml gives 31.15% (the 29.9% figure comes from inverting the old distorted LUT and is documented in README)"
+ },
+ "gain": {
+  "source": "gain.json",
+  "hash": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "values": [
+   [
+    0.9706493020057678,
+    0.9706493020057678,
+    0.9706493020057678
+   ],
+   [
+    0.8142415881156921,
+    0.8505738973617554,
+    0.8697108626365662
+   ],
+   [
+    1.0381718873977661,
+    1.0381718873977661,
+    1.0381718873977661
+   ],
+   [
+    1.029350757598877,
+    1.029350757598877,
+    1.029350757598877
+   ]
+  ],
+  "domain": "linear_srgb",
+  "reference_camera": 0,
+  "checksum": "sha256:c16a78f823172ccfa19109a423865d8d143562fbde9053dd90bc9dddadf711ea"
+ },
+ "metrics": {
+  "M1": {
+   "mean": 30.00481844504716,
+   "p90": 94.93100967407227,
+   "n": 485792,
+   "frac": 0.2059054904513889,
+   "excluded_frac": 0.30263307359483504
+  },
+  "M1_star": {
+   "pano": 1.5795305594952112,
+   "band": 4.937691274805819
+  },
+  "M2": {
+   "frac": 0.06234571668836805,
+   "px": 147092,
+   "frac_of_active": 0.3027880245043146
+  },
+  "M2_star": {
+   "frac": 0.3127496728023353,
+   "n": 643342
+  },
+  "M3": {
+   "a_step_p50": 8.172563922035483,
+   "a_step_p95": 64.63412765371083,
+   "a_dE_p50": 3.2167255921551505,
+   "a_dE_p95": 18.965192776922827,
+   "b_step_p50": 28.166390194475586,
+   "b_dE_p50": 8.226414776467259,
+   "rows": 3039,
+   "hard_p95": 22.099681854248033,
+   "onpath": {
+    "step_p50": 1.1340217590332031,
+    "step_p75": 2.1610183715820312,
+    "step_p95": 6.248727416992187,
+    "step_max": 33.14131164550781,
+    "rows": 3010,
+    "rows_gt30": 2,
+    "frac_rows_gt30": 0.000664451827242525,
+    "grad_ratio_p50": 0.7900115029184875,
+    "grad_ratio_p95": 2.6456877565510606,
+    "abrupt_rows": 95,
+    "abrupt_frac": 0.03156146179401993,
+    "abrupt_threshold": 3.0,
+    "step_threshold": 30.0,
+    "note": "left/right = two nearest columns straddling the seam; grad_ratio = seam jump / mean |dY/dx| over +/-16 px"
+   }
+  },
+  "M4": {
+   "med": 6.036131800328161,
+   "p90": 12.192504189730935,
+   "med_far": 0.6073999900088383,
+   "p90_far": 0.9706400640508678,
+   "med_dx": -0.03351080332764056,
+   "med_dy": -0.07436086578383794,
+   "frac_near": 0.8855218855218855,
+   "n_blocks": 297
+  },
+  "M5": {
+   "holes": 0,
+   "max_sumdev": 2.9802322387695312e-08,
+   "mean_sumdev": 8.374184308953167e-09,
+   "band25": 0.08642747667100695,
+   "band05": 0.23265287611219618,
+   "support": 0.5622651841905382,
+   "footprint": [
+    0.39083438449435765,
+    0.3908979627821181,
+    0.3903770446777344,
+    0.3901557922363281
+   ],
+   "wrap_ok": 0.0
+  },
+  "M6": {
+   "psnr": 25.342513780759248,
+   "ssim": 0.9577460651141978,
+   "psnr_far": 32.62455191325572,
+   "psnr_cap": 99.0,
+   "mask_px": 651178,
+   "truth_basis": "ref: 20261204-1405_geom_v1"
+  },
+  "M7": {
+   "residual_p95": 23.12353210449218,
+   "residual_mean": 4.3070127262034825,
+   "band_w_min": 0.02,
+   "band_px": 979440,
+   "n": 858777,
+   "ghost_ratio": 1.563583266517682,
+   "seam_energy": 2.4474709033966064,
+   "global_median": 1.5652961730957031,
+   "heuristic": true
+  }
+ },
+ "checks": {
+  "weight_finite": true,
+  "weight_sum_min": 1.0,
+  "weight_sum_max": 1.0,
+  "lut_dims": [
+   3072,
+   768
+  ],
+  "roi": [
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ],
+   [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  ],
+  "roi_source": "yml_centered",
+  "calib_source": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_ramp6gain_v1",
+  "lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "weight_sha": [
+   "a503537f0081485edd0991c210206a29230dcda74167f9a2d7e36fe19fa3cdf7",
+   "dd2de0f549524acf2c00ba9c4739802c3b0d42f8cf75e16308cfc86a3afbdcfe",
+   "795badc149b6706fbd1955a5295ab0755f17e9ba9019a4116f7755c0721e136c",
+   "d3805cf6677a95d3a187769330588e0ff31a6cd245763a61742acc3420f753a0"
+  ],
+  "has_seam": false
+ },
+ "seam": {
+  "present": false
+ },
+ "truth": {
+  "basis": "ref: 20261204-1405_geom_v1",
+  "ref_run_id": "20261204-1405_geom_v1",
+  "ref_lut_sha": [
+   "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  ],
+  "fixed": true
+ },
+ "flags": [
+  "M7_double_edge_hint"
+ ],
+ "verdict": {
+  "level": null,
+  "pass": true,
+  "failed": [],
+  "note": "no baseline supplied; structural checks only"
+ },
+ "baseline_diff": null,
+ "verdicts": null,
+ "dynamic": null
+}

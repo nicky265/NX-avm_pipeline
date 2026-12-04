@@ -1,0 +1,291 @@
+{
+  "checksum": "sha256:fd814df9d52ea8b74fa8d363c9bd041786723ca5511314d02f6b57433861281a",
+  "created": "20261204-1453",
+  "diagnostics": {
+    "closure_residual_bgr": [
+      Infinity,
+      Infinity,
+      Infinity
+    ],
+    "closure_residual_luma": Infinity,
+    "overexposure": {
+      "g_max": 1.0,
+      "scaled": false
+    },
+    "pairs": [
+      {
+        "b_bgr": [
+          0.16554208530492123,
+          0.1304491693231916,
+          0.09637914169580253
+        ],
+        "b_luma": 0.12218901644724511,
+        "count": 188124,
+        "i": 0,
+        "inliers": 153422,
+        "j": 1,
+        "mad_bgr": [
+          0.2904418423401851,
+          0.30047538624439774,
+          0.320330801607082
+        ],
+        "mad_luma": 0.3065783771945625,
+        "usable": false
+      },
+      {
+        "b_bgr": [
+          -0.2652597316509816,
+          -0.22117267491057616,
+          -0.20652347541870897
+        ],
+        "b_luma": -0.22356514014030152,
+        "count": 76935,
+        "i": 1,
+        "inliers": 62387,
+        "j": 2,
+        "mad_bgr": [
+          0.1834052251580932,
+          0.19842773174810224,
+          0.21350987231884588
+        ],
+        "mad_luma": 0.2010954268925961,
+        "usable": false
+      },
+      {
+        "b_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "b_luma": 0.0,
+        "count": 187784,
+        "i": 2,
+        "inliers": 177367,
+        "j": 3,
+        "mad_bgr": [
+          0.2087364352674997,
+          0.21498885374539956,
+          0.23615923182021184
+        ],
+        "mad_luma": 0.21805794254274063,
+        "usable": false
+      },
+      {
+        "b_bgr": [
+          0.0440278341099797,
+          0.039992593788421404,
+          0.03966212965489689
+        ],
+        "b_luma": 0.03757740612037387,
+        "count": 108717,
+        "i": 3,
+        "inliers": 71591,
+        "j": 0,
+        "mad_bgr": [
+          0.39008799081763335,
+          0.3693992372715595,
+          0.35808906560486764
+        ],
+        "mad_luma": 0.36824088936026234,
+        "usable": false
+      }
+    ],
+    "solver": {
+      "channel_conditions": [
+        Infinity,
+        Infinity,
+        Infinity
+      ],
+      "channel_equations": [
+        0,
+        0,
+        0
+      ],
+      "condition": Infinity,
+      "equations": 0
+    },
+    "status": "reject"
+  },
+  "domain": "linear_srgb",
+  "flat_field": null,
+  "inputs": {
+    "band_ramp_deg": 8.0,
+    "band_w_min": 0.02,
+    "calibration": "20261204-1405_geom_v1",
+    "chroma_ratio_bgr": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "chroma_ratio_clamped_bgr": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "disparity_blocks": [
+      {
+        "blocks": 46,
+        "near_gt1px": 43,
+        "pair": [
+          0,
+          1
+        ]
+      },
+      {
+        "blocks": 53,
+        "near_gt1px": 53,
+        "pair": [
+          1,
+          2
+        ]
+      },
+      {
+        "blocks": 43,
+        "near_gt1px": 42,
+        "pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "blocks": 148,
+        "near_gt1px": 140,
+        "pair": [
+          3,
+          0
+        ]
+      }
+    ],
+    "far_field": "phase-correlate 32px/stride16, |d|<=1 px",
+    "frames_dir": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840",
+    "frames_mode": "image",
+    "frames_sha256": {
+      "cam0": "97388e1aefe1372185e91afa1391b8894735cbf24af6a1f43752da0841820a03",
+      "cam1": "e2a569da1320ace550908469c271fed347ec0b271cd0a4fe86e0cafd0c8eefcd",
+      "cam2": "e8bf1e082823a31da17ef89b53ea7d3a28cecc46ba5935fd6d655d59bcdef827",
+      "cam3": "6336268cb90ad862e615463b79d36434eb6d0cfe680e67ae1d34c52195db120d"
+    },
+    "frames_stack_sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+    "lut_bin": {
+      "camera_0": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+      "camera_1": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+      "camera_2": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+      "camera_3": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+    },
+    "per_channel_raw_bgr": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "weight_bin": {
+      "camera_0": "1c25317a2bf8fadcf5d18b37838211a68581d1ded2091bb915e9af3c3a7f83e3",
+      "camera_1": "d0f9a2597d095c199cfb3629472835e0b590c0e1cb2427f2ca0da9dd70d46a8d",
+      "camera_2": "6cf0e56fabc6e0be70b0a746c608722de4380db5b5173b86d2445da40feba7b7",
+      "camera_3": "f9554c12ad8e1b1046a9742176f8bba2c05d77d514f23f626cc808f9bea48558"
+    }
+  },
+  "normalization": "median1",
+  "per_camera": [
+    {
+      "camera": 0,
+      "closure_residual": Infinity,
+      "gain_bgr_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain_luma_linear": 1.0,
+      "inliers": 0,
+      "source": "overlap_ls"
+    },
+    {
+      "camera": 1,
+      "closure_residual": Infinity,
+      "gain_bgr_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain_luma_linear": 1.0,
+      "inliers": 0,
+      "source": "overlap_ls"
+    },
+    {
+      "camera": 2,
+      "closure_residual": Infinity,
+      "gain_bgr_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain_luma_linear": 1.0,
+      "inliers": 0,
+      "source": "overlap_ls"
+    },
+    {
+      "camera": 3,
+      "closure_residual": Infinity,
+      "gain_bgr_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain_luma_linear": 1.0,
+      "inliers": 0,
+      "source": "overlap_ls"
+    }
+  ],
+  "reference_camera": 0,
+  "version": 1
+}

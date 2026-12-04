@@ -1,0 +1,225 @@
+{
+ "run_id": "20261204-2235_accept_real_v1",
+ "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1",
+ "n_source_frames": 900,
+ "fps": 10.0,
+ "resolution": [
+  1840,
+  1840
+ ],
+ "roi": [
+  616,
+  104,
+  1840,
+  1840
+ ],
+ "note": "fixed acceptance frame set: 4 static + 4 motion. mean_luma = mean over the 4 cameras of mean luma (0.114B+0.587G+0.299R). frame_diff = mean |Y(n)-Y(n-1)| averaged over cameras. seek_check compares a CAP_PROP_POS_FRAMES seek read with the sequential frame (quarter-res MAD).",
+ "frames": [
+  {
+   "frame": 30,
+   "segment": "static",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    51.929,
+    56.801,
+    52.952,
+    50.949
+   ],
+   "mean_luma": 53.158,
+   "frame_diff_per_camera": [
+    1.114,
+    1.198,
+    1.091,
+    0.983
+   ],
+   "frame_diff": 1.096,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 0.5022,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 120,
+   "segment": "static",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    57.855,
+    41.362,
+    30.799,
+    49.495
+   ],
+   "mean_luma": 44.878,
+   "frame_diff_per_camera": [
+    25.994,
+    19.686,
+    14.336,
+    20.388
+   ],
+   "frame_diff": 20.101,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 19.8827,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 650,
+   "segment": "static",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    50.398,
+    56.452,
+    53.834,
+    51.311
+   ],
+   "mean_luma": 52.999,
+   "frame_diff_per_camera": [
+    1.09,
+    1.264,
+    1.168,
+    1.076
+   ],
+   "frame_diff": 1.149,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 0.5206,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 820,
+   "segment": "static",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    50.253,
+    56.244,
+    53.837,
+    51.303
+   ],
+   "mean_luma": 52.909,
+   "frame_diff_per_camera": [
+    1.031,
+    1.212,
+    1.112,
+    1.013
+   ],
+   "frame_diff": 1.092,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 0.4945,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 200,
+   "segment": "motion",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    61.13,
+    64.118,
+    58.139,
+    48.248
+   ],
+   "mean_luma": 57.909,
+   "frame_diff_per_camera": [
+    30.26,
+    26.528,
+    25.661,
+    24.216
+   ],
+   "frame_diff": 26.666,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 26.3987,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 400,
+   "segment": "motion",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    64.631,
+    61.71,
+    48.779,
+    51.501
+   ],
+   "mean_luma": 56.655,
+   "frame_diff_per_camera": [
+    24.282,
+    13.344,
+    13.156,
+    19.912
+   ],
+   "frame_diff": 17.673,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 17.2277,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 480,
+   "segment": "motion",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    48.485,
+    54.191,
+    53.571,
+    51.145
+   ],
+   "mean_luma": 51.848,
+   "frame_diff_per_camera": [
+    1.995,
+    2.153,
+    1.819,
+    1.565
+   ],
+   "frame_diff": 1.883,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 1.096,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  },
+  {
+   "frame": 573,
+   "segment": "motion",
+   "source": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0,1,2,3}.mp4",
+   "mean_luma_per_camera": [
+    50.068,
+    56.159,
+    53.718,
+    51.186
+   ],
+   "mean_luma": 52.782,
+   "frame_diff_per_camera": [
+    1.686,
+    1.923,
+    1.098,
+    0.992
+   ],
+   "frame_diff": 1.425,
+   "seek_check": {
+    "best_offset": -1,
+    "mad_at_seek": 0.8546,
+    "mad_at_best": 0.0,
+    "ok": false
+   }
+  }
+ ],
+ "seam_x_analytic": [
+  1922,
+  2689,
+  384,
+  1153
+ ]
+}

@@ -1,0 +1,27 @@
+*******XOpenDisplay Fail ******* 
+EXPOSURE 15000 us
+  round=0 trigger_ret=0x0 cmd_us=632.911 total_us=31170.995 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587786009508
+  round=1 trigger_ret=0x0 cmd_us=5183.294 total_us=37517.165 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587789627730
+  round=2 trigger_ret=0x0 cmd_us=5347.745 total_us=34199.580 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587793418619
+  round=3 trigger_ret=0x0 cmd_us=485.291 total_us=33849.908 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587796805064
+  round=4 trigger_ret=0x0 cmd_us=6143.797 total_us=30200.508 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587800189175
+  round=5 trigger_ret=0x0 cmd_us=4225.063 total_us=35127.699 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587803212397
+  round=6 trigger_ret=0x0 cmd_us=424.778 total_us=33860.660 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587806730286
+  round=7 trigger_ret=0x0 cmd_us=2498.812 total_us=32330.607 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587810120619
+  round=8 trigger_ret=0x0 cmd_us=673.488 total_us=30244.508 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587813355397
+  round=9 trigger_ret=0x0 cmd_us=391.241 total_us=33334.119 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587816381730
+  round=10 trigger_ret=0x0 cmd_us=2286.071 total_us=31674.527 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587819720730
+  round=11 trigger_ret=0x0 cmd_us=4759.219 total_us=30363.168 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587822897953
+EXPOSURE 1000 us
+  round=0 trigger_ret=0x0 cmd_us=1169.597 total_us=20641.813 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587836063397
+  round=1 trigger_ret=0x0 cmd_us=899.318 total_us=17648.172 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587838137730
+  round=2 trigger_ret=0x0 cmd_us=3480.532 total_us=23946.468 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587839907175
+  round=3 trigger_ret=0x0 cmd_us=740.946 total_us=16432.942 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587842294953
+  round=4 trigger_ret=0x0 cmd_us=639.439 total_us=16330.603 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587843939175
+  round=5 trigger_ret=0x0 cmd_us=602.031 total_us=16300.555 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587845571730
+  round=6 trigger_ret=0x0 cmd_us=634.031 total_us=16333.707 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587847205842
+  round=7 trigger_ret=0x0 cmd_us=393.514 total_us=17160.480 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587848841508
+  round=8 trigger_ret=0x0 cmd_us=4270.407 total_us=16304.779 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587850563508
+  round=9 trigger_ret=0x0 cmd_us=640.431 total_us=19755.390 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587852196064
+  round=10 trigger_ret=0x0 cmd_us=812.980 total_us=19928.355 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587854179397
+  round=11 trigger_ret=0x0 cmd_us=421.834 total_us=20060.102 fExposure=0 frame=1840x1840 bytes=3385600 devticks=2587856171286

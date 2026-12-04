@@ -1,0 +1,160 @@
+{
+ "calibration_src": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+ "checksums": {
+  "20261204-1725_seamgain32_v1_seam10_N16_vs_N32_2x.png": "sha256:ce74d62ab013c4f2ee6f3014e2961e4040808ae3518eca3769644d5b9277a3c8",
+  "20261204-1725_seamgain32_v1_seam21_N16_vs_N32_2x.png": "sha256:6cd987d77ef02830fd5bc070228c30a8735fb6cc016509e589c7f53f7fbbcbad",
+  "README.md": "sha256:66cd2a183d4ecca86f0027395a5d177f3fec58673febb4bee266b54a6f619b9a",
+  "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+  "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+  "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+  "camera_0/weight.bin": "sha256:9d625c1d0809610fda7aa1aa59328e0b804d346e5d4da02adfd0c1f66c792c45",
+  "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+  "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+  "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+  "camera_1/weight.bin": "sha256:50bf5d8ad8fc7a77399d236d58054dbc82dbb7a02f1e0276c4b04e18b0a0d985",
+  "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+  "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+  "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+  "camera_2/weight.bin": "sha256:a30bed92375ebbb425dcd1b248471cf80b00a791cab581b6c6c952903b4064a2",
+  "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+  "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+  "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+  "camera_3/weight.bin": "sha256:eef1cb3b8a54a240c82c9edf93e293f131e3eb252ef63698e3212028deeba612",
+  "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "metrics.json": "sha256:5785f64f593be595bbedd9a9d6a5d102dc14b751feeb91087c52c1443e8f733b",
+  "seam.json": "sha256:cf86b7e8a91f4f07a402fd4b9c4a43309a0779d401bacba7ec581127593f5252",
+  "seam_paths.npy": "sha256:1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0"
+ },
+ "created": "2026-12-04T17:03:25+08:00",
+ "feather_N": 32,
+ "file_count": 28,
+ "gain_mode": "per_camera",
+ "git_sha": "unknown",
+ "output_h": 768,
+ "output_w": 3072,
+ "project_root": "/home/a1/hik-4",
+ "ramp": 8.0,
+ "run_id": "20261204-1725_seamgain32_v1",
+ "schema_version": 1,
+ "seam_mode": "dp",
+ "tech": "seamgain32",
+ "version": 1,
+ "width": 3072,
+ "height": 768,
+ "src_run": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_seamgain_v1",
+ "geometry_src_run": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+ "gain_src_run": "/home/a1/hik-4/avm_pipeline/20261204-1512_gain_v1",
+ "sha256": {
+  "lut_sha256": {
+   "camera_0/lut.bin": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+   "camera_1/lut.bin": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+   "camera_2/lut.bin": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+   "camera_3/lut.bin": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+  },
+  "gain_json_sha256": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "seam_json_sha256": "cf86b7e8a91f4f07a402fd4b9c4a43309a0779d401bacba7ec581127593f5252",
+  "seam_paths_sha256": "1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0",
+  "weight_sha256": {
+   "camera_0/weight.bin": "9d625c1d0809610fda7aa1aa59328e0b804d346e5d4da02adfd0c1f66c792c45",
+   "camera_1/weight.bin": "50bf5d8ad8fc7a77399d236d58054dbc82dbb7a02f1e0276c4b04e18b0a0d985",
+   "camera_2/weight.bin": "a30bed92375ebbb425dcd1b248471cf80b00a791cab581b6c6c952903b4064a2",
+   "camera_3/weight.bin": "eef1cb3b8a54a240c82c9edf93e293f131e3eb252ef63698e3212028deeba612"
+  }
+ },
+ "verification": {
+  "sum_weights": {
+   "max_abs_error": 0.0,
+   "tolerance": 1e-06,
+   "sum_min": 1.0,
+   "sum_max": 1.0
+  },
+  "holes": 0,
+  "map_invalid_where_weight_positive": 0,
+  "negative_pixels": 0,
+  "weight_gt_one_pixels": 0,
+  "path_validity": {
+   "checked_rows": 3072,
+   "invalid_rows": 0
+  },
+  "lut_byte_identical_to_geom_v1": true,
+  "gain_values_unchanged": true,
+  "symlinks": 0,
+  "pack_verify_manifest": "ok"
+ },
+ "comparison": {
+  "frames": [
+   "hik-quad_gpu/data/audit-1840",
+   "hik-quad_gpu/data/replay/fullres_frames"
+  ],
+  "ref_weights": "avm_pipeline/20261204-1405_geom_v1",
+  "baseline_run": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_seamgain_v1",
+  "conclusion": "N=32 is slightly worse on static photometric metrics and slightly better on along-seam step p95; magnitude is small.",
+  "audit1840": {
+   "M1_mean": [
+    14.5196,
+    17.6993
+   ],
+   "M1_star_band": [
+    0.1773,
+    0.4309
+   ],
+   "M2_frac": [
+    0.0027,
+    0.0067
+   ],
+   "M3_onpath_p95": [
+    4.5997,
+    3.6989
+   ],
+   "M6_psnr": [
+    24.2731,
+    24.1249
+   ]
+  },
+  "fullres": {
+   "M1_mean": [
+    7.8475,
+    8.0324
+   ],
+   "M1_star_band": [
+    0.102,
+    0.2045
+   ],
+   "M2_frac": [
+    0.001,
+    0.0021
+   ],
+   "M3_onpath_p95": [
+    2.8136,
+    2.0312
+   ],
+   "M6_psnr": [
+    32.3519,
+    32.4174
+   ]
+  }
+ },
+ "visuals": [
+  {
+   "file": "20261204-1725_seamgain32_v1_seam21_N16_vs_N32_2x.png",
+   "shape": [
+    1000,
+    2000
+   ],
+   "note": "500x500 region centred (461,384), 2x bicubic, top N=16 / bottom N=32"
+  },
+  {
+   "file": "20261204-1725_seamgain32_v1_seam10_N16_vs_N32_2x.png",
+   "shape": [
+    1000,
+    2000
+   ],
+   "note": "500x500 region centred (1160,384), 2x bicubic, top N=16 / bottom N=32"
+  }
+ ],
+ "seam_json_note": "seam.json copied verbatim from 20261204-1527_seamgain_v1; its feather_px=16 is historical metadata, effective feather is 32 via weight.bin"
+}

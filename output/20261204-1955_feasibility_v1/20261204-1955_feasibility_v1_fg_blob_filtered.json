@@ -1,0 +1,26 @@
+{
+ "0": {
+  "thresh_fg_frac_mean": 0.112,
+  "blob_fg_frac_mean": 0.054,
+  "blob_fg_frac_max": 0.163,
+  "blobs_mean": 18.3
+ },
+ "1": {
+  "thresh_fg_frac_mean": 0.099,
+  "blob_fg_frac_mean": 0.049,
+  "blob_fg_frac_max": 0.18,
+  "blobs_mean": 16.8
+ },
+ "2": {
+  "thresh_fg_frac_mean": 0.102,
+  "blob_fg_frac_mean": 0.051,
+  "blob_fg_frac_max": 0.144,
+  "blobs_mean": 19.0
+ },
+ "3": {
+  "thresh_fg_frac_mean": 0.099,
+  "blob_fg_frac_mean": 0.051,
+  "blob_fg_frac_max": 0.131,
+  "blobs_mean": 26.8
+ }
+}

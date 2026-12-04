@@ -1,0 +1,268 @@
+{
+  "diag": {
+    "status": "reject",
+    "accepted": false,
+    "reference_camera": 0,
+    "ramp_deg": 8.0,
+    "band_w_min": 0.02,
+    "closure_residual": Infinity,
+    "closure_residual_luma": Infinity,
+    "closure_residual_bgr": [
+      Infinity,
+      Infinity,
+      Infinity
+    ],
+    "closure_gate": {
+      "pass": 0.05,
+      "reject": 0.12
+    },
+    "overexposure": {
+      "g_max": 1.0,
+      "scaled": false
+    },
+    "solver": {
+      "equations": 0,
+      "condition": Infinity,
+      "channel_conditions": [
+        Infinity,
+        Infinity,
+        Infinity
+      ],
+      "channel_equations": [
+        0,
+        0,
+        0
+      ]
+    },
+    "pairs": [
+      {
+        "i": 0,
+        "j": 1,
+        "count": 188124,
+        "inliers": 153422,
+        "b_luma": 0.12218901644724511,
+        "mad_luma": 0.3065783771945625,
+        "b_bgr": [
+          0.16554208530492123,
+          0.1304491693231916,
+          0.09637914169580253
+        ],
+        "mad_bgr": [
+          0.2904418423401851,
+          0.30047538624439774,
+          0.320330801607082
+        ],
+        "usable": false
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "count": 76935,
+        "inliers": 62387,
+        "b_luma": -0.22356514014030152,
+        "mad_luma": 0.2010954268925961,
+        "b_bgr": [
+          -0.2652597316509816,
+          -0.22117267491057616,
+          -0.20652347541870897
+        ],
+        "mad_bgr": [
+          0.1834052251580932,
+          0.19842773174810224,
+          0.21350987231884588
+        ],
+        "usable": false
+      },
+      {
+        "i": 2,
+        "j": 3,
+        "count": 187784,
+        "inliers": 177367,
+        "b_luma": 0.0,
+        "mad_luma": 0.21805794254274063,
+        "b_bgr": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mad_bgr": [
+          0.2087364352674997,
+          0.21498885374539956,
+          0.23615923182021184
+        ],
+        "usable": false
+      },
+      {
+        "i": 3,
+        "j": 0,
+        "count": 108717,
+        "inliers": 71591,
+        "b_luma": 0.03757740612037387,
+        "mad_luma": 0.36824088936026234,
+        "b_bgr": [
+          0.0440278341099797,
+          0.039992593788421404,
+          0.03966212965489689
+        ],
+        "mad_bgr": [
+          0.39008799081763335,
+          0.3693992372715595,
+          0.35808906560486764
+        ],
+        "usable": false
+      }
+    ],
+    "gains_luma_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "inliers": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "per_channel_raw_bgr": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "per_channel_closure": [
+    Infinity,
+    Infinity,
+    Infinity
+  ],
+  "per_channel_used": [
+    0,
+    0,
+    0
+  ],
+  "chroma_ratio_bgr": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "chroma_clamped_bgr": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "final_bgr": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "disparity_blocks": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "blocks": 46,
+      "near_gt1px": 43
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "blocks": 53,
+      "near_gt1px": 53
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "blocks": 43,
+      "near_gt1px": 42
+    },
+    {
+      "pair": [
+        3,
+        0
+      ],
+      "blocks": 148,
+      "near_gt1px": 140
+    }
+  ],
+  "frames_stack_sha256": "589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85",
+  "frames_sha256": {
+    "cam0": "97388e1aefe1372185e91afa1391b8894735cbf24af6a1f43752da0841820a03",
+    "cam1": "e2a569da1320ace550908469c271fed347ec0b271cd0a4fe86e0cafd0c8eefcd",
+    "cam2": "e8bf1e082823a31da17ef89b53ea7d3a28cecc46ba5935fd6d655d59bcdef827",
+    "cam3": "6336268cb90ad862e615463b79d36434eb6d0cfe680e67ae1d34c52195db120d"
+  },
+  "created": "20261204-1453"
+}

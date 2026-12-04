@@ -1,0 +1,51 @@
+{
+ "stage": "panoramas",
+ "seconds": 28.06,
+ "ramp_stats": {
+  "4.0": {
+   "pixels": 2359296,
+   "sum_min": 0.9999999999999999,
+   "sum_max": 1.0,
+   "max_sum_error": 1.1102230246251565e-16,
+   "holes": 0,
+   "rescue": 0,
+   "band25_pixels": 135890,
+   "band05_pixels": 364848,
+   "band25_ratio": 0.05759769015842014,
+   "band05_ratio": 0.15464274088541666,
+   "ramp_deg": 4.0,
+   "trunc": 0.001,
+   "scheme": "softmax"
+  },
+  "6.0": {
+   "pixels": 2359296,
+   "sum_min": 0.9999999999999999,
+   "sum_max": 1.0,
+   "max_sum_error": 1.1102230246251565e-16,
+   "holes": 0,
+   "rescue": 0,
+   "band25_pixels": 203908,
+   "band05_pixels": 548897,
+   "band25_ratio": 0.08642747667100695,
+   "band05_ratio": 0.23265287611219618,
+   "ramp_deg": 6.0,
+   "trunc": 0.001,
+   "scheme": "softmax"
+  },
+  "8.0": {
+   "pixels": 2359296,
+   "sum_min": 0.9999999999999998,
+   "sum_max": 1.0000000000000002,
+   "max_sum_error": 2.220446049250313e-16,
+   "holes": 0,
+   "rescue": 0,
+   "band25_pixels": 271952,
+   "band05_pixels": 735055,
+   "band25_ratio": 0.1152682834201389,
+   "band05_ratio": 0.31155692206488717,
+   "ramp_deg": 8.0,
+   "trunc": 0.001,
+   "scheme": "softmax"
+  }
+ }
+}

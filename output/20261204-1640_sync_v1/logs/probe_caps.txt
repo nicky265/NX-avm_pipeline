@@ -1,0 +1,130 @@
+*******XOpenDisplay Fail ******* 
+enum: 4 USB camera(s)
+
+=== DB3391030  MV-CB060-10UC-S ===
+  DeviceTimestampTickFrequency:   DeviceTimestampTickFrequency NOT AVAILABLE (0x80000109)
+  TriggerMode                  cur=0 supported[2]=0:Off 1:On 
+  TriggerSource                cur=7 supported[5]=7:Software 2:Line2 14:Line5 4:Counter0 25:Anyway 
+  TriggerActivation            NOT AVAILABLE (0x80000106)
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  ExposureTime                 cur=15000.000 min=8.000 max=999954.000
+  ExposureStartDelay           NOT AVAILABLE (0x80000109)
+  AcquisitionFrameRate         cur=20.000 min=1.000 max=100000.000
+  AcquisitionFrameRateEnable   NOT AVAILABLE (0x80000109)
+  ResultingFrameRate           cur=20.000 min=-inf max=inf
+  Width                        cur=1840 min=32 max=2456 inc=4
+  Height                       cur=1840 min=8 max=1944 inc=2
+  LineSelector                 cur=2 supported[2]=2:Line2 12:Line5 
+  -- LineSelector=2 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  -- LineSelector=12 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  SW-TRIGGER SET TEST: accepted=1 TriggerMode=1 TriggerSource=7
+  LINE-TRIGGER source=2 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+  LINE-TRIGGER source=14 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+
+=== DB3391027  MV-CB060-10UC-S ===
+  DeviceTimestampTickFrequency:   DeviceTimestampTickFrequency NOT AVAILABLE (0x80000109)
+  TriggerMode                  cur=0 supported[2]=0:Off 1:On 
+  TriggerSource                cur=7 supported[5]=7:Software 2:Line2 14:Line5 4:Counter0 25:Anyway 
+  TriggerActivation            NOT AVAILABLE (0x80000106)
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  ExposureTime                 cur=15000.000 min=8.000 max=999954.000
+  ExposureStartDelay           NOT AVAILABLE (0x80000109)
+  AcquisitionFrameRate         cur=10.000 min=1.000 max=100000.000
+  AcquisitionFrameRateEnable   NOT AVAILABLE (0x80000109)
+  ResultingFrameRate           cur=33.583 min=-inf max=inf
+  Width                        cur=1840 min=32 max=2456 inc=4
+  Height                       cur=1840 min=8 max=1944 inc=2
+  LineSelector                 cur=2 supported[2]=2:Line2 12:Line5 
+  -- LineSelector=2 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  -- LineSelector=12 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  SW-TRIGGER SET TEST: accepted=1 TriggerMode=1 TriggerSource=7
+  LINE-TRIGGER source=2 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+  LINE-TRIGGER source=14 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+
+=== DB3391045  MV-CB060-10UC-S ===
+  DeviceTimestampTickFrequency:   DeviceTimestampTickFrequency NOT AVAILABLE (0x80000109)
+  TriggerMode                  cur=0 supported[2]=0:Off 1:On 
+  TriggerSource                cur=7 supported[5]=7:Software 2:Line2 14:Line5 4:Counter0 25:Anyway 
+  TriggerActivation            NOT AVAILABLE (0x80000106)
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  ExposureTime                 cur=15000.000 min=8.000 max=999954.000
+  ExposureStartDelay           NOT AVAILABLE (0x80000109)
+  AcquisitionFrameRate         cur=20.000 min=1.000 max=100000.000
+  AcquisitionFrameRateEnable   NOT AVAILABLE (0x80000109)
+  ResultingFrameRate           cur=20.000 min=-inf max=inf
+  Width                        cur=1840 min=32 max=2456 inc=4
+  Height                       cur=1840 min=8 max=1944 inc=2
+  LineSelector                 cur=2 supported[2]=2:Line2 12:Line5 
+  -- LineSelector=2 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  -- LineSelector=12 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  SW-TRIGGER SET TEST: accepted=1 TriggerMode=1 TriggerSource=7
+  LINE-TRIGGER source=2 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+  LINE-TRIGGER source=14 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+
+=== DB3391073  MV-CB060-10UC-S ===
+  DeviceTimestampTickFrequency:   DeviceTimestampTickFrequency NOT AVAILABLE (0x80000109)
+  TriggerMode                  cur=0 supported[2]=0:Off 1:On 
+  TriggerSource                cur=7 supported[5]=7:Software 2:Line2 14:Line5 4:Counter0 25:Anyway 
+  TriggerActivation            NOT AVAILABLE (0x80000106)
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  ExposureTime                 cur=15000.000 min=8.000 max=999954.000
+  ExposureStartDelay           NOT AVAILABLE (0x80000109)
+  AcquisitionFrameRate         cur=20.000 min=1.000 max=100000.000
+  AcquisitionFrameRateEnable   NOT AVAILABLE (0x80000109)
+  ResultingFrameRate           cur=20.000 min=-inf max=inf
+  Width                        cur=1840 min=32 max=2456 inc=4
+  Height                       cur=1840 min=8 max=1944 inc=2
+  LineSelector                 cur=2 supported[2]=2:Line2 12:Line5 
+  -- LineSelector=2 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  -- LineSelector=12 --
+  LineMode                     cur=0 supported[2]=0:Input 8:Strobe 
+  LineSource                   NOT AVAILABLE (0x80000106)
+  LineInverter                 NOT AVAILABLE (0x80000109)
+  SW-TRIGGER SET TEST: accepted=1 TriggerMode=1 TriggerSource=7
+  LINE-TRIGGER source=2 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)
+  LINE-TRIGGER source=14 set_ret=0x0
+  TriggerActivation            cur=0 supported[5]=0:RisingEdge 1:FallingEdge 2:LevelHigh 3:LevelLow 4:AnyEdge 
+  TriggerDelay                 cur=0.000 min=0.000 max=16000000.000
+  TriggerFilterDuration        NOT AVAILABLE (0x80000109)

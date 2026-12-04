@@ -1,0 +1,40 @@
+{
+  "alerts": [
+    {
+      "expected": true,
+      "level": "warn",
+      "name": "display_backpressure",
+      "reason": "file sink + --realtime 0 burst; not a stitch failure"
+    }
+  ],
+  "artifact": "12 PNGs /tmp/vfov_work/live1166_0000*.png (3072x1166)",
+  "camera_frames": [
+    27,
+    27,
+    27,
+    27
+  ],
+  "command": "./build-09-a/hik_quad_live --config config/live-avm-1166.json --source replay --replay-dir /tmp/vfov_work/replay1840 --realtime 0 --loop 1 --duration 3 --stitch gpu --display file --out /tmp/vfov_work/live1166.png",
+  "config": "hik-quad_gpu/config/live-avm-1166.json",
+  "config_kind": "added file only; EXPERIMENTAL; existing configs untouched",
+  "frames_written": 12,
+  "frames_written_size": "3072x1166",
+  "gain_source": "gain.json (4 lines: cam0 0.971, cam1 0.851, cam2 1.039, cam3 1.030)",
+  "health": "healthy",
+  "input_size": "1840x1840",
+  "live_vs_offline_render": {
+    "mean_abs_diff_gray": 2.8,
+    "reason": "H.264 re-encode of the replay frames + hardware demosaic vs offline CPU pipeline"
+  },
+  "lut_validation": "passed (no reject on start: no weight>1e-6 with map<0, sum within 1e-4, size matches)",
+  "output_size": "3072x1166",
+  "pairs_failed": 0,
+  "pairs_ok": 27,
+  "purpose": "runtime smoke test: prove the runtime LUT validation + stitch path accept 3072x1166",
+  "replay_note": "existing replay dirs are 3072x2048 / 1440x1080 and are rejected because the config expects 1840x1840; built /tmp/vfov_work/replay1840/cam{0..3}.mp4 from hik-quad_gpu/data/audit-1840/*.png (H.264, re-encoded)",
+  "run_id": "20261204-2030_vfov_v1",
+  "schema_version": 1,
+  "stitch_failures": 0,
+  "timeouts": 0,
+  "timing_note": "stitch_ms p50 23.3 ms is inflated by a co-tenant GPU job + file output; use _timing.json (bench_stitch) for performance"
+}

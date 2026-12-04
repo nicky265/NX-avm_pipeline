@@ -1,0 +1,80 @@
+[
+  {
+    "audit1840": {
+      "M1.mean": 28.90841333839289,
+      "M1.p90": 85.19129638671875,
+      "M1star.band": 6.0740773165380215,
+      "M2.frac": 0.08528518676757812,
+      "M3a": 7.436627097886928,
+      "M3b": 28.083834969221886,
+      "M5.band25": 0.1152682834201389,
+      "M5.support": 0.7773445977105035,
+      "M6.psnr": 24.62412860654244
+    },
+    "failed": [
+      "L1:M3b.step(L1):step=24.444%, improvement=-53.4%",
+      "L1:M3a.step:seam local step",
+      "L1:M4.med_far:far-field alignment",
+      "L1:M4.p90_far:far-field alignment p90",
+      "L2:M3b.step(L2):step=24.444%, improvement=-53.4%",
+      "L2:M2(L2):weighted active bad pixels",
+      "L2:M1*band(L2):ghost energy in reference band",
+      "L2:M6.psnr(L2):fidelity vs single-camera seam composite",
+      "L2:M5.band25(L2):reference band25 coverage",
+      "L2:M3a.step:seam local step",
+      "L2:M4.med_far:far-field alignment",
+      "L2:M4.p90_far:far-field alignment p90"
+    ],
+    "fullres": {
+      "M1.mean": 10.638751943962303,
+      "M1.p90": 27.999576568603516,
+      "M1star.band": 1.7366330601570088,
+      "M2.frac": 0.02885140313042535,
+      "M3a": 9.280245876193767,
+      "M3b": 24.444176642188875,
+      "M5.band25": 0.1152682834201389,
+      "M5.support": 0.7773445977105035,
+      "M6.psnr": 35.49625813862261
+    },
+    "run": "gain_v1"
+  },
+  {
+    "audit1840": {
+      "M1.mean": 28.90841333839289,
+      "M1.p90": 85.19129638671875,
+      "M1star.band": 6.0740773165380215,
+      "M2.frac": 0.08528518676757812,
+      "M3a": 7.436627097886928,
+      "M3b": 28.083834969221886,
+      "M5.band25": 0.1152682834201389,
+      "M5.support": 0.7773445977105035,
+      "M6.psnr": 24.62412860654244
+    },
+    "failed": [
+      "L1:M3b.step(L1):step=24.444%, improvement=-53.4%",
+      "L1:M3a.step:seam local step",
+      "L1:M4.med_far:far-field alignment",
+      "L1:M4.p90_far:far-field alignment p90",
+      "L2:M3b.step(L2):step=24.444%, improvement=-53.4%",
+      "L2:M2(L2):weighted active bad pixels",
+      "L2:M1*band(L2):ghost energy in reference band",
+      "L2:M6.psnr(L2):fidelity vs single-camera seam composite",
+      "L2:M5.band25(L2):reference band25 coverage",
+      "L2:M3a.step:seam local step",
+      "L2:M4.med_far:far-field alignment",
+      "L2:M4.p90_far:far-field alignment p90"
+    ],
+    "fullres": {
+      "M1.mean": 10.638751943962303,
+      "M1.p90": 27.999576568603516,
+      "M1star.band": 1.7366330601570088,
+      "M2.frac": 0.02885140313042535,
+      "M3a": 9.280245876193767,
+      "M3b": 24.444176642188875,
+      "M5.band25": 0.1152682834201389,
+      "M5.support": 0.7773445977105035,
+      "M6.psnr": 35.49625813862261
+    },
+    "run": "gainnoramp_v1"
+  }
+]

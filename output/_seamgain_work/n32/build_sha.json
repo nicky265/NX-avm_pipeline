@@ -1,0 +1,17 @@
+{
+ "lut_sha256": {
+  "camera_0/lut.bin": "5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+  "camera_1/lut.bin": "b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+  "camera_2/lut.bin": "12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+  "camera_3/lut.bin": "50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed"
+ },
+ "gain_json_sha256": "4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+ "seam_json_sha256": "cf86b7e8a91f4f07a402fd4b9c4a43309a0779d401bacba7ec581127593f5252",
+ "seam_paths_sha256": "1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0",
+ "weight_sha256": {
+  "camera_0/weight.bin": "9d625c1d0809610fda7aa1aa59328e0b804d346e5d4da02adfd0c1f66c792c45",
+  "camera_1/weight.bin": "50bf5d8ad8fc7a77399d236d58054dbc82dbb7a02f1e0276c4b04e18b0a0d985",
+  "camera_2/weight.bin": "a30bed92375ebbb425dcd1b248471cf80b00a791cab581b6c6c952903b4064a2",
+  "camera_3/weight.bin": "eef1cb3b8a54a240c82c9edf93e293f131e3eb252ef63698e3212028deeba612"
+ }
+}

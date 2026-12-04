@@ -1,0 +1,222 @@
+[16:25:06.033] [INFO] live camera cfg cam0: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:25:06.033] [INFO] live camera cfg cam1: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:25:06.033] [INFO] live camera cfg cam2: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:25:06.033] [INFO] live camera cfg cam3: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:25:06.668] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:06.679] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:06.692] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:06.697] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:06.699] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.3 at 5000 Mbps
+[16:25:07.256] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:07.263] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:07.289] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:07.297] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:07.299] [INFO] opened MV-CB060-10UC-S [DB3391030] via USB 2-1.4 at 5000 Mbps
+[16:25:07.902] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:07.912] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:07.923] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:07.930] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:07.930] [INFO] opened MV-CB060-10UC-S [DB3391045] via USB 2-1.2 at 5000 Mbps
+[16:25:08.828] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:08.834] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:08.839] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:08.851] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:08.851] [INFO] opened MV-CB060-10UC-S [DB3391073] via USB 2-1.1 at 5000 Mbps
+[16:25:08.858] [INFO] live grab mode=raw (Camera::grabRaw, zero-copy) watchdog_soft_reconnect=on
+[16:25:08.886] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+[16:25:08.907] [INFO] capture thread cam1 (DB3391030) opened; device tick hz=0 (regression fallback)
+[16:25:08.948] [INFO] capture thread cam2 (DB3391045) opened; device tick hz=0 (regression fallback)
+[16:25:08.969] [INFO] capture thread cam3 (DB3391073) opened; device tick hz=0 (regression fallback)
+[16:25:09.007] [WARN] incomplete frame from DB3391027: transport=2087700 expected=3385600 lost_packets=0
+[16:25:09.007] [WARN] cam0 dropped an incomplete frame (total=1 run=1 transport=2087700/3385600)
+[16:25:09.016] [WARN] incomplete frame from DB3391030: transport=2136852 expected=3385600 lost_packets=0
+[16:25:09.016] [WARN] cam1 dropped an incomplete frame (total=1 run=1 transport=2136852/3385600)
+[16:25:09.017] [WARN] incomplete frame from DB3391045: transport=2087700 expected=3385600 lost_packets=0
+[16:25:09.017] [WARN] cam2 dropped an incomplete frame (total=1 run=1 transport=2087700/3385600)
+[16:25:09.105] [WARN] incomplete frame from DB3391027: transport=2087700 expected=3385600 lost_packets=0
+[16:25:09.105] [WARN] cam0 dropped an incomplete frame (total=2 run=2 transport=2087700/3385600)
+[16:25:09.110] [WARN] incomplete frame from DB3391030: transport=2120468 expected=3385600 lost_packets=0
+[16:25:09.110] [WARN] cam1 dropped an incomplete frame (total=2 run=2 transport=2120468/3385600)
+[16:25:09.122] [WARN] incomplete frame from DB3391045: transport=2857748 expected=3385600 lost_packets=0
+[16:25:09.122] [WARN] cam2 dropped an incomplete frame (total=2 run=2 transport=2857748/3385600)
+[16:25:09.209] [WARN] incomplete frame from DB3391027: transport=2988820 expected=3385600 lost_packets=0
+[16:25:09.209] [WARN] cam0 dropped an incomplete frame (total=3 run=3 transport=2988820/3385600)
+[16:25:09.216] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.216] [WARN] cam1 dropped an incomplete frame (total=3 run=3 transport=2153236/3385600)
+[16:25:09.222] [WARN] incomplete frame from DB3391045: transport=2531092 expected=3385600 lost_packets=0
+[16:25:09.222] [WARN] cam2 dropped an incomplete frame (total=3 run=3 transport=2531092/3385600)
+[16:25:09.309] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:09.310] [WARN] cam0 dropped an incomplete frame (total=4 run=4 transport=2923284/3385600)
+[16:25:09.315] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.315] [WARN] cam1 dropped an incomplete frame (total=4 run=4 transport=2153236/3385600)
+[16:25:09.320] [WARN] incomplete frame from DB3391045: transport=2530068 expected=3385600 lost_packets=0
+[16:25:09.321] [WARN] cam2 dropped an incomplete frame (total=4 run=4 transport=2530068/3385600)
+[16:25:09.415] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.415] [WARN] cam1 dropped an incomplete frame (total=5 run=5 transport=2153236/3385600)
+[16:25:09.419] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:09.419] [WARN] cam0 dropped an incomplete frame (total=5 run=5 transport=2923284/3385600)
+[16:25:09.425] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:09.425] [WARN] cam2 dropped an incomplete frame (total=5 run=5 transport=2546452/3385600)
+[16:25:09.507] [WARN] incomplete frame from DB3391027: transport=2907924 expected=3385600 lost_packets=0
+[16:25:09.508] [WARN] cam0 dropped an incomplete frame (total=6 run=6 transport=2907924/3385600)
+[16:25:09.518] [WARN] incomplete frame from DB3391030: transport=2120468 expected=3385600 lost_packets=0
+[16:25:09.518] [WARN] cam1 dropped an incomplete frame (total=6 run=6 transport=2120468/3385600)
+[16:25:09.522] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:09.522] [WARN] cam2 dropped an incomplete frame (total=6 run=6 transport=2546452/3385600)
+[16:25:09.608] [WARN] incomplete frame from DB3391027: transport=2988820 expected=3385600 lost_packets=0
+[16:25:09.608] [WARN] cam0 dropped an incomplete frame (total=7 run=7 transport=2988820/3385600)
+[16:25:09.613] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.613] [WARN] cam1 dropped an incomplete frame (total=7 run=7 transport=2153236/3385600)
+[16:25:09.621] [WARN] incomplete frame from DB3391045: transport=2531092 expected=3385600 lost_packets=0
+[16:25:09.621] [WARN] cam2 dropped an incomplete frame (total=7 run=7 transport=2531092/3385600)
+[16:25:09.713] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:09.713] [WARN] cam0 dropped an incomplete frame (total=8 run=8 transport=2923284/3385600)
+[16:25:09.715] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.715] [WARN] cam1 dropped an incomplete frame (total=8 run=8 transport=2153236/3385600)
+[16:25:09.721] [WARN] incomplete frame from DB3391045: transport=2531092 expected=3385600 lost_packets=0
+[16:25:09.721] [WARN] cam2 dropped an incomplete frame (total=8 run=8 transport=2531092/3385600)
+[16:25:09.809] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:09.809] [WARN] cam0 dropped an incomplete frame (total=9 run=9 transport=2923284/3385600)
+[16:25:09.818] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.818] [WARN] cam1 dropped an incomplete frame (total=9 run=9 transport=2153236/3385600)
+[16:25:09.820] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:09.820] [WARN] cam2 dropped an incomplete frame (total=9 run=9 transport=2546452/3385600)
+[16:25:09.908] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:09.908] [WARN] cam0 dropped an incomplete frame (total=10 run=10 transport=2923284/3385600)
+[16:25:09.915] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:09.915] [WARN] cam1 dropped an incomplete frame (total=10 run=10 transport=2153236/3385600)
+[16:25:09.926] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:09.926] [WARN] cam2 dropped an incomplete frame (total=10 run=10 transport=2546452/3385600)
+[16:25:10.008] [WARN] incomplete frame from DB3391027: transport=2939668 expected=3385600 lost_packets=0
+[16:25:10.008] [WARN] cam0 dropped an incomplete frame (total=11 run=11 transport=2939668/3385600)
+[16:25:10.016] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.016] [WARN] cam1 dropped an incomplete frame (total=11 run=11 transport=2153236/3385600)
+[16:25:10.022] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:10.022] [WARN] cam2 dropped an incomplete frame (total=11 run=11 transport=2546452/3385600)
+[16:25:10.108] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.108] [WARN] cam0 dropped an incomplete frame (total=12 run=12 transport=2923284/3385600)
+[16:25:10.113] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.114] [WARN] cam1 dropped an incomplete frame (total=12 run=12 transport=2153236/3385600)
+[16:25:10.121] [WARN] incomplete frame from DB3391045: transport=2530068 expected=3385600 lost_packets=0
+[16:25:10.121] [WARN] cam2 dropped an incomplete frame (total=12 run=12 transport=2530068/3385600)
+[16:25:10.210] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.210] [WARN] cam0 dropped an incomplete frame (total=13 run=13 transport=2923284/3385600)
+[16:25:10.215] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.215] [WARN] cam1 dropped an incomplete frame (total=13 run=13 transport=2153236/3385600)
+[16:25:10.221] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:10.221] [WARN] cam2 dropped an incomplete frame (total=13 run=13 transport=2546452/3385600)
+[16:25:10.308] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.308] [WARN] cam0 dropped an incomplete frame (total=14 run=14 transport=2923284/3385600)
+[16:25:10.314] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.314] [WARN] cam1 dropped an incomplete frame (total=14 run=14 transport=2153236/3385600)
+[16:25:10.321] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:10.321] [WARN] cam2 dropped an incomplete frame (total=14 run=14 transport=2546452/3385600)
+[16:25:10.408] [WARN] incomplete frame from DB3391027: transport=2906900 expected=3385600 lost_packets=0
+[16:25:10.408] [WARN] cam0 dropped an incomplete frame (total=15 run=15 transport=2906900/3385600)
+[16:25:10.413] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.413] [WARN] cam1 dropped an incomplete frame (total=15 run=15 transport=2153236/3385600)
+[16:25:10.420] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:10.420] [WARN] cam2 dropped an incomplete frame (total=15 run=15 transport=2546452/3385600)
+[16:25:10.514] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.514] [WARN] cam1 dropped an incomplete frame (total=16 run=16 transport=2153236/3385600)
+[16:25:10.515] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.515] [WARN] cam0 dropped an incomplete frame (total=16 run=16 transport=2923284/3385600)
+[16:25:10.520] [WARN] incomplete frame from DB3391045: transport=2497300 expected=3385600 lost_packets=0
+[16:25:10.520] [WARN] cam2 dropped an incomplete frame (total=16 run=16 transport=2497300/3385600)
+[16:25:10.607] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.607] [WARN] cam0 dropped an incomplete frame (total=17 run=17 transport=2923284/3385600)
+[16:25:10.614] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.614] [WARN] cam1 dropped an incomplete frame (total=17 run=17 transport=2153236/3385600)
+[16:25:10.621] [WARN] incomplete frame from DB3391045: transport=2497300 expected=3385600 lost_packets=0
+[16:25:10.621] [WARN] cam2 dropped an incomplete frame (total=17 run=17 transport=2497300/3385600)
+[16:25:10.710] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.710] [WARN] cam0 dropped an incomplete frame (total=18 run=18 transport=2923284/3385600)
+[16:25:10.713] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.713] [WARN] cam1 dropped an incomplete frame (total=18 run=18 transport=2153236/3385600)
+[16:25:10.720] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:10.720] [WARN] cam2 dropped an incomplete frame (total=18 run=18 transport=2546452/3385600)
+[16:25:10.807] [WARN] incomplete frame from DB3391027: transport=2924308 expected=3385600 lost_packets=0
+[16:25:10.808] [WARN] cam0 dropped an incomplete frame (total=19 run=19 transport=2924308/3385600)
+[16:25:10.814] [WARN] incomplete frame from DB3391030: transport=2153236 expected=3385600 lost_packets=0
+[16:25:10.814] [WARN] cam1 dropped an incomplete frame (total=19 run=19 transport=2153236/3385600)
+[16:25:10.821] [WARN] incomplete frame from DB3391045: transport=2546452 expected=3385600 lost_packets=0
+[16:25:10.821] [WARN] cam2 dropped an incomplete frame (total=19 run=19 transport=2546452/3385600)
+[16:25:10.910] [WARN] incomplete frame from DB3391027: transport=2923284 expected=3385600 lost_packets=0
+[16:25:10.910] [WARN] cam0 dropped an incomplete frame (total=20 run=20 transport=2923284/3385600)
+[16:25:10.910] [WARN] cam0 (DB3391027) incomplete watchdog: run of incomplete frames; incomplete=20 run=20 transport=2923284/3385600 lost_packets=0 without_complete=2024 ms reconnects=0 watchdog_reconnects=1; soft reconnect in 1000 ms
+[16:25:10.914] [WARN] incomplete frame from DB3391030: transport=2186004 expected=3385600 lost_packets=0
+[16:25:10.914] [WARN] cam1 dropped an incomplete frame (total=20 run=20 transport=2186004/3385600)
+[16:25:10.914] [WARN] cam1 (DB3391030) incomplete watchdog: run of incomplete frames; incomplete=20 run=20 transport=2186004/3385600 lost_packets=0 without_complete=2007 ms reconnects=0 watchdog_reconnects=1; soft reconnect in 1000 ms
+[16:25:10.921] [WARN] incomplete frame from DB3391045: transport=2530068 expected=3385600 lost_packets=0
+[16:25:10.921] [WARN] cam2 dropped an incomplete frame (total=20 run=20 transport=2530068/3385600)
+[16:25:10.921] [WARN] cam2 (DB3391045) incomplete watchdog: run of incomplete frames; incomplete=20 run=20 transport=2530068/3385600 lost_packets=0 without_complete=1972 ms reconnects=0 watchdog_reconnects=1; soft reconnect in 1000 ms
+[16:25:12.499] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:12.506] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:12.524] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:12.534] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:12.535] [INFO] opened MV-CB060-10UC-S [DB3391030] via USB 2-1.4 at 5000 Mbps
+[16:25:12.568] [INFO] capture thread cam1 (DB3391030) opened; device tick hz=0 (regression fallback)
+[16:25:12.614] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:12.623] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:12.643] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:12.648] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:12.649] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.3 at 5000 Mbps
+[16:25:12.676] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+[16:25:12.765] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:12.772] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:12.788] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:12.801] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:12.801] [INFO] opened MV-CB060-10UC-S [DB3391045] via USB 2-1.2 at 5000 Mbps
+[16:25:12.821] [INFO] capture thread cam2 (DB3391045) opened; device tick hz=0 (regression fallback)
+[16:25:14.131] [WARN] cam3 grab timeout (1 consecutive, 3000 ms each)
+[16:25:14.131] [WARN] cam3 (DB3391073) incomplete watchdog: no complete frame; incomplete=0 run=0 transport=0/0 lost_packets=0 without_complete=3200 ms reconnects=0 watchdog_reconnects=1; soft reconnect in 1000 ms
+[16:25:15.683] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:15.690] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:15.698] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:15.703] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:15.703] [INFO] opened MV-CB060-10UC-S [DB3391073] via USB 2-1.1 at 5000 Mbps
+[16:25:15.732] [INFO] capture thread cam3 (DB3391073) opened; device tick hz=0 (regression fallback)
+[16:25:15.775] [WARN] cam1 grab timeout (1 consecutive, 3000 ms each)
+[16:25:15.775] [WARN] cam1 (DB3391030) incomplete watchdog: no complete frame; incomplete=20 run=0 transport=2186004/3385600 lost_packets=0 without_complete=3206 ms reconnects=1 watchdog_reconnects=2; soft reconnect in 2000 ms
+[16:25:15.879] [WARN] cam0 grab timeout (1 consecutive, 3000 ms each)
+[16:25:15.879] [WARN] cam0 (DB3391027) incomplete watchdog: no complete frame; incomplete=20 run=0 transport=2923284/3385600 lost_packets=0 without_complete=3202 ms reconnects=1 watchdog_reconnects=2; soft reconnect in 2000 ms
+[16:25:16.022] [WARN] cam2 grab timeout (1 consecutive, 3000 ms each)
+[16:25:16.022] [WARN] cam2 (DB3391045) incomplete watchdog: no complete frame; incomplete=20 run=0 transport=2530068/3385600 lost_packets=0 without_complete=3200 ms reconnects=1 watchdog_reconnects=2; soft reconnect in 2000 ms
+[16:25:18.391] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:18.398] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:18.406] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:18.417] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:18.419] [INFO] opened MV-CB060-10UC-S [DB3391030] via USB 2-1.4 at 5000 Mbps
+[16:25:18.440] [INFO] capture thread cam1 (DB3391030) opened; device tick hz=0 (regression fallback)
+[16:25:18.843] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:18.856] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:18.880] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:18.886] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:18.886] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.3 at 5000 Mbps
+[16:25:18.904] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+[16:25:18.941] [WARN] cam3 grab timeout (1 consecutive, 3000 ms each)
+[16:25:18.941] [WARN] cam3 (DB3391073) incomplete watchdog: no complete frame; incomplete=0 run=0 transport=0/0 lost_packets=0 without_complete=3208 ms reconnects=1 watchdog_reconnects=2; soft reconnect in 2000 ms
+[16:25:18.978] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:25:18.988] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:25:19.009] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:19.020] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:25:19.020] [INFO] opened MV-CB060-10UC-S [DB3391045] via USB 2-1.2 at 5000 Mbps
+[16:25:19.044] [INFO] capture thread cam2 (DB3391045) opened; device tick hz=0 (regression fallback)
+[16:25:21.641] [WARN] cam1 grab timeout (1 consecutive, 3000 ms each)
+[16:25:21.641] [WARN] cam1 (DB3391030) incomplete watchdog: no complete frame; incomplete=20 run=0 transport=2186004/3385600 lost_packets=0 without_complete=3200 ms reconnects=2 watchdog_reconnects=3; soft reconnect in 5000 ms
+*******XOpenDisplay Fail ******* 
+capture_bench source=camera(4x BayerRG8 1840x1840 @ 10.000000 fps, software-trigger) cameras=4 size=1840x1840 duration=10s
+
+== capture_bench summary ==
+elapsed_s=10.017 sets=0 pair_ok=0 (0.000%) stale=0 timeouts=20 empty_sets=0 csv=/home/a1/hik-4/avm_pipeline/output/20261204-1640_sync_v1/logs/bench_softtrig_1840_10fps_c4_stagger.csv
+skew_ms: p50=0.000 p95=0.000 p99=0.000 max=0.000 n=0
+capture_to_set_ms: p50=0.000 p95=0.000 p99=0.000 max=0.000
+buffers: distinct=0 reused_slot_events=0 sets/buffer=0.000
+rss_bytes: start=82800640 peak=112869376 delta=30068736
+drop_reasons: none
+
+camera,frames,fps,interval_p50_ms,interval_p95_ms,interval_p99_ms
+0,0,0.000,0.000,0.000,0.000
+1,0,0.000,0.000,0.000,0.000
+2,0,0.000,0.000,0.000,0.000
+3,0,0.000,0.000,0.000,0.000

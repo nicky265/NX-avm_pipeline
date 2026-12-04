@@ -1,0 +1,70 @@
+{
+ "stamp": "20261204-1527",
+ "selected_variant": "c96_N16",
+ "runs": {
+  "20261204-1527_seamgain_v1": {
+   "path": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_seamgain_v1",
+   "weights": "seam",
+   "assertions": {
+    "sum_min": 1.0,
+    "sum_max": 1.0,
+    "max_abs_sum_error": 0.0,
+    "holes": 0,
+    "negative_pixels": 0,
+    "weight_gt_one_pixels": 0,
+    "map_invalid_where_weight_positive": 0,
+    "zero_coverage_pixels": 0,
+    "weight_sha256": [
+     "sha256:398b178cb6be660aeaa26e52c403b9b04a47f85fd46f526bdb651bd472f60134",
+     "sha256:f6d40c758a94667c0a5e441feb54c92f20bfb0c2fa4e7787ff20b3d7a9ec27c8",
+     "sha256:2ebf1720f23a8b46501c03cb77bdc0f6e3c3cee4d5816b28f40a47934f26b8fb",
+     "sha256:2a51e4d968f004c6fd68acd34d661d130b14570dd848dfe8786279e2f0876207"
+    ]
+   },
+   "feather_N": 16
+  },
+  "20261204-1527_ramp4gain_v1": {
+   "path": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_ramp4gain_v1",
+   "weights": "ramp4",
+   "assertions": {
+    "sum_min": 0.9999999701976776,
+    "sum_max": 1.0000000298023224,
+    "max_abs_sum_error": 2.9802322387695312e-08,
+    "holes": 0,
+    "negative_pixels": 0,
+    "weight_gt_one_pixels": 0,
+    "map_invalid_where_weight_positive": 0,
+    "zero_coverage_pixels": 0,
+    "weight_sha256": [
+     "sha256:e137af71ba0e4e12c16d8f5b10741292e65289e94cfadd7723eebd9a7c51624d",
+     "sha256:b165626e94ac678ff72400688027d8c62ff311efeb2120445b3cc74de8347434",
+     "sha256:26641f9ca8553a00a12b1035e91d1e317a9c51d9b547094c47356ce07e428a51",
+     "sha256:f15142716f310ddefcce10268df42093efcff544de2fd04d5701e905dac3e127"
+    ]
+   },
+   "feather_N": 16
+  },
+  "20261204-1527_ramp6gain_v1": {
+   "path": "/home/a1/hik-4/avm_pipeline/output/20261204-1527_ramp6gain_v1",
+   "weights": "ramp6",
+   "assertions": {
+    "sum_min": 0.9999999701976776,
+    "sum_max": 1.0000000298023224,
+    "max_abs_sum_error": 2.9802322387695312e-08,
+    "holes": 0,
+    "negative_pixels": 0,
+    "weight_gt_one_pixels": 0,
+    "map_invalid_where_weight_positive": 0,
+    "zero_coverage_pixels": 0,
+    "weight_sha256": [
+     "sha256:7dc0517927e4ee1b011f569766fd9b1320c5fa753ceb9bae5c08c4fe6b5e52d4",
+     "sha256:1e4b9f2a3f075331f06b477eda13e9993cca49dfda8c2ab3508367c232c5cf22",
+     "sha256:193ed0bd6fd7561b2a1da6fa36224b87178b3f325075537e7362d8caf1096427",
+     "sha256:f1a921e0e16350dd72e77578a32a10d0486283c409732435a9ace7bee386851a"
+    ]
+   },
+   "feather_N": 16
+  }
+ },
+ "solve_report": "/home/a1/hik-4/avm_pipeline/output/_seamgain_work/solve_report.json"
+}

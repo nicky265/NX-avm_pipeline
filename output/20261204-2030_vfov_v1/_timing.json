@@ -1,0 +1,106 @@
+{
+  "tool": "hik-quad_gpu/build-09-a/tools/bench_stitch --lut-root <run> --calib <run> --backend {cpu,gpu}",
+  "date": "2026-12-04",
+  "note": "machine shared with two other build agents; GPU p95 of the 768 control was polluted by co-tenant load (spikes 22-72 ms). p50 is the stable figure; the 1166 GPU sample was clean.",
+  "gpu": {
+    "vfov_1166": {
+      "iterations": 60,
+      "warmup_reported": 3,
+      "p50_ms": 13.339271,
+      "p95_ms": 13.610639,
+      "min_ms": 13.18813,
+      "fps_p50": 74.966615,
+      "stages_ms": {
+        "h2d_p50": 1.22624,
+        "demosaic_p50": 4.274432,
+        "fused_p50": 5.46128
+      },
+      "active_cameras": {
+        "mean": 1.040949,
+        "pixels": 3581952,
+        "hist": [
+          0,
+          3435273,
+          146679,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "invalid_weight_map": 0
+    },
+    "delivered_768": {
+      "iterations": 100,
+      "p50_ms": 10.846845,
+      "p95_ms_contaminated": 32.11396,
+      "min_ms": 9.905502,
+      "fps_p50": 92.192707,
+      "stages_ms": {
+        "h2d_p50": 1.344992,
+        "demosaic_p50": 4.321056,
+        "fused_p50": 3.60896
+      },
+      "active_cameras": {
+        "mean": 1.040947,
+        "pixels": 2359296,
+        "hist": [
+          0,
+          2262691,
+          96605,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "invalid_weight_map": 0
+    },
+    "delivered_768_30iter": {
+      "p50_ms": 10.883481,
+      "p95_ms": 15.336741
+    },
+    "delta_p50_ms": 2.492426,
+    "delta_p50_pct": 22.978349925715726,
+    "prior_empty_run_baseline_1166": {
+      "p50_ms": 15.071615,
+      "p95_ms": 15.755863,
+      "source": "avm_pipeline/output/20261204-1955_feasibility_v1/20261204-1955_feasibility_v1_bench_1166.json",
+      "note": "measured with soft 2-camera ramp8 weights (active cameras 2.08); this run's hard DP-seam weights make 95.9% of pixels single-camera, so the real cost is lower"
+    }
+  },
+  "cpu": {
+    "vfov_1166": {
+      "iterations": 30,
+      "p50_ms": 56.470875,
+      "p95_ms": 195.702866,
+      "fps_p50": 17.708243
+    },
+    "delivered_768": {
+      "iterations": 30,
+      "p50_ms": 41.960241,
+      "p95_ms": 115.178174,
+      "fps_p50": 23.832084
+    },
+    "delta_p50_ms": 14.510633999999996,
+    "delta_p50_pct": 34.581865247151455,
+    "caveat": "CPU numbers were taken under heavy co-tenant CPU load (load avg ~9 on 4 cores); p95 is meaningless, p50 is indicative"
+  },
+  "size_delta": {
+    "pixels_768": 2359296,
+    "pixels_1166": 3581952,
+    "pct": 51.82291666666667
+  },
+  "estimate_978_compromise": {
+    "height": 978,
+    "half_vfov_deg": 45.0,
+    "pixels": 3004416,
+    "pixels_pct_vs_768": 27.34375,
+    "gpu_p50_ms_estimate": 11.860227934673366,
+    "model": "GPU p50 = 768 p50 + delta_pixels * blend_ms_per_Mpx, blend_ms_per_Mpx derived from measured fused stage (1.514 ms/Mpx)"
+  }
+}

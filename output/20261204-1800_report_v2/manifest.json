@@ -1,0 +1,202 @@
+{
+  "run_id": "20261204-1800_report_v2",
+  "technique": "report",
+  "kind": "final_acceptance_report",
+  "created_at": "2026-12-04T18:00:16+08:00",
+  "generated_by": "report-builder (read-only aggregation; no LUT rebuild, no re-render, no metric recompute)",
+  "report_subject": "20261204-1755_final_v1",
+  "deliverable_version": "avm_pipeline/20261204-1755_final_v1",
+  "frame_sets": {
+    "audit1840": "hik-quad_gpu/data/audit-1840 (sha256 589145b3aaaccfc6c610b428623fce9477aacc27efb2c93ff5596b1168883b85)",
+    "fullres": "hik-quad_gpu/data/replay/fullres_frames (sha256 f6c675ab21720affdffdd8285943e730271bca62325013d6e49ce1288b02dbc9)"
+  },
+  "files": [
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/20261204-1800_report_v2_ab_evidence.md",
+      "bytes": 14037,
+      "sha256": "68af45e266967e026fd13842ddae1050ff0ee8ad77b7ef8fe0597736c7e59381"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/20261204-1800_report_v2_fig1_four_stages.png",
+      "bytes": 1431455,
+      "sha256": "8139fc900beea556e67834c61b341374360f9fd2fb252a837c9dc9a534a5902f"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/20261204-1800_report_v2_fig2_motion_ab_f0077.png",
+      "bytes": 635323,
+      "sha256": "4aac81eb4b2bde70e75424ab43d7354b2a3777eaa01a9eef9b5600d92dd758c9"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/20261204-1800_report_v2_report.md",
+      "bytes": 53983,
+      "sha256": "66c0492fba284653ea7925e1a5224f5c44a192e06b1c716401cbc1040c2d439b"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/20261204-1800_report_v2_table_metrics.csv",
+      "bytes": 3676,
+      "sha256": "f476bfdbf4de6ef1891fce0c7fa1c9499582d6e1356b20d5e3c6693abab5c4e7"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/README.md",
+      "bytes": 3945,
+      "sha256": "d64cebdb3d4e389a98a5d357b0b1ce32d3891fa2a3a448f8124f56a14df174ad"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1800_report_v2/_build.py",
+      "bytes": 7301,
+      "sha256": "a9a0c4a4bca67ca413365e30b99a0cf998f0c3909892ca583b15b50b818ff72d"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "avm_pipeline/docs/01-optimization-spec.md",
+      "bytes": 44264,
+      "sha256": "9b09a28a2b1f45fa6cb80445f030de700563174c53d92170bafdad890eb5c56f"
+    },
+    {
+      "path": "avm_pipeline/docs/01-metrics.md",
+      "bytes": 27947,
+      "sha256": "3da3ad944daf14bd9c73c82f6622719b12d43c7dee5ee7da6d92e87edd6f9d86"
+    },
+    {
+      "path": "avm_pipeline/docs/02-runtime-map.md",
+      "bytes": 34549,
+      "sha256": "9bcc10dc93ead3979096fe01efc96014d27c7d27574c3329072ccef36a193729"
+    },
+    {
+      "path": "avm_pipeline/docs/03-geom-audit.md",
+      "bytes": 13549,
+      "sha256": "b3c5a10d7b7279824b9853a62aceb4e922b40af33a2b6c2d7f802b91cae93f44"
+    },
+    {
+      "path": "研究/视差与四路环视_文献与开源汇总.md",
+      "bytes": 35012,
+      "sha256": "419ad7048a6b896b6d040dfeb3dd1b6f539e48901cdfafcf82be16b64012878d"
+    },
+    {
+      "path": "研究/LUT验证报告_2026-12-4_2_1840.md",
+      "bytes": 12748,
+      "sha256": "53492b306accd0265909c04636afcd3172f7302157bcfcbb046756af4db85eb2"
+    },
+    {
+      "path": "hik-quad_gpu/docs/results/LUT-AUDIT.md",
+      "bytes": 8767,
+      "sha256": "b9fb3325e0538498b4024da1ef344f2ce7e9e527c455a1302bdbfef284fccd1f"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1610_eval_v1/20261204-1610_eval_v1_final_table.json",
+      "bytes": 166059,
+      "sha256": "7cba0fb2fcae6feaa8db6cfcbc027f09656fc48c6c99276cf38199516a1d6a6e"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1610_eval_v1/20261204-1610_eval_v1_README.md",
+      "bytes": 14057,
+      "sha256": "5cdbdba03f18153e023eb4883e3dc2b32c2d097fbdf21292c373faf0d2c8e755"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1725_seamgain32_v1/metrics.json",
+      "bytes": 12121,
+      "sha256": "5785f64f593be595bbedd9a9d6a5d102dc14b751feeb91087c52c1443e8f733b"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1725_seamgain32_v1/README.md",
+      "bytes": 7218,
+      "sha256": "66cd2a183d4ecca86f0027395a5d177f3fec58673febb4bee266b54a6f619b9a"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1725_seamgain32_v1/manifest.json",
+      "bytes": 6414,
+      "sha256": "1206462d2608ad76fafd3405c63e9da39d2595d83962489a8bd890132205cc3f"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1640_motion_v1/sensitivity_table.md",
+      "bytes": 9160,
+      "sha256": "c2808b355ac5c0fa2f202ed7875a8e395130c9e4de0a81d8a824fc7277740f0f"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1640_motion_v1/object_crossing.json",
+      "bytes": 16912,
+      "sha256": "df38da83fac51b60179448feef3872f5e58604eb19eb7087447d9512106f58eb"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1640_motion_v1/motion_ab_metrics.json",
+      "bytes": 38492,
+      "sha256": "275e6848374a428244d5dc8193ccab79f08572e981687c7f58fa62c606dadef7"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1740_motionab_v1/README.md",
+      "bytes": 1529,
+      "sha256": "81ee9e5c334def2ca4cabcd5fe54a23b0e14ffc475684c5cc1d65bfcd1ad4168"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1740_motionab_v1/manifest.json",
+      "bytes": 2599,
+      "sha256": "e4e7cea55417e61c7e0734ac5eaa31eb685aaaba354636223aa7da781271d76e"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1640_sync_v1/findings.md",
+      "bytes": 19659,
+      "sha256": "2602a8ac3b8f33888af22797834ebf47a66c3f5030c6655d971c8e4bd6b668a5"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1512_gain_v1/20261204-1512_gain_v1_report.md",
+      "bytes": 9063,
+      "sha256": "f5e3d40c0fe250502bebf558d668a044f5f5d3816e08541c9673058b9543f49f"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1650_photometric_v3/diagnose.md",
+      "bytes": 3610,
+      "sha256": "736d1c41049c8f373dca4f59cf7fa34835ed5ef3001af69a1d5adfa8e6784827"
+    },
+    {
+      "path": "avm_pipeline/output/20261204-1400_base_v1/metrics.json",
+      "bytes": 7386,
+      "sha256": "890f040494a4ca22541ece9639765c644dac25d0932a871118ff3ff06c197de8"
+    },
+    {
+      "path": "avm_pipeline/20261204-1545_gain_v2/manifest.json",
+      "bytes": 2862,
+      "sha256": "b7dbb84fd7568f997a3fe61672617e46b9b1e1730eb88776ac5ca21804324f87"
+    },
+    {
+      "path": "avm_pipeline/20261204-1615_field_v1/manifest.json",
+      "bytes": 2728,
+      "sha256": "8fe82349634f545f4019bab7895e23104404a23c47ac99f438200d59e347d20e"
+    },
+    {
+      "path": "avm_pipeline/20261204-1755_final_v1/README.md",
+      "bytes": 2138,
+      "sha256": "2a9c8b384918a12db2a54d48f688c44c45edce0c5196d72cb5bcf751042a5122"
+    },
+    {
+      "path": "avm_pipeline/20261204-1755_final_v1/manifest.json",
+      "bytes": 3253,
+      "sha256": "cb41bbafac8fe87f13a5c36c8f7c60cb301cc98a5cfb39f2826930aeb59ec2a9"
+    }
+  ],
+  "notes": [
+    "fig1/fig2 由本目录 _build.py 用 PIL 拼接既有 png 生成，未重新拼接任何一帧四路影像",
+    "CSV 数值来自 eval_v1/final_table.json 与 seamgain32_v1/metrics.json，未重算",
+    "manifest 不含自身，避免自引用哈希"
+  ],
+  "generated_at_note": "files 列表在本次生成时重算；不含 manifest.json 自身",
+  "updated_at": "2026-12-04T18:06:12+08:00",
+  "tally": {
+    "report": {
+      "chars": 34757,
+      "cjk": 7410,
+      "lines": 486,
+      "tables": 13,
+      "table_data_rows": 88
+    },
+    "ab_evidence": {
+      "chars": 9698,
+      "cjk": 1775,
+      "lines": 140,
+      "tables": 8,
+      "table_data_rows": 45
+    },
+    "csv_data_rows": 24,
+    "metric_table_rows_per_frame_set": 12
+  }
+}

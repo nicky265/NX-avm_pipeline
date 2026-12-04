@@ -1,0 +1,22 @@
+[16:24:14.148] [INFO] live camera cfg cam0: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[16:24:14.978] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[16:24:14.986] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[16:24:15.006] [WARN] TriggerActivation ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:24:15.013] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[16:24:15.013] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.3 at 5000 Mbps
+[16:24:15.019] [INFO] live grab mode=raw (Camera::grabRaw, zero-copy) watchdog_soft_reconnect=on
+[16:24:15.040] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+*******XOpenDisplay Fail ******* 
+capture_bench source=camera(1x BayerRG8 1840x1840 @ 10.000000 fps, software-trigger) cameras=1 size=1840x1840 duration=8s
+
+== capture_bench summary ==
+elapsed_s=8.037 sets=81 pair_ok=81 (100.000%) stale=0 timeouts=0 empty_sets=0 csv=/home/a1/hik-4/avm_pipeline/output/20261204-1640_sync_v1/logs/bench_softtrig_1840_10fps_c1.csv
+skew_ms: p50=0.000 p95=0.000 p99=0.000 max=0.000 n=81
+skew_ms(paired): p50=0.000 p95=0.000 p99=0.000 max=0.000 n=81
+capture_to_set_ms: p50=0.053 p95=0.107 p99=6.684 max=6.684
+buffers: distinct=6 reused_slot_events=75 sets/buffer=13.500
+rss_bytes: start=57634816 peak=130416640 delta=72781824
+drop_reasons: none
+
+camera,frames,fps,interval_p50_ms,interval_p95_ms,interval_p99_ms
+0,81,9.998,99.965,101.237,185.681

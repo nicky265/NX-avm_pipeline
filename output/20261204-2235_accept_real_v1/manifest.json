@@ -1,0 +1,200 @@
+{
+ "run_id": "20261204-2235_accept_real_v1",
+ "created": "2026-12-07T18:47+08:00",
+ "purpose": "real-capture acceptance A/B/C: fixed 8-frame metric set, 100-frame temporal stability, moving-object seam crossing",
+ "inputs": {
+  "source_video": {
+   "dir": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1",
+   "files": [
+    "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam0.mp4",
+    "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam1.mp4",
+    "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam2.mp4",
+    "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam3.mp4"
+   ],
+   "bytes": [
+    93817900,
+    99726818,
+    96718291,
+    89379533
+   ],
+   "fps": 10.0,
+   "frames": 900,
+   "resolution": [
+    1840,
+    1840
+   ],
+   "roi": [
+    616,
+    104,
+    1840,
+    1840
+   ]
+  },
+  "runs": {
+   "A": {
+    "path": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+    "manifest": "/home/a1/hik-4/Calibration/2027-12-4_1_1840/manifest.json"
+   },
+   "B": {
+    "path": "/home/a1/hik-4/avm_pipeline/20261204-2200_alt1n16_v1",
+    "manifest": "/home/a1/hik-4/avm_pipeline/20261204-2200_alt1n16_v1/manifest.json"
+   },
+   "C": {
+    "path": "/home/a1/hik-4/avm_pipeline/20261204-2030_vfov_v1",
+    "manifest": "/home/a1/hik-4/avm_pipeline/20261204-2030_vfov_v1/manifest.json"
+   }
+  },
+  "ref_truth": "/home/a1/hik-4/avm_pipeline/20261204-1405_geom_v1",
+  "frame_set": {
+   "static": [
+    30,
+    120,
+    650,
+    820
+   ],
+   "motion": [
+    200,
+    400,
+    480,
+    573
+   ],
+   "temporal": [
+    600,
+    699
+   ]
+  },
+  "common_fov_c": "rows 199..966"
+ },
+ "files": [
+  {
+   "name": "20261204-2235_accept_real_v1_collect.py",
+   "bytes": 41277,
+   "sha256": "a7257b86df26610a7db0b78179801faa1a4787b21007839019d5355b0817a051"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_crossing_f120_seam2_1to1.png",
+   "bytes": 135585,
+   "sha256": "c208f3843d20c5ad6561f2c5d720cb96a95bcab132b819ab1b3c048eccf0ad4b"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_crossing_f130_seam2_1to1.png",
+   "bytes": 901517,
+   "sha256": "5c5ed7c574d086803d7eda00d966d65b1fcd549cfc081b358cc901608473570b"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_crossing_f360_seam2_1to1.png",
+   "bytes": 560404,
+   "sha256": "9ec9c25981ba7c4d872d39ce64c6b4f005382fee74e676fc038d03968c83ed9a"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_crossing_f450_seam2_1to1.png",
+   "bytes": 295538,
+   "sha256": "29a93222ed412dfd39becc85e52e51cbb64b31998709d928ffa5c87de147fe39"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_finish.py",
+   "bytes": 20299,
+   "sha256": "4060a9e1b88221f800ba8c66a176e3628cd080c0811ba4f67fdd6d68241a332e"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_metrics_per_frame.csv",
+   "bytes": 3722,
+   "sha256": "9d0a822e79509ae1d85295973a6e68258c6b8e68bc4a48eb6c437a349cf8cf6c"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_metrics_per_seam.csv",
+   "bytes": 7949,
+   "sha256": "196a182cb5d8e91524842f02e132bf335d1e1c6596fdd654cd9fcb78b967e7c3"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_metrics_summary.json",
+   "bytes": 6264,
+   "sha256": "af14e96f74dfa10bbd6303927bc06c056ef2451947d3b6b1b545051813bf8249"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_metrics_summary.md",
+   "bytes": 2452,
+   "sha256": "7d4ea94b36b4a43ea9235074c08575ca1f2a142292a299eb26b5db3582f0149b"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_pano_frame400_A.png",
+   "bytes": 3020031,
+   "sha256": "334d454fa3d6c4f0e7f06ce9386c078ba25a10b92e60264ef4ba8b2a48bc65ae"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_pano_frame400_B.png",
+   "bytes": 3196557,
+   "sha256": "b0315dcb7d5d4fb87c1bff1d38019b1f22ef67c2f824aad60cbf2ff43878e9d8"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_pano_frame400_C.png",
+   "bytes": 3189237,
+   "sha256": "38c91cd31148a6e4e172c4021c3d3638a80ab550ee8880f57049860b8103ad8a"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_pano_frame650_A.png",
+   "bytes": 2917035,
+   "sha256": "e46a3c00123f95dfa787ee1d03ff8383a841cdab1416d7d8893f5ab9be0db836"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_pano_frame650_B.png",
+   "bytes": 2976226,
+   "sha256": "ab2d718616d9395c90db17058a9f7752d6e1aa5bea355c39310a80eaa685105e"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_pano_frame650_C.png",
+   "bytes": 2968751,
+   "sha256": "64d394270d6a079ee8cbc56ed273924f327bd966da632b6b28c7c289c2818a3a"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_report.md",
+   "bytes": 11102,
+   "sha256": "c350857da4c88b66623e392ea809fe4954a3da275c7033d1183fc95ca7d7ca52"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_report.py",
+   "bytes": 20570,
+   "sha256": "8009aa2f09340c1a7fea1c2127db07652b658885f5ae41232d7f44be0b3470b1"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_seam0_zoom2x_3way.png",
+   "bytes": 2595214,
+   "sha256": "1153573606b50418315485a0f53321f344ba1261384942a40ee3b473a28d2ba8"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_seam1_zoom2x_3way.png",
+   "bytes": 2604177,
+   "sha256": "05a10f0d25145008e3ff00e1bd107bc310b8a37f08a13794d51246e9aae73658"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_seam2_zoom2x_3way.png",
+   "bytes": 2855417,
+   "sha256": "8dd1f69ef5d507a061fe25a883a3e09c5e596a84100f436675c09c2d02326ca3"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_seam3_zoom2x_3way.png",
+   "bytes": 2496610,
+   "sha256": "bbd243ed535c20340f51b705bc3276b838fb56c15183e201fa2411564300589e"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_temporal_stability.csv",
+   "bytes": 904,
+   "sha256": "921d98b5602ed7ed18320d6121334a8a6d1e7c1339e352c764c447ce19a2c8aa"
+  },
+  {
+   "name": "20261204-2235_accept_real_v1_temporal_std.png",
+   "bytes": 248186,
+   "sha256": "977e79151fb2ca49c878cbd36676dcffc7803a03dc6592567539c9acb671414c"
+  },
+  {
+   "name": "README.md",
+   "bytes": 2873,
+   "sha256": "76fff8f88917a212009d05a9a5f10e4d44e7be312ce717ca7e40f5d20ca15caa"
+  },
+  {
+   "name": "frames.json",
+   "bytes": 4309,
+   "sha256": "8dc3bf0ece891f3680feced869c84315d2cee53252d1bf16de9fe90ea88b9cfd"
+  }
+ ]
+}

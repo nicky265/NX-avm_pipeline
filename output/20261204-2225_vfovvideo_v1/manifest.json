@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "run_id": "20261204-2225_vfovvideo_v1",
+  "tech": "vfovvideo",
+  "version": 1,
+  "created": "2026-12-04T22:24:00+08:00",
+  "purpose": "把备选方案 2（3072×1166，vFOV ±50.0°）与出厂 LUT 基线（3072×768，vFOV ±38.1°）在同一段实拍帧上做 A/B 对比；交付单路 B 全景、共同视场上下叠、A+完整 B 全景三种成片与 5 组静帧，供验收/评审与网页浏览。",
+  "purpose_en": "A/B delivery of the 3072x1166 vFOV alternative vs the 3072x768 factory-LUT baseline on the same 497 real frames (source 77-573).",
+  "project_root": "/home/a1/hik-4",
+  "inputs": {
+    "source_frames": {
+      "dir": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1",
+      "files": [
+        "cam0.mp4",
+        "cam1.mp4",
+        "cam2.mp4",
+        "cam3.mp4"
+      ],
+      "frame_range": [
+        77,
+        573
+      ],
+      "frame_count": 497,
+      "fps": 10,
+      "note": "闭区间；首帧=源帧 77，末帧=源帧 573，输出帧号 i 对应源帧 77+i"
+    },
+    "run_a": {
+      "run_id": "2027-12-4_1_1840",
+      "dir": "/home/a1/hik-4/Calibration/2027-12-4_1_1840",
+      "kind": "factory LUT (σ=35° soft weights), 3072x768, no gain",
+      "geometry": {
+        "width": 3072,
+        "height": 768,
+        "focal_px": 488.923985,
+        "vfov_deg": 76.2921,
+        "half_vfov_deg": 38.1461
+      }
+    },
+    "run_b": {
+      "run_id": "20261204-2030_vfov_v1",
+      "dir": "/home/a1/hik-4/avm_pipeline/20261204-2030_vfov_v1",
+      "kind": "alt2: geometry-fixed LUT + gain-baked input + DP seam (N=16), 3072x1166",
+      "geometry": {
+        "width": 3072,
+        "height": 1166,
+        "focal_px": 488.923985,
+        "vfov_deg": 100.0313,
+        "half_vfov_deg": 50.0156
+      },
+      "gain": "camera_k/gain.json 3x256 table baked into input frames before stitching",
+      "shared_rows_with_a": [
+        199,
+        967
+      ]
+    }
+  },
+  "canvas_delta": {
+    "extra_per_side_deg": 11.87,
+    "extra_total_deg": 23.74,
+    "note": "B 的 row 199..966 ↔ A 的 row 0..767；多出的 199 行在上（天花板）与 199 行在下（近处地面/桌沿）"
+  },
+  "outputs_geometry": {
+    "B": {
+      "width": 3072,
+      "height": 1166
+    },
+    "AB_common_fov": {
+      "width": 3072,
+      "height": 1536,
+      "top": "A 0..767",
+      "bottom": "B 199..966"
+    },
+    "AB_fullheight": {
+      "width": 3072,
+      "height": 1934,
+      "top": "A 0..767",
+      "bottom": "B 0..1165"
+    },
+    "AB_fullheight_preview": {
+      "width": 1920,
+      "height": 1208,
+      "fps": 10
+    }
+  },
+  "files": [
+    {
+      "file": "README.md",
+      "role": "交付说明",
+      "bytes": 6893,
+      "sha256": "sha256:5a86d808c31f9122982b9207a3f25f50e15e48154ddf51750ae8058b380203be"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_B_3072x1166_10fps.mp4",
+      "role": "B 单路全景（3072×1166）",
+      "bytes": 46695562,
+      "sha256": "sha256:c779864d95d9f020aa54f68eda97f96887c65dfe80e6db16d656202cf3c5b0eb",
+      "frames": 497,
+      "width": 3072,
+      "height": 1166,
+      "fps": 10.0,
+      "fourcc": "mp4v"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_AB_common_fov_3072x768_10fps.mp4",
+      "role": "A(768) 上 + B 共同视场(199..966) 下",
+      "bytes": 46232198,
+      "sha256": "sha256:fe74b10023bb0e8089c96368fc249f9d6b0b2dadf32d3fe5878585b925d74d6b",
+      "frames": 497,
+      "width": 3072,
+      "height": 1536,
+      "fps": 10.0,
+      "fourcc": "avc1"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_AB_fullheight_3072x1934_10fps.mp4",
+      "role": "A(768) 上 + B 完整(1166) 下",
+      "bytes": 83183123,
+      "sha256": "sha256:8b81d683099fdb2f460ac84675edb37c74bdf77335e8cdf824745a4f28f04d1c",
+      "frames": 497,
+      "width": 3072,
+      "height": 1934,
+      "fps": 10.0,
+      "fourcc": "mp4v"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_AB_fullheight_1920_10fps.mp4",
+      "role": "上一条的网页预览版（H.264, 1920 宽）",
+      "bytes": 20219393,
+      "sha256": "sha256:1386c9acece5b26b376d6edb7af472752ce227e1b6b808dd567438db5e60cf75",
+      "frames": 497,
+      "width": 1920,
+      "height": 1208,
+      "fps": 10.0,
+      "fourcc": "avc1"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0077_AB_3072x1536.png",
+      "role": "静帧",
+      "bytes": 2812820,
+      "sha256": "sha256:96f47e8679c4405eba95195d005a68ba91a89d11199501412570993cd22ef373",
+      "width": 3072,
+      "height": 1536,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0077_B_3072x1166.png",
+      "role": "静帧",
+      "bytes": 1723392,
+      "sha256": "sha256:0b37aee84266a323f4fc222330d77e52aac42121efa0a947217ea59c0da1256e",
+      "width": 3072,
+      "height": 1166,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0200_AB_3072x1536.png",
+      "role": "静帧",
+      "bytes": 4480555,
+      "sha256": "sha256:620b82cb08350028101d27b54bfce5bf9c70ced8cd5ce7ade93eb6574593798d",
+      "width": 3072,
+      "height": 1536,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0200_B_3072x1166.png",
+      "role": "静帧",
+      "bytes": 3305493,
+      "sha256": "sha256:431139ad1196d60f1b9292d919b28dcb5b0b63fe94aecbbf8c620c632e2527d2",
+      "width": 3072,
+      "height": 1166,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0300_AB_3072x1536.png",
+      "role": "静帧",
+      "bytes": 4277291,
+      "sha256": "sha256:78fbbc18e792ceb6b4567b667305f6ee3dffd8c145ba172959ed69c4807ad170",
+      "width": 3072,
+      "height": 1536,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0300_B_3072x1166.png",
+      "role": "静帧",
+      "bytes": 2990528,
+      "sha256": "sha256:5641f5c1a03e5cc01dea181d996993dc69c20b484ba370a9292ee16a6ee4f38f",
+      "width": 3072,
+      "height": 1166,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0400_AB_3072x1536.png",
+      "role": "静帧",
+      "bytes": 4969717,
+      "sha256": "sha256:42f404a7773cde128e142ab315d7971cdbf729212ab27fa9ff94524d53a98a90",
+      "width": 3072,
+      "height": 1536,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0400_B_3072x1166.png",
+      "role": "静帧",
+      "bytes": 3495914,
+      "sha256": "sha256:54276baea23665364438913c6ecef685eecb874cfb51eae512e585df029c0686",
+      "width": 3072,
+      "height": 1166,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0500_AB_3072x1536.png",
+      "role": "静帧",
+      "bytes": 4096712,
+      "sha256": "sha256:92b71d52a26ec119cc8dcd451351bd27d0137f260ea8036d404ac273d0cf7cde",
+      "width": 3072,
+      "height": 1536,
+      "format": "PNG"
+    },
+    {
+      "file": "20261204-2225_vfovvideo_v1_f0500_B_3072x1166.png",
+      "role": "静帧",
+      "bytes": 2802868,
+      "sha256": "sha256:a73110bb30d6bd005ca54b86712a744999abdbc015ce3023dbe18682cda501d7",
+      "width": 3072,
+      "height": 1166,
+      "format": "PNG"
+    }
+  ],
+  "gallery": [
+    {
+      "file": "avm_pipeline/docs/gallery/vfov_0200_AB.jpg",
+      "bytes": 147001,
+      "sha256": "sha256:f043112031e37b7caca59e85f4bd7589b99131afb17c8ecffaa8a6f45751102f",
+      "width": 1400,
+      "height": 700
+    },
+    {
+      "file": "avm_pipeline/docs/gallery/vfov_0200_B.jpg",
+      "bytes": 118779,
+      "sha256": "sha256:7cc0555371f886b31097c0d780c99bd92980c8098bd31a3a50dbe337c67246cd",
+      "width": 1600,
+      "height": 607
+    },
+    {
+      "file": "avm_pipeline/docs/gallery/vfov_0400_AB.jpg",
+      "bytes": 156362,
+      "sha256": "sha256:03fc108b6a4cd1727d249438b20b0beab1dbd2da9799cd2f0d12482d6b2e7488",
+      "width": 1400,
+      "height": 700
+    },
+    {
+      "file": "avm_pipeline/docs/gallery/vfov_0400_B.jpg",
+      "bytes": 123428,
+      "sha256": "sha256:2b2af58a78d09ee8dc43ad92059baeb336070ba4192b76bae68d527192dba049",
+      "width": 1600,
+      "height": 607
+    }
+  ],
+  "validation": {
+    "tool": "cv2.VideoCapture (FFmpeg backend) full decode + numpy frame mean",
+    "videos": {
+      "20261204-2225_vfovvideo_v1_B_3072x1166_10fps.mp4": {
+        "frames_decoded": 497,
+        "width": 3072,
+        "height": 1166,
+        "fps": 10.0,
+        "black_frames": 0,
+        "mean_min": 43.061,
+        "mean_avg": 72.15
+      },
+      "20261204-2225_vfovvideo_v1_AB_common_fov_3072x768_10fps.mp4": {
+        "frames_decoded": 497,
+        "width": 3072,
+        "height": 1536,
+        "fps": 10.0,
+        "black_frames": 0,
+        "mean_min": 41.743,
+        "mean_avg": 71.105
+      },
+      "20261204-2225_vfovvideo_v1_AB_fullheight_3072x1934_10fps.mp4": {
+        "frames_decoded": 497,
+        "width": 3072,
+        "height": 1934,
+        "fps": 10.0,
+        "black_frames": 0,
+        "mean_min": 41.355,
+        "mean_avg": 69.561
+      },
+      "20261204-2225_vfovvideo_v1_AB_fullheight_1920_10fps.mp4": {
+        "frames_decoded": 497,
+        "width": 1920,
+        "height": 1208,
+        "fps": 10.0,
+        "black_frames": 0,
+        "mean_min": 39.83
+      }
+    },
+    "checks": {
+      "ab_bottom_vs_b_rows199_966_mean_abs": 0.62,
+      "a_vs_b_common_fov_orb_affine": {
+        "scale": 0.99981,
+        "rotation_deg": -0.006,
+        "tx_px": 0.3,
+        "ty_px": 0.3,
+        "inliers": 371
+      },
+      "row199_and_row967_brightness_step": false,
+      "wrap_seam_column_diff_gray": "2.0-2.8 (adjacent ~1.2-1.8)",
+      "new_seam_or_double_image_in_extra_bands": "not observed in the 5 stills"
+    }
+  },
+  "notes": [
+    "A 为出厂 LUT 基线，门框/配电箱/纸箱一带存在已知双影带（σ=35° 软权重，约 50% 宽带）；B 共同视场为单层锐边。",
+    "B 多出的上带（天花板）与下带（地面/桌沿）未见新接缝或双影；row 1000+ 偏软，来自鱼眼边缘上采样 + 运动模糊，无几何拉伸。",
+    "AB 视频烧录的 frame 标签从 0076 起（比真实源帧号小 1）；静帧文件名用真实源帧号，B 视频第 0 帧与 f0077_B 逐像素一致（差值 0.0）。",
+    "预览版经 INTER_AREA 缩到 1920、GaussianBlur(3x3, 0.5) 轻降噪后以 libx264(cv2 avc1) 编码；本机 OpenCV 的 VIDEOWRITER_PROP_QUALITY 对 x264 无效。",
+    "原有 B/AB_fullheight 为 mp4v 编码（前任脚本），AB_common_fov 为 avc1；本次只新增 1920 预览版，不重渲染。",
+    "本目录不参与运行时；calibration_dir 仍为 avm_pipeline/20261204-2030_vfov_v1 或 20261204-2200_alt1n16_v1。"
+  ],
+  "verify": [],
+  "status": "delivered"
+}

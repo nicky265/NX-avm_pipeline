@@ -1,0 +1,37 @@
+{
+ "run_id": "20261207-1855_now_v1",
+ "tech": "now",
+ "version": 1,
+ "created": "20261207-1855",
+ "purpose": "现拍单帧验证：实拍场景 15ms/18dB，用备选1(768)/备选2(1166) 渲染，确认几何与缝在当前场景干净；房间主灯未开故整体暗。",
+ "inputs": {
+  "capture_config": "/tmp/cap_now.json",
+  "frames": "/tmp/now1840/frame_001",
+  "skew_ms": 1.08,
+  "runs": {
+   "alt1": "20261204-2200_alt1n16_v1",
+   "alt2": "20261204-2030_vfov_v1"
+  },
+  "pre_gain": "camera_k/gain.json 手工预乘（hik_quad_stitch 不读 gain.json）"
+ },
+ "camera_means_raw": [
+  37.88,
+  42.27,
+  39.29,
+  37.46
+ ],
+ "panorama_mean": {
+  "768": 16.12,
+  "1166": 14.88
+ },
+ "files": {
+  "20261207-1855_now_v1_as_captured_vs_lift_x4.jpg": "dc10ba831c3433162f85ab6239e1294f3129d9f4ddc276bf075e0f28781ef34a",
+  "20261207-1855_now_v1_pano_3072x1166_alt2.png": "60b880b9e11dbaaf56ba88a9d33bb3ab554a4b25a42cee27e597553db39bc0d0",
+  "20261207-1855_now_v1_pano_3072x768_alt1n16.png": "60145bcb83ee87358594d7946da5f973d93e51c11644f4850d00db22d4c96260",
+  "20261207-1855_now_v1_raw_cam0.png": "c861112e6f6ed245f0e47cec56db28e9f4a9269c6c9dcefd535d5579ed302ade",
+  "20261207-1855_now_v1_raw_cam1.png": "690541d53247a5d696d06e878a29b2448ded943b041b3f286f6731e594ee44b5",
+  "20261207-1855_now_v1_raw_cam2.png": "731a4260af6e2798f40d364132e5676d6b7a2bb328d785ccc1bab5c67c72972a",
+  "20261207-1855_now_v1_raw_cam3.png": "1fe3af0ccb62f71526d7efbf8836161fc66504ae0d9232b284f597b20b474851"
+ },
+ "note": "raw_cam*.png 是未去马赛克的 BayerRG8 原始帧，仅作留档；JPEG/PNG 不入 git。"
+}

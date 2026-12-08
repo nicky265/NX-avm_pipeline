@@ -1,0 +1,33 @@
+{
+ "method": "column-wise fraction of rows where |dI/dx| is a local max, motion-minus-static",
+ "detected": [
+  {
+   "seam": "seamC",
+   "path_x": 1962,
+   "seam_x_prior": 1962,
+   "cut_z_in_band": 12.3,
+   "cut_x": 1950
+  },
+  {
+   "seam": "seamD",
+   "path_x": 2706,
+   "seam_x_prior": 2706,
+   "cut_z_in_band": 13.6,
+   "cut_x": 2734
+  },
+  {
+   "seam": "seamA",
+   "path_x": 460,
+   "seam_x_prior": 460,
+   "cut_z_in_band": 17.3,
+   "cut_x": 478
+  },
+  {
+   "seam": "seamB",
+   "path_x": 1145,
+   "seam_x_prior": 1145,
+   "cut_z_in_band": 22.4,
+   "cut_x": 1122
+  }
+ ]
+}

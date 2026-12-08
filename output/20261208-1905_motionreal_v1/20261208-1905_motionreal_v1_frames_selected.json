@@ -1,0 +1,25 @@
+{
+ "worst_best_frames": {
+  "worst1": {
+   "frame": 357,
+   "yaw_deg_s": 23.07,
+   "resid_norm": 1.243
+  },
+  "worst2": {
+   "frame": 435,
+   "yaw_deg_s": 12.57,
+   "resid_norm": 1.241
+  },
+  "worst3": {
+   "frame": 438,
+   "yaw_deg_s": 14.5,
+   "resid_norm": 1.2
+  },
+  "best1": {
+   "frame": 573,
+   "yaw_deg_s": 0.21,
+   "resid_norm": 0.992
+  }
+ },
+ "selection": "worst = 3 highest mean per-seam residual among frames with |v|>6 px/frame; best = lowest residual among static frames"
+}

@@ -1,0 +1,282 @@
+{
+ "run_id": "20261208-1905_motionreal_v1",
+ "tech": "motionreal",
+ "version": 1,
+ "created": "2026-12-08T19:05:00+08:00",
+ "completed": "2026-12-08T19:24:27+08:00",
+ "pipeline": "hik-quad_gpu 20261204-2200_alt1n16_v1 (geom v1 + gain + DP seam N16), 4x1840^2@10fps free-run, sync.max_skew_ms=150 (measured p95 87 ms)",
+ "purpose": "baseline: what a static-scene-optimised stitch loses when the rig actually moves",
+ "geometry": {
+  "f_px_per_rad": 488.923985,
+  "px_per_deg": 8.5333,
+  "pano_wh": [
+   3072,
+   768
+  ],
+  "fps": 10,
+  "seams": [
+   {
+    "id": "A",
+    "x_median_px": 460,
+    "col_index": 2
+   },
+   {
+    "id": "B",
+    "x_median_px": 1145,
+    "col_index": 3
+   },
+   {
+    "id": "C",
+    "x_median_px": 1962,
+    "col_index": 0
+   },
+   {
+    "id": "D",
+    "x_median_px": 2706,
+    "col_index": 1
+   }
+  ],
+  "feather_px": 16
+ },
+ "inputs": [
+  {
+   "path": "/home/a1/hik-4/output/pano-20261207-222727.mp4",
+   "bytes": 19400597,
+   "sha256": "be3d2fbae0d67a404dfcc775cd058f7cd9dc0d67207213da9284a900312df328",
+   "role": "input video (live MJPEG recording of 20261204-2200_alt1n16_v1)"
+  },
+  {
+   "path": "/home/a1/hik-4/avm_pipeline/output/20261204-1457_seam-scan16_v1/seam.json",
+   "bytes": 7142,
+   "sha256": "3b300a5e1102cc49892247069c83c0c676102c3ddfccfb5aa0c596fec06b8212",
+   "role": "geometry (DP seam paths, N16 feather)"
+  },
+  {
+   "path": "/home/a1/hik-4/avm_pipeline/output/20261204-1457_seam-scan16_v1/seam_paths.npy",
+   "bytes": 12416,
+   "sha256": "47a7fd70b6d6800b1b6099b9d3860185e070fb51909187fc188198c38e04fee8",
+   "role": "geometry (DP seam paths, N16 feather)"
+  },
+  {
+   "path": "/home/a1/hik-4/avm_pipeline/docs/05-dynamic-plan.md",
+   "bytes": 7918,
+   "sha256": "1e928141ac21185cd433a4bceb3cc27034182e31919a9af9dad23a73a5e8533e",
+   "role": "dynamic optimization plan (baseline context)"
+  }
+ ],
+ "files": [
+  {
+   "name": "20261208-1905_motionreal_v1_best1_1to1.png",
+   "bytes": 527739,
+   "sha256": "00ab626f8f85eae84b1c78b5724371c5815216c23b4c5e9dcc88110700da2590"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_best1_seamA_1to1.png",
+   "bytes": 135358,
+   "sha256": "55d81f6c5dda48ac4b67a75aae7d7f14abeb84feaf73b58ee2e2cafa6df4e95f"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_best1_seamB_1to1.png",
+   "bytes": 200801,
+   "sha256": "276ff89ade439bf2163ced8109180f4c872d0996861fc9f3f24c6e9d9418bf44"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_best1_seamC_1to1.png",
+   "bytes": 142248,
+   "sha256": "47b9a8c30727a9853aca2c5e0abb303ae37669610d4a538a87e649fe278b7ee0"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_best1_seamD_1to1.png",
+   "bytes": 22412,
+   "sha256": "3ced904676e649c06c213b040a29a4f1a58c23c330c74fd74f95d314844fe9ad"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_cut_detection.json",
+   "bytes": 574,
+   "sha256": "dd07dbd17fa46d46c04bc20da9c20d08159dccefe80d6def3aa976dc29326743"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_detect_seams.csv",
+   "bytes": 176,
+   "sha256": "bcab09d96bebe4e2819ed40f48e0aebb03f80267ccb5fe112330f2dd20df18b4"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_frames_selected.json",
+   "bytes": 487,
+   "sha256": "483474c97f97e042bc662e8e239df6f6c7506df8eafb2292f869055441b40fa9"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_ghost.csv",
+   "bytes": 32394,
+   "sha256": "2ec8c14dc231d52d9f44f0b0b5f17c5bc20c7b96d939c9432317c3fa292d3a1f"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_manifest.json",
+   "bytes": 8675,
+   "sha256": "19265f4583191f5f416a2f081caf5eb0bbce0e0515233601b4b72466b8e9d7cc"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_motion.csv",
+   "bytes": 23649,
+   "sha256": "254a48ebff8a61648b0ffcee9f9c36ca8ccbf1bdc5358fd0a838c069b63e3c32"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_motion.npy",
+   "bytes": 25008,
+   "sha256": "bbff2605f3c2916959f9dbcacc3d9950564ceafed2f96d3c02c9120a6d53d1a5"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_motion_curve.png",
+   "bytes": 108261,
+   "sha256": "f9b613b8a2ea7c53a6f5ea89c1ed16b610e5292bd20f8b6a7cbc16188be86db7"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_report.md",
+   "bytes": 16963,
+   "sha256": "297514b8c629f4f6808c9321b6130bb5675c51395dd13270577542690b8deaf1"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_seam_meas.npy",
+   "bytes": 57944,
+   "sha256": "54e4b17b76fc89c05480a7dedc1bde5e111c338ffeff0dc410b161d0f138b5c5"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_seam_shift.csv",
+   "bytes": 31511,
+   "sha256": "d684db7ceef8430018c10b7b8db25cd5b5959db3f47e1fadd1d8cb970c803cd7"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_seam_shift_stats.json",
+   "bytes": 3043,
+   "sha256": "a851d17ce7191a87887e9b69d3e316d1574e3640478f6ad5efac172bd58b6c78"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_seam_zoom_motion_vs_static.png",
+   "bytes": 827111,
+   "sha256": "884a55760a03ee589baea15837c585b47e570824ffc5cf1309a6ffa76085bafa"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_seamdetect_profile.npy",
+   "bytes": 12416,
+   "sha256": "bf1f8ba9758b609a11fdc4ff2644de26b6c3f0674bf729dedce236f085b85ef6"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_temporal.csv",
+   "bytes": 2348,
+   "sha256": "2b9c2ccf1e9a2db2951a485707a438838c6ca33659e1e8bc4ca3af4edcf0910e"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_temporal_bands.npz",
+   "bytes": 1298795,
+   "sha256": "c64d232cab47cec118d5430915ce34257c3892004f365d8ffa0315ad2a65e3ad"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_temporal_colstd.csv",
+   "bytes": 106474,
+   "sha256": "7f18f832625a21fdf644e36a0238e42f4624fab3f8f51bf39398e4a0922c4e41"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_temporal_global.npz",
+   "bytes": 37155,
+   "sha256": "25d43f46f8ca1d9a9245e5ed7527d9d99ba624e97e7cbe284ad59d42b398c31b"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_temporal_plot.png",
+   "bytes": 180118,
+   "sha256": "b7d8ae6e27a4fe09828632a9f5ebdd98f8ba1f2526d644be617953b5301e773d"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst1_1to1.png",
+   "bytes": 558855,
+   "sha256": "f6a4b01abac01677b3c6970c350349fcb2e843fd782369eae7746b69993c74f6"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst1_seamA_1to1.png",
+   "bytes": 122869,
+   "sha256": "b6f7c880177cf0906e63efc0e195ea73d42252582b216dd1b179e56f25bd703d"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst1_seamB_1to1.png",
+   "bytes": 132119,
+   "sha256": "3382d802c90f8f018eb07f5b6f91598c2d5f67db0147ffcbfc63f0a176ee3369"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst1_seamC_1to1.png",
+   "bytes": 108557,
+   "sha256": "c0aa753df0fdd78d0b9e2bd74d6997d61da9b3e4ff9a92a8d453f0dd874fbccb"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst1_seamD_1to1.png",
+   "bytes": 169595,
+   "sha256": "26d5f7f237d2f9cb8d5afb6a6961c68313eab5e34a5fe52ada3cfc7353577e38"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst2_1to1.png",
+   "bytes": 514610,
+   "sha256": "bd35844f6b71d1e73ef6bfae55530e55a3b6e5233668a07c724c1f411d108398"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst2_seamA_1to1.png",
+   "bytes": 152342,
+   "sha256": "aaff248613f6d1896748241d96e991d524e1f8e70a5a40709509d7faad454968"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst2_seamB_1to1.png",
+   "bytes": 137535,
+   "sha256": "ced7040229ea1fec7d0a71e1e689cff36b967400993fcf879f20843a576a19fa"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst2_seamC_1to1.png",
+   "bytes": 78702,
+   "sha256": "f32d175aa2c206355797834d30ee624ea4e5fd53b69774c159f9e36b9c59ff95"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst2_seamD_1to1.png",
+   "bytes": 120851,
+   "sha256": "4ec97e91a9e9d7610dbbc4a75ce1c7b49b4d1a0a35024b1bb6c8e5f79ca00f3a"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst3_1to1.png",
+   "bytes": 548058,
+   "sha256": "8e4a4336bc879c1bb851ef599d82dfbfd7bd143b18b18a4e7ba9fc3b208afdf3"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst3_seamA_1to1.png",
+   "bytes": 175457,
+   "sha256": "88a1176f0dc1eb22f460bd1a7b751948e8862c3d3443c570493064519f1f3883"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst3_seamB_1to1.png",
+   "bytes": 134324,
+   "sha256": "fc0cd09dcbdaab94736e2f44321510df0b61dea6f3715d994fc1e5059a5b6758"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst3_seamC_1to1.png",
+   "bytes": 83914,
+   "sha256": "5be09265d86c7ccbe878af2c5afd76378ca830051735fb80e905e70386e67a2a"
+  },
+  {
+   "name": "20261208-1905_motionreal_v1_worst3_seamD_1to1.png",
+   "bytes": 128414,
+   "sha256": "ef9e0b7bb06233a157566a1232a047b0ec00368f3b5f615273f8ceac7ab882c0"
+  }
+ ],
+ "totals": {
+  "files": 39,
+  "bytes": 6967862,
+  "motion_pairs": 622,
+  "frames": 623,
+  "motion_frames_gt6px": 129,
+  "static_frames_lt0.5px": 476
+ },
+ "scripts": [
+  "mr_analyze.py (p1 motion, p2 seam detect, p3 seam shift)",
+  "_prof.py (self-similarity profiles)",
+  "_cut.py (cut-line detector)",
+  "_altcenters.py (re-run with empirically detected centres)",
+  "_temporal.py (static/motion temporal stats)",
+  "_zoom_compare.py (1:1 zoom figure)",
+  "build_outputs.py (all csv/png/stats)",
+  "_manifest.py (this manifest)"
+ ]
+}

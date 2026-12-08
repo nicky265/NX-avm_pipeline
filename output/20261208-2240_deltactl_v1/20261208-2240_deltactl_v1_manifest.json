@@ -1,0 +1,103 @@
+{
+ "run": "20261208-2240_deltactl_v1",
+ "created": "2026-12-08T22:40+08:00",
+ "purpose": "discriminative control experiment: static parallax vs 920-domain assumption vs motion skew",
+ "method": {
+  "panorama": [
+   3072,
+   768
+  ],
+  "px_per_deg": 0.1171875,
+  "band_px": 170,
+  "seam_x": [
+   384,
+   1153,
+   1922,
+   2689
+  ],
+  "seam_pairs": [
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "patch": 56,
+  "stride": 76,
+  "search_x": 100,
+  "search_y": 56,
+  "min_std": 6.0,
+  "min_ncc": 0.45,
+  "min_valid_frac": 0.95,
+  "agg": "per-patch time median, then p50/p95 across patches"
+ },
+ "datasets": {
+  "A": "/home/a1/hik-4/hik-quad_gpu/data/audit-1840/cam{0..3}.png",
+  "B": "/home/a1/hik-4/avm_pipeline/data/20261204-1730_motion_v1/cam{0..3}.mp4",
+  "C": "/home/a1/hik-4/output/20261208-221146/cam {0..3}.mp4"
+ },
+ "factory_geometry": "/home/a1/hik-4/avm_pipeline/20261204-2200_alt1n16_v1",
+ "baseline_m": 0.22568,
+ "seam_angle_deg": 45.0,
+ "results": {
+  "E1_median_abs_dx_p50": 28.0,
+  "E1_per_pair": {
+   "1-0": 28.0,
+   "0-3": -11.0,
+   "3-2": -28.0,
+   "2-1": -68.5
+  },
+  "E2_static_median": 19.5,
+  "E2_fast_median": 21.25,
+  "E2_all_median": 19.5,
+  "E2_spearman": {
+   "(1, 0)": 0.12154112796361445,
+   "(0, 3)": -0.14263053635808426,
+   "(3, 2)": 0.028842430928529558,
+   "(2, 1)": -0.0738933471167281
+  },
+  "E3_median_abs": {
+   "b_off0_Kx0.5": 22.75,
+   "a_off308x52_Kx0.5": 15.5,
+   "c_off308x52_Kx1": null,
+   "d_ox154": 9.75,
+   "d_ox231": 13.5,
+   "d_ox308": 11.75,
+   "d_ox385": 10.0,
+   "d_ox462": 13.5
+  }
+ },
+ "verdict": "28 px = static near-field parallax (0.5-3 m objects); not domain error, not skew",
+ "outputs": [
+  "20261208-2240_deltactl_v1_delta_table.csv",
+  "20261208-2240_deltactl_v1_manifest.json",
+  "20261208-2240_deltactl_v1_offset_sweep.png",
+  "20261208-2240_deltactl_v1_report.md",
+  "20261208-2240_deltactl_v1_static_seam_ghost.png",
+  "README.md",
+  "dlib.py",
+  "e2_stream.py",
+  "make_deliverables.py",
+  "offcross_A.py",
+  "run_all.py",
+  "run_row_test.py"
+ ],
+ "env": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "opencv": "4.6.0",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "machine": "aarch64"
+ }
+}

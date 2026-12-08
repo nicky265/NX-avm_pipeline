@@ -1,0 +1,213 @@
+{
+  "run_id": "20261208-2215_delta_v1",
+  "generated_at": "2026-12-08T23:07:00+08:00",
+  "source": {
+    "recordings": "/home/a1/hik-4/output/20261208-221146/",
+    "cams": [
+      "cam 0.mp4",
+      "cam 1.mp4",
+      "cam 2.mp4",
+      "cam 3.mp4"
+    ],
+    "cam_res": "920x920",
+    "cam_fps": 5.0,
+    "cam_frames": 503,
+    "pano": "pano-20261208-221146.mp4",
+    "pano_res": "3072x768",
+    "pano_fps": 10.0,
+    "pano_frames": 1026,
+    "timestamps": "none (MJPEG previews, X-Frame-Ts discarded by avm_viewer/recorder.py)",
+    "live_skew_p95_ms": 86.9,
+    "live_skew_limit_ms": 150,
+    "capture_skew_ref_ms": 4.29
+  },
+  "calib": {
+    "domain": 920,
+    "built_at": "/tmp/calib920/2027-12-4_1_1840",
+    "lut": "/tmp/calib920/run",
+    "note": "intrinsics x0.5 (K rows, cx,cy, circle_*), image 920, fold_radius&D unchanged, extrinsics unchanged; ROI offset (308,52)",
+    "weights": "softmax exp(-l/0.03) normalized, ramp 8 deg, trunc 1e-3",
+    "validation": "offline 4-cam blend matches live pano frame structurally",
+    "builder": "make_calib920.py (verified to reproduce /tmp/calib920 byte-equivalently)"
+  },
+  "method": {
+    "delta": "per-position 56x56 TM_CCOEFF_NORMED patch matching on 340x768 seam bands (xeq_mid [1153,1922,2689,384] +-170), RAD=56, MIN_STD=10, MIN_NCC=0.5, threshold 0.85 for per-frame median; aggregation = temporal median per patch position",
+    "dx_convention": "dx = displacement of camera j (band B) relative to camera i (band A), panorama px; positive = B content moved right",
+    "omega": "phase correlation on pano frames, 1536x384, 489 px/rad",
+    "dt": "Theil-Sen of dx vs omega per pair, dt = slope / 489 px/rad; bootstrap SE 200 resamples",
+    "per_pair_p50_px": {
+      "cam1-cam0": -28,
+      "cam0-cam3": -33,
+      "cam3-cam2": -16,
+      "cam2-cam1": -25
+    }
+  },
+  "results": {
+    "delta_px_3072": {
+      "p50": 28,
+      "p95": 40,
+      "max": 56,
+      "px_per_deg": 8.533
+    },
+    "per_pair": [
+      {
+        "pair": "cam1-cam0",
+        "patches": 13,
+        "dx_p50": -28,
+        "dx_p5": -33,
+        "dx_p95": 5,
+        "range": [
+          -35,
+          9
+        ],
+        "delta_t_ms": 19,
+        "se_ms": 14,
+        "r2": 0.0003
+      },
+      {
+        "pair": "cam0-cam3",
+        "patches": 5,
+        "dx_p50": -33,
+        "dx_p5": -39,
+        "dx_p95": -16,
+        "range": [
+          -40,
+          -14
+        ],
+        "delta_t_ms": -25,
+        "se_ms": 24,
+        "r2": 0.0056
+      },
+      {
+        "pair": "cam3-cam2",
+        "patches": 11,
+        "dx_p50": -16,
+        "dx_p5": -26,
+        "dx_p95": -8,
+        "range": [
+          -29,
+          -2
+        ],
+        "delta_t_ms": -35,
+        "se_ms": 15,
+        "r2": 0.0
+      },
+      {
+        "pair": "cam2-cam1",
+        "patches": 9,
+        "dx_p50": -25,
+        "dx_p5": -53,
+        "dx_p95": 27,
+        "range": [
+          -56,
+          39
+        ],
+        "delta_t_ms": 23,
+        "se_ms": 20,
+        "r2": 0.0009
+      }
+    ],
+    "cycle_residual_ms": [
+      -18.3,
+      37.5
+    ],
+    "dt_identifiable": false,
+    "attribution": {
+      "parallax_share": 0.99,
+      "skew_share": 0.01,
+      "baseline_m": 0.27,
+      "depth_range_m": [
+        2.4,
+        6.5
+      ],
+      "note": "0.27 m inter-camera baseline -> 66 px disparity at 2 m, 33 px at 4 m, 22 px at 6 m at the 45deg seam"
+    },
+    "rig_motion": {
+      "pano_cumulative_deg": -7.8,
+      "duration_s": 102.5,
+      "static_frame_frac": 0.648,
+      "burst_speed_deg_s": 47,
+      "omega_sd_rad_s": 0.15
+    },
+    "q1_pairing": "coherent (same rotation bursts in all 4 cams, sign pattern (+,-,+,-) 127/147) but no absolute timestamps"
+  },
+  "files": {
+    "20261208-2215_delta_v1_cut_before_after_1to1.png": {
+      "bytes": 146569,
+      "sha256": "e8a7e8d3ea1fb576"
+    },
+    "20261208-2215_delta_v1_delta_per_frame.csv": {
+      "bytes": 98934,
+      "sha256": "afeca17dacd96829"
+    },
+    "20261208-2215_delta_v1_delta_summary.csv": {
+      "bytes": 214,
+      "sha256": "e8ee2cdecb0ea511"
+    },
+    "20261208-2215_delta_v1_delta_vs_omega.png": {
+      "bytes": 133164,
+      "sha256": "6316386a2bf73b56"
+    },
+    "20261208-2215_delta_v1_dt_estimate.csv": {
+      "bytes": 260,
+      "sha256": "3a8f7cd51ae27fa0"
+    },
+    "20261208-2215_delta_v1_manifest.json": {
+      "bytes": 5182,
+      "sha256": "d4204ef5ad06300c"
+    },
+    "20261208-2215_delta_v1_omega.csv": {
+      "bytes": 31231,
+      "sha256": "3e24b35ad58a10c3"
+    },
+    "20261208-2215_delta_v1_report.md": {
+      "bytes": 11137,
+      "sha256": "24bedee403289dcd"
+    },
+    "20261208-2215_delta_v1_worst_frames_1to1.png": {
+      "bytes": 596161,
+      "sha256": "f898057cc86c99fc"
+    },
+    "README.md": {
+      "bytes": 1479,
+      "sha256": "298ce3269a3aa353"
+    },
+    "analyze_delta.py": {
+      "bytes": 2551,
+      "sha256": "70e05493bb3d15f9"
+    },
+    "make_calib920.py": {
+      "bytes": 1484,
+      "sha256": "759589b23e8a16e8"
+    },
+    "make_deliverables.py": {
+      "bytes": 5628,
+      "sha256": "d0e7ac02aac9b4a4"
+    },
+    "make_figures.py": {
+      "bytes": 2957,
+      "sha256": "741a501e97a35ae5"
+    },
+    "measure_delta.py": {
+      "bytes": 3664,
+      "sha256": "3d4cf181d13a4caa"
+    },
+    "omega_probe.py": {
+      "bytes": 996,
+      "sha256": "495e938ce24e9311"
+    }
+  },
+  "limits": [
+    "no ground truth for delta",
+    "single-frame delta noisy (3-6 patches)",
+    "920 calib inferred from 2x downsampling, validated structurally only",
+    "frames dark: mean 7.8-11.4"
+  ],
+  "scripts": [
+    "make_calib920.py",
+    "measure_delta.py",
+    "omega_probe.py",
+    "make_deliverables.py",
+    "make_figures.py"
+  ]
+}

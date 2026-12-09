@@ -1,0 +1,14 @@
+{
+  "static_25ms": {
+    "edge_10_90_equiv_px": 2.31,
+    "sim_smear_px": 5.36,
+    "edge_rotating_equiv_px": 5.11,
+    "predicted_rotating_px": 4.91
+  },
+  "motion_15ms": {
+    "edge_10_90_equiv_px": 2.4,
+    "sim_smear_px": 3.21,
+    "edge_rotating_equiv_px": 3.49,
+    "predicted_rotating_px": 3.51
+  }
+}

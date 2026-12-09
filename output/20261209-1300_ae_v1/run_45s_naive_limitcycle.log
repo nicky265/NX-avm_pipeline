@@ -1,0 +1,105 @@
+[12:24:23.080] [INFO] live camera cfg cam0: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[12:24:23.081] [INFO] live camera cfg cam1: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[12:24:23.081] [INFO] live camera cfg cam2: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[12:24:23.081] [INFO] live camera cfg cam3: node=8 strategy=OldestFirst timeout_ms=3000 ways=8 transfer=1048576
+[12:24:23.558] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[12:24:23.565] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[12:24:23.573] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[12:24:23.574] [INFO] opened MV-CB060-10UC-S [DB3391027] via USB 2-1.4 at 5000 Mbps
+[12:24:24.026] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[12:24:24.036] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[12:24:24.056] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[12:24:24.061] [INFO] opened MV-CB060-10UC-S [DB3391030] via USB 2-1.3 at 5000 Mbps
+[12:24:24.592] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[12:24:24.599] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[12:24:24.609] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[12:24:24.613] [INFO] opened MV-CB060-10UC-S [DB3391045] via USB 2-1.1 at 5000 Mbps
+[12:24:25.068] [INFO] ROI requested=1840x1840 offset=(616,104) device=1840x1840 offset=(616,104)
+[12:24:25.080] [WARN] ADCBitDepth ignored: 0x80000004 MV_E_PARAMETER (invalid parameter)
+[12:24:25.097] [WARN] GammaEnable ignored: 0x80000106 MV_E_GC_ACCESS (GenICam access error)
+[12:24:25.104] [INFO] opened MV-CB060-10UC-S [DB3391073] via USB 2-1.2 at 5000 Mbps
+[12:24:25.108] [INFO] live grab mode=raw (Camera::grabRaw, zero-copy) watchdog_soft_reconnect=on
+[12:24:25.125] [INFO] capture thread cam0 (DB3391027) opened; device tick hz=0 (regression fallback)
+[12:24:25.150] [INFO] capture thread cam1 (DB3391030) opened; device tick hz=0 (regression fallback)
+[12:24:25.165] [INFO] capture thread cam2 (DB3391045) opened; device tick hz=0 (regression fallback)
+[12:24:25.181] [INFO] capture thread cam3 (DB3391073) opened; device tick hz=0 (regression fallback)
+[12:24:25.184] [INFO] AE: runtime exposure/gain writes accepted while streaming (2000 us / 15.0062 dB); master=cam0
+[12:24:25.185] [INFO] AE: writing /home/a1/hik-4/avm_pipeline/output/20261209-1300_ae_v1/ae_log.csv
+[12:24:25.185] [INFO] AE: master/slave enabled; master=cam0 target_luma=90 interval=1500 ms kp=0.35 ki=0.05 exposure=[2000,90000] us gain=[0,24] dB
+GAIN: camera 0 gain_luma=0.971 gain_bgr=(B 0.971, G 0.971, R 0.971) source=gain.json
+GAIN: camera 1 gain_luma=0.851 gain_bgr=(B 0.814, G 0.851, R 0.870) source=gain.json
+GAIN: camera 2 gain_luma=1.039 gain_bgr=(B 1.038, G 1.038, R 1.038) source=gain.json
+GAIN: camera 3 gain_luma=1.030 gain_bgr=(B 1.029, G 1.029, R 1.029) source=gain.json
+*******XOpenDisplay Fail ******* 
+[live] source=camera(4x BayerRG8 1840x1840 @ 10.000000 fps, free-run) (camera) stitch=gpu display=mjpeg size=1840x1840 -> 3072x768
+[12:24:26.761] [INFO] AE: p50=1 sat=0.030% expo=3300.000us gain=15.006dB ev=+0.500 write=22.6ms fps=39.3 means=[2.1 3.3 2.7 1]
+[watchdog] skew_p95: skew p95 59.00ms > 20.00ms
+[12:24:28.237] [INFO] AE: p50=3 sat=0.034% expo=5400.000us gain=15.114dB ev=+0.500 write=16.1ms fps=39.9 means=[3.9 5.5 4.3 1.9]
+[12:24:29.792] [INFO] AE: p50=4 sat=0.049% expo=8900.000us gain=15.114dB ev=+0.500 write=61.2ms fps=40.1 means=[6.8 8.6 7.2 3.3]
+[watchdog] health_storm: storm camera health: cam0 fps 9.97 < 18.00 (5.0s window); cam1 fps 9.97 < 18.00 (5.0s window); cam2 fps 9.97 < 18.00 (5.0s window); cam3 fps 9.97 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:24:31.251] [INFO] AE: p50=8 sat=0.191% expo=14700.000us gain=15.114dB ev=+0.500 write=22.8ms fps=40.0 means=[11.1 13.8 11.8 5.7]
+[watchdog] skew_p95: skew p95 58.83ms > 20.00ms
+[12:24:32.814] [INFO] AE: p50=13 sat=0.357% expo=24200.000us gain=15.114dB ev=+0.500 write=55.8ms fps=39.8 means=[18.4 20.9 18.8 9.7]
+[12:24:34.222] [INFO] AE: p50=23 sat=0.699% expo=19200.000us gain=15.114dB ev=-0.230 write=8.1ms fps=40.2 means=[30 35.2 29.3 16.2]
+[watchdog] fps_low: fps 9.92 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 9.99 < 18.00 (5.0s window); cam1 fps 9.99 < 18.00 (5.0s window); cam2 fps 9.99 < 18.00 (5.0s window); cam3 fps 9.99 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:24:35.842] [INFO] AE: p50=19 sat=0.476% expo=31700.000us gain=15.114dB ev=+0.500 write=90.9ms fps=40.0 means=[24.2 29.4 24.1 12.9]
+[12:24:37.320] [INFO] AE: p50=32 sat=0.970% expo=22600.000us gain=15.114dB ev=-0.338 write=63.2ms fps=39.9 means=[39.4 48.2 40 21.9]
+[watchdog] skew_p95: skew p95 58.33ms > 20.00ms
+[12:24:38.837] [INFO] AE: p50=22 sat=0.622% expo=18500.000us gain=15.114dB ev=-0.199 write=70.2ms fps=40.1 means=[28.7 35.1 29.1 15.6]
+[12:24:40.333] [INFO] AE: p50=18 sat=0.456% expo=30500.000us gain=15.114dB ev=+0.500 write=77.7ms fps=40.0 means=[23.7 29 24.1 12.6]
+[watchdog] fps_low: fps 9.75 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 10.01 < 18.00 (5.0s window); cam1 fps 10.01 < 18.00 (5.0s window); cam2 fps 10.01 < 18.00 (5.0s window); cam3 fps 10.01 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:24:41.769] [INFO] AE: p50=31 sat=0.926% expo=22100.000us gain=15.114dB ev=-0.321 write=47.1ms fps=40.0 means=[38.2 47 39.4 21.2]
+[watchdog] skew_p95: skew p95 58.29ms > 20.00ms
+[12:24:43.217] [INFO] AE: p50=22 sat=0.580% expo=18400.000us gain=15.114dB ev=-0.182 write=11.4ms fps=40.0 means=[28.2 34.7 29 15.3]
+[12:24:44.729] [INFO] AE: p50=18 sat=0.448% expo=30300.000us gain=15.114dB ev=+0.500 write=12.2ms fps=40.0 means=[23.6 29.1 24.3 12.6]
+[watchdog] fps_low: fps 9.95 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 9.98 < 18.00 (5.0s window); cam1 fps 9.98 < 18.00 (5.0s window); cam2 fps 9.98 < 18.00 (5.0s window); cam3 fps 9.98 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:24:46.218] [INFO] AE: p50=31 sat=0.915% expo=22100.000us gain=15.114dB ev=-0.316 write=9.7ms fps=40.0 means=[38 46.8 39.3 21.1]
+[12:24:47.730] [INFO] AE: p50=22 sat=0.577% expo=18400.000us gain=15.114dB ev=-0.181 write=12.6ms fps=40.0 means=[28.1 34.7 29 15.3]
+[watchdog] skew_p95: skew p95 58.03ms > 20.00ms
+[12:24:49.229] [INFO] AE: p50=18 sat=0.442% expo=30300.000us gain=15.114dB ev=+0.500 write=16.9ms fps=40.0 means=[23.6 29.1 24.3 12.7]
+[12:24:50.802] [INFO] AE: p50=31 sat=0.913% expo=22100.000us gain=15.114dB ev=-0.315 write=52.3ms fps=40.0 means=[38.1 46.9 39.4 21.2]
+[watchdog] fps_low: fps 9.95 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 10.00 < 18.00 (5.0s window); cam1 fps 10.00 < 18.00 (5.0s window); cam2 fps 10.00 < 18.00 (5.0s window); cam3 fps 10.00 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:24:52.218] [INFO] AE: p50=22 sat=0.563% expo=18500.000us gain=15.114dB ev=-0.175 write=7.8ms fps=40.0 means=[28.2 34.7 29.2 15.3]
+[watchdog] skew_p95: skew p95 57.98ms > 20.00ms
+[12:24:53.726] [INFO] AE: p50=18 sat=0.444% expo=30500.000us gain=15.114dB ev=+0.500 write=9.8ms fps=40.0 means=[23.7 29.4 24.5 12.7]
+[12:24:55.242] [INFO] AE: p50=31 sat=0.921% expo=22200.000us gain=15.114dB ev=-0.318 write=14.9ms fps=39.9 means=[38.3 47.2 39.7 21.3]
+[watchdog] fps_low: fps 9.95 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 9.99 < 18.00 (5.0s window); cam1 fps 9.99 < 18.00 (5.0s window); cam2 fps 9.99 < 18.00 (5.0s window); cam3 fps 9.99 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:24:56.731] [INFO] AE: p50=22 sat=0.560% expo=18700.000us gain=15.114dB ev=-0.174 write=12.5ms fps=40.1 means=[28.4 34.9 29.3 15.4]
+[watchdog] skew_p95: skew p95 57.74ms > 20.00ms
+[12:24:58.229] [INFO] AE: p50=19 sat=0.440% expo=30800.000us gain=15.114dB ev=+0.500 write=11.5ms fps=39.9 means=[24 29.6 24.9 12.9]
+[12:24:59.744] [INFO] AE: p50=31 sat=0.922% expo=22400.000us gain=15.114dB ev=-0.319 write=16.2ms fps=40.1 means=[38.7 47.7 40.2 21.6]
+[watchdog] fps_low: fps 9.92 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 10.01 < 18.00 (5.0s window); cam1 fps 10.01 < 18.00 (5.0s window); cam2 fps 10.01 < 18.00 (5.0s window); cam3 fps 10.01 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:25:01.284] [INFO] AE: p50=22 sat=0.567% expo=18800.000us gain=15.114dB ev=-0.177 write=30.0ms fps=39.9 means=[28.5 35.2 29.5 15.5]
+[12:25:02.861] [INFO] AE: p50=19 sat=0.440% expo=31000.000us gain=15.114dB ev=+0.500 write=74.9ms fps=39.9 means=[24.2 29.9 25.1 13]
+[watchdog] skew_p95: skew p95 57.51ms > 20.00ms
+[12:25:04.294] [INFO] AE: p50=31 sat=0.921% expo=22600.000us gain=15.114dB ev=-0.318 write=59.8ms fps=40.2 means=[38.9 48.2 40.5 21.6]
+[12:25:05.844] [INFO] AE: p50=23 sat=0.569% expo=18900.000us gain=15.114dB ev=-0.178 write=66.7ms fps=39.9 means=[28.8 35.7 29.9 15.8]
+[watchdog] fps_low: fps 9.97 < 18.00 for >= 5.00s
+[watchdog] camera_fps_low: camera 0 fps 10.00 < 18.00 for >= 5.00s
+[watchdog] health_storm: storm camera health: cam0 fps 9.99 < 18.00 (5.0s window); cam1 fps 9.99 < 18.00 (5.0s window); cam2 fps 9.99 < 18.00 (5.0s window); cam3 fps 9.99 < 18.00 (5.0s window); 4 cameras have capture-health reasons
+[12:25:07.286] [INFO] AE: p50=19 sat=0.433% expo=31200.000us gain=15.114dB ev=+0.500 write=36.5ms fps=40.1 means=[24.3 30 25.1 13.1]
+[watchdog] skew_p95: skew p95 57.65ms > 20.00ms
+[12:25:08.729] [INFO] AE: p50=32 sat=0.911% expo=22800.000us gain=15.114dB ev=-0.314 write=8.6ms fps=39.3 means=[39.1 48.4 40.8 21.9]
+[12:25:10.273] [INFO] AE: p50=23 sat=0.577% expo=19000.000us gain=15.114dB ev=-0.181 write=40.5ms fps=40.7 means=[29 36 30.2 15.9]
+
+[summary] frames=451 elapsed=45.12s fps=10.00 pairs_ok=451 pairs_failed=0 dropped=0 timeouts=0
+[summary] camera_frames=451,451,451,451 stitch_failures=0
+[summary] health=storm health_reasons=5 cameras=4
+  capture_age_ms         p50=   0.080  p95=   2.485  p99=   3.909  max=   8.586  mean=   0.329  (n=300)
+  stitch_ms              p50=  19.050  p95=  25.601  p99=  29.406  max=  34.934  mean=  20.166  (n=300)
+  display_ms             p50=   1.433  p95=   7.809  p99=  10.870  max=  11.282  mean=   2.826  (n=300)
+  end_to_end_ms          p50=  22.491  p95=  31.020  p99=  34.362  max=  45.844  mean=  23.338  (n=300)
+  skew_ms                p50=  56.925  p95=  57.730  p99=  57.948  max=  57.972  mean=  56.941  (n=300)
+[summary] stats_json={"elapsed_s":45.122,"frames":451,"pairs_ok":451,"pairs_failed":0,"dropped_display":0,"timeouts":0,"source_dropped":0,"fps":9.995,"capture_age_ms":{"p50":0.080,"p95":2.485,"p99":3.909,"max":8.586,"mean":0.329,"count":300},"stitch_ms":{"p50":19.050,"p95":25.601,"p99":29.406,"max":34.934,"mean":20.166,"count":300},"display_ms":{"p50":1.433,"p95":7.809,"p99":10.870,"max":11.282,"mean":2.826,"count":300},"end_to_end_ms":{"p50":22.491,"p95":31.020,"p99":34.362,"max":45.844,"mean":23.338,"count":300},"skew_ms":{"p50":56.925,"p95":57.730,"p99":57.948,"max":57.972,"mean":56.941,"count":300},"camera_frames":[451,451,451,451],"camera_fps":[9.80,9.80,9.80,9.80],"cameras":[{"index":0,"serial":"DB3391027","frames":446,"fps":10.02,"incomplete":0,"timeouts":0,"reconnects":0,"watchdog_reconnects":0,"grab_errors":0,"incomplete_run":0,"open":true,"failed":false,"last_transport":0,"last_expected":0,"last_complete_age_ms":0.0},{"index":1,"serial":"DB3391030","frames":446,"fps":10.02,"incomplete":0,"timeouts":0,"reconnects":0,"watchdog_reconnects":0,"grab_errors":0,"incomplete_run":0,"open":true,"failed":false,"last_transport":0,"last_expected":0,"last_complete_age_ms":0.0},{"index":2,"serial":"DB3391045","frames":446,"fps":10.02,"incomplete":0,"timeouts":0,"reconnects":0,"watchdog_reconnects":0,"grab_errors":0,"incomplete_run":0,"open":true,"failed":false,"last_transport":0,"last_expected":0,"last_complete_age_ms":0.0},{"index":3,"serial":"DB3391073","frames":446,"fps":10.02,"incomplete":0,"timeouts":0,"reconnects":0,"watchdog_reconnects":0,"grab_errors":0,"incomplete_run":0,"open":true,"failed":false,"last_transport":0,"last_expected":0,"last_complete_age_ms":0.0}],"health":{"state":"storm","reasons":["cam0 fps 10.02 < 18.00 (5.0s window)","cam1 fps 10.02 < 18.00 (5.0s window)","cam2 fps 10.02 < 18.00 (5.0s window)","cam3 fps 10.02 < 18.00 (5.0s window)","4 cameras have capture-health reasons"]},"display_drops_1s":0,"window":300,"system":{"cpu_temp_c":53.31,"gpu_temp_c":50.88,"tj_temp_c":54.03,"gpu_load_pct":0.0},"alerts":["fps_low","camera_fps_low","skew_p95","health_storm"],"alert_count":31,"healthy":false,"watchdog":{"enabled":true,"tick_s":1.0,"thresholds":{"fps_min":18.0,"fps_hold_s":5.0,"camera_fps_min":18.0,"incomplete_pct":1.0,"cam_reconnect_max":3.0,"cam_reconnect_storm":9.0,"open_false_s":2.0,"trunc_hold_s":3.0,"pair_fail_pct":1.0,"skew_p95_ms":20.0,"queue_max":2.0,"e2e_p95_ms":250.0,"temp_max_c":85.0,"stall_s":2.0}},"csv_path":"/home/a1/hik-4/avm_pipeline/output/20261209-1300_ae_v1/live_stats.csv","csv_rows":45}

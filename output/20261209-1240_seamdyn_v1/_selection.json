@@ -1,0 +1,46 @@
+{
+ "frames": [
+  {
+   "kind": "static",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 0
+  },
+  {
+   "kind": "static",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 265
+  },
+  {
+   "kind": "static",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 478
+  },
+  {
+   "kind": "yaw",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 446
+  },
+  {
+   "kind": "ped",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 83
+  },
+  {
+   "kind": "ped",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 353
+  },
+  {
+   "kind": "ped",
+   "clip": "data/20261204-1730_motion_v1",
+   "frame": 467
+  }
+ ],
+ "figures": [
+  "446_static",
+  "446_dyn1",
+  "83_static",
+  "83_dyn1"
+ ],
+ "yaw_threshold_deg_s": 15.0
+}

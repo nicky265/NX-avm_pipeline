@@ -1,0 +1,15 @@
+  frame 0 (static) masks area [0.0, 0.0, 0.0, 0.0]
+frame 0 static took 89.1s (5 rows)
+  frame 265 (static) masks area [0.009, 0.009, 0.0, 0.0]
+frame 265 static took 89.8s (10 rows)
+  frame 478 (static) masks area [0.008, 0.007, 0.001, 0.002]
+frame 478 static took 89.8s (15 rows)
+  frame 446 (yaw) masks area [0.5, 0.252, 0.25, 0.319]
+frame 446 yaw took 89.5s (20 rows)
+  frame 83 (ped) masks area [0.078, 0.096, 0.145, 0.101]
+frame 83 ped took 89.4s (25 rows)
+  frame 353 (ped) masks area [0.271, 0.279, 0.225, 0.167]
+frame 353 ped took 87.2s (30 rows)
+  frame 467 (ped) masks area [0.276, 0.174, 0.089, 0.202]
+frame 467 ped took 88.6s (35 rows)
+done 625.6 s

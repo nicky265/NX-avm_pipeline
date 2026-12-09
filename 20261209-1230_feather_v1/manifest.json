@@ -1,0 +1,114 @@
+{
+ "run_id": "20261209-1230_feather_v1",
+ "tech": "feather",
+ "version": 1,
+ "created": "2026-12-09T12:30+08:00",
+ "purpose": "双档羽化：静止用 N=16（硬缝、静态指标最优），运动用 N=32（吸收 87 ms skew 造成的刀口）。两套权重共享同一几何/LUT/缝/增益，运行时按帧间运动量切换。",
+ "feather_px": {
+  "rest": 16,
+  "motion": 32
+ },
+ "canvas": {
+  "width": 3072,
+  "height": 768,
+  "focal_px": 488.9239851783025,
+  "px_per_deg": 8.533333,
+  "vfov_deg": 38.146,
+  "seam_order": [
+   "cam2",
+   "cam1",
+   "cam0",
+   "cam3"
+  ],
+  "seam_x_deg": {
+   "1-0": 315.22,
+   "0-3": 45.31,
+   "3-2": 135.14,
+   "2-1": 225.05
+  }
+ },
+ "provenance": {
+  "base_run": "20261204-2200_alt1n16_v1",
+  "rest_weights": "20261204-2200_alt1n16_v1/camera_k/weight.bin (N=16, 逐字节一致)",
+  "motion_weights": "output/20261204-1725_seamgain32_v1/camera_k/weight.bin (N=32, 逐字节一致)",
+  "geometry": "avm_pipeline/20261204-1405_geom_v1",
+  "gain": "avm_pipeline/20261204-1512_gain_v1",
+  "seam": "avm_pipeline/output/20261204-1527_seamgain_v1 (re-solved on gained images)"
+ },
+ "structural_checks": {
+  "rest": {
+   "max_abs_sum_w_minus_1": 0.0,
+   "holes": 0,
+   "weight_pos_but_map_neg": 0,
+   "coverage_px": 2359296,
+   "coverage_frac": 1.0
+  },
+  "motion": {
+   "max_abs_sum_w_minus_1": 0.0,
+   "holes": 0,
+   "weight_pos_but_map_neg": 0,
+   "coverage_px": 2359296,
+   "coverage_frac": 1.0
+  },
+  "max_abs_weight_diff_rest_vs_motion": 0.25,
+  "lut_byte_identical_to": "20261204-2200_alt1n16_v1"
+ },
+ "files": {
+  "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+  "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+  "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+  "camera_0/weight.bin": "sha256:e0b0e06555c5d20d4ad578b920477ef5e7619834ac0aa6c7ce952e1b1abc1317",
+  "camera_0/weight_motion.bin": "sha256:9d625c1d0809610fda7aa1aa59328e0b804d346e5d4da02adfd0c1f66c792c45",
+  "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+  "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+  "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+  "camera_1/weight.bin": "sha256:163d35c06124b7a1189fe6f2a8d50e32a1032187a5d04f40b8124fa010edc23e",
+  "camera_1/weight_motion.bin": "sha256:50bf5d8ad8fc7a77399d236d58054dbc82dbb7a02f1e0276c4b04e18b0a0d985",
+  "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+  "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+  "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+  "camera_2/weight.bin": "sha256:c050ee5bcd3d40f36ef3b6c83279a5238a282926d444268bd9ad10c4380ef0b8",
+  "camera_2/weight_motion.bin": "sha256:a30bed92375ebbb425dcd1b248471cf80b00a791cab581b6c6c952903b4064a2",
+  "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+  "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+  "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+  "camera_3/weight.bin": "sha256:e01c8a1e3bebe7bbcc479a1723ac7ca23fec8ee13203f899b110dc2ad6445840",
+  "camera_3/weight_motion.bin": "sha256:eef1cb3b8a54a240c82c9edf93e293f131e3eb252ef63698e3212028deeba612",
+  "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "seam.json": "sha256:cf86b7e8a91f4f07a402fd4b9c4a43309a0779d401bacba7ec581127593f5252",
+  "seam_paths.npy": "sha256:1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0"
+ },
+ "checksums": {
+  "camera_0/extrinsics.yml": "sha256:e7f42e272295b10872f01aba6584bd3d04b20e5966d7e012708609d37b39dd8e",
+  "camera_0/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_0/intrinsics.yml": "sha256:bf0ea507978e8056879fb71a9f7c1e8b8243beb6ac9f4c4f334422f4574fbe6c",
+  "camera_0/lut.bin": "sha256:5417e04b3f7d10ebd62e2fd6dd56268cac2f692ebbfee04872d5254b2d65713b",
+  "camera_0/weight.bin": "sha256:e0b0e06555c5d20d4ad578b920477ef5e7619834ac0aa6c7ce952e1b1abc1317",
+  "camera_0/weight_motion.bin": "sha256:9d625c1d0809610fda7aa1aa59328e0b804d346e5d4da02adfd0c1f66c792c45",
+  "camera_1/extrinsics.yml": "sha256:c9e293303418e97698156d16ea45ee704d45212e9c26333f9bbb61bcb1fcbbd0",
+  "camera_1/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_1/intrinsics.yml": "sha256:3fe0b00b644aea860bc71483a9bf3acf757513a1b75636ea867b3d8b02bb48b0",
+  "camera_1/lut.bin": "sha256:b211adc8d55e78c868e202cf42547eba46573b21b3cd85bba5c6a9c3c5898f2e",
+  "camera_1/weight.bin": "sha256:163d35c06124b7a1189fe6f2a8d50e32a1032187a5d04f40b8124fa010edc23e",
+  "camera_1/weight_motion.bin": "sha256:50bf5d8ad8fc7a77399d236d58054dbc82dbb7a02f1e0276c4b04e18b0a0d985",
+  "camera_2/extrinsics.yml": "sha256:54aba8e7a6cffbf4d8b296d4a7a4c02861cb06a7b72c96bc3ed21c8dbc1fb3bb",
+  "camera_2/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_2/intrinsics.yml": "sha256:2a7f7535a84798253eeb3394dbc70fc1440178415a7995a6998b200288317248",
+  "camera_2/lut.bin": "sha256:12ff168b7fe65ae6cb32fb7ddbf0bac33b6cb2b4b955e605039d796a54f458fd",
+  "camera_2/weight.bin": "sha256:c050ee5bcd3d40f36ef3b6c83279a5238a282926d444268bd9ad10c4380ef0b8",
+  "camera_2/weight_motion.bin": "sha256:a30bed92375ebbb425dcd1b248471cf80b00a791cab581b6c6c952903b4064a2",
+  "camera_3/extrinsics.yml": "sha256:5b8d9c872b38d34954762dd96f2f80bc8b2a265ecabea2fc0d27b05752e3937b",
+  "camera_3/gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "camera_3/intrinsics.yml": "sha256:78624dd67d39fc44c3c4886cdddac6bad01408c425adeb18600e7d2238c0dbe1",
+  "camera_3/lut.bin": "sha256:50ec8a8389ebb98ac0df80ea22646449e4e4529aac04e6cca0a5cf3a240c12ed",
+  "camera_3/weight.bin": "sha256:e01c8a1e3bebe7bbcc479a1723ac7ca23fec8ee13203f899b110dc2ad6445840",
+  "camera_3/weight_motion.bin": "sha256:eef1cb3b8a54a240c82c9edf93e293f131e3eb252ef63698e3212028deeba612",
+  "gain.json": "sha256:4732f0ef0f83daf3f1f97481b2fcf1aea10e64c7e0681ecf77a589415d4b934b",
+  "seam.json": "sha256:cf86b7e8a91f4f07a402fd4b9c4a43309a0779d401bacba7ec581127593f5252",
+  "seam_paths.npy": "sha256:1ca644139e002ee46b9bff2f9f47a99772ecf267f82ed7879ebc8257b56cecc0"
+ }
+}

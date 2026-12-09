@@ -1,0 +1,47 @@
+{
+  "what": "motion-aware global AE, exposure-first->gain-first round",
+  "when": "2026-12-09 12:55-13:03 +08:00",
+  "config": "hik-quad_gpu/config/live-avm-ae-3072x768.json (exposure_max 25000us, gain_max 23.5dB, motion_aware 15000us/recover 20)",
+  "room_note": "room brightness dropped vs the 12:40 run; 25ms+23.5dB now yields p50 72 (needs ~31ms for 90)",
+  "static_30s": {
+    "p50_start": 15.0,
+    "p50_hold": 71.0,
+    "expo_us": 25000.0,
+    "gain_db": 23.5,
+    "sat_pct": 3.43,
+    "asleep_at_s": 1.5,
+    "fps_min": 9.9641,
+    "write_ms_median": 0.0
+  },
+  "dropped_0": true,
+  "timeouts_0": true,
+  "four_route_spread_db": {
+    "before_15000us_15dB": 7.5,
+    "static_25000us_23.5dB": 6.4,
+    "motion_15000us_23.5dB": 6.76
+  },
+  "edge_and_noise": {
+    "static_25ms": {
+      "edge_10_90_equiv_px": 2.31,
+      "sim_smear_px": 5.36,
+      "edge_rotating_equiv_px": 5.11,
+      "predicted_rotating_px": 4.91
+    },
+    "motion_15ms": {
+      "edge_10_90_equiv_px": 2.4,
+      "sim_smear_px": 3.21,
+      "edge_rotating_equiv_px": 3.49,
+      "predicted_rotating_px": 3.51
+    }
+  },
+  "motion_path": "unit test + controller logic (blocked by gain headroom in this room); no real rack movement was induced in the 30-min window",
+  "files": [
+    "run_30s_static_fixed.log",
+    "ae_log_static30.csv",
+    "live_stats_static30.csv",
+    "ae_static_curve.png",
+    "cap25000/",
+    "cap15000/",
+    "ae_metrics.json"
+  ]
+}

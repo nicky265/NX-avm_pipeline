@@ -25,3 +25,9 @@ __pycache__/
 
 # 局部临时
 /tmp/
+
+# AE 原始抓帧（可重拍，293 MB）
+/output/20261209-1300_ae_v1/cap*/
+/output/20261209-1520_ae_motionaggr_v1/cap*/
+/output/*/replay_*/
+/20261209-1520_ae_motionaggr_v1/camera_*/raw*/

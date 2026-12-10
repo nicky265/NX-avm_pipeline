@@ -1,0 +1,189 @@
+{
+ "id": "20261210-1450_seamgpu_v1",
+ "title": "逐帧求缝上 GPU 的独立耗时原型（不接入运行时）",
+ "created": "2026-12-10T14:50+08:00",
+ "status": "complete",
+ "kind": "evaluation_prototype",
+ "question": "如果每帧在线求缝、且放在 GPU 上，要多少 ms？",
+ "answer": "1/4 网格端到端 1.51 ms（p50，p95 1.53）：A remap 0.575 + B 代价图 0.556 + C DP 0.304 + 滤波 0.037 + 偏移表 0.013。1/2 网格 4.03 ms，1/1 网格 13.35 ms。接入现有单遍 remap 后净增约 +0.35 ms/帧（DP+滤波+偏移表，6KB 偏移表零上传）；A 段可并入既有融合 pass 归零。",
+ "hardware": {
+  "name": "Orin",
+  "cc": "8.7",
+  "sm": 4,
+  "mem_gb": 7.8,
+  "cuda": "13.2",
+  "nvidia_smi": "util/mem 在 iGPU 上为 N/A；改用 /sys/devices/platform/gpu.0/load + tegrastats"
+ },
+ "bench": {
+  "dir": "../../tools/seam_gpu_proto",
+  "binary": {
+   "path": "../../tools/seam_gpu_proto/build/seam_gpu_bench",
+   "sha256": "2c33aac1a3027b9e892e49dca3429be6aae267eada309d2205753cf674c7e060",
+   "bytes": 1209040
+  },
+  "sources": {
+   "bench.cu": {
+    "path": "../../tools/seam_gpu_proto/bench.cu",
+    "sha256": "1344593a1336e87ba8e6a8a0fbba60a6a10e8ac4b1642d8b1384e0022fb4b731",
+    "bytes": 46808
+   },
+   "CMakeLists.txt": {
+    "path": "../../tools/seam_gpu_proto/CMakeLists.txt",
+    "sha256": "52e4a8dac7271f74faa947059a73399215150417816e62a6a0856cdc6bd15feb",
+    "bytes": 408
+   },
+   "prep_inputs.py": {
+    "path": "../../tools/seam_gpu_proto/prep_inputs.py",
+    "sha256": "4e5a04866d98648fa2873cb75b198f2be163ffd727d394dbb79c200ddf5f98d3",
+    "bytes": 10324
+   },
+   "report.py": {
+    "path": "../../tools/seam_gpu_proto/report.py",
+    "sha256": "b5aa58258bc0bc44690d940fc3de962f5d2cd7897bd299a30e03625eff33aecb",
+    "bytes": 7272
+   },
+   "README.md": {
+    "path": "../../tools/seam_gpu_proto/README.md",
+    "sha256": "23175f7ad98deec6c1b47652e52ec80642303931edccd831ca1617fc98da43e5",
+    "bytes": 3784
+   }
+  },
+  "build": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc && cmake --build build -j4"
+ },
+ "inputs": {
+  "lut": {
+   "path": "../../../20261204-1405_geom_v1",
+   "note": "camera_{k}/lut.bin PLUT, 3072x768 mapx+mapy"
+  },
+  "frames": {
+   "path": "../../../../hik-quad_gpu/data/audit-1840",
+   "note": "cam{0..3}.png 1840x1840 BGR"
+  },
+  "seam_paths": {
+   "path": "../../../20261204-2200_alt1n16_v1/seam_paths.npy",
+   "note": "(768,4) 静态 x_eq, 列序 [(0,3),(3,2),(2,1),(1,0)]"
+  },
+  "prep_output": {
+   "path": "/tmp/seamgpu",
+   "note": "prep_inputs.py 生成的 .f32/.u8/.i32 中间文件（约 200MB，未入库）"
+  },
+  "reference_impl": {
+   "path": "../../../src/seam.py",
+   "note": "solve_seam，未修改，直接 import 作对照"
+  }
+ },
+ "grids": {
+  "N4": {
+   "h": 192,
+   "w": 768,
+   "corridor": 24,
+   "wmax": 49
+  },
+  "N2": {
+   "h": 384,
+   "w": 1536,
+   "corridor": 48,
+   "wmax": 97
+  },
+  "N1": {
+   "h": 768,
+   "w": 3072,
+   "corridor": 96,
+   "wmax": 193
+  }
+ },
+ "timing_ms_p50": {
+  "N4": {
+   "A_remap": 0.575,
+   "B_abs": 0.052,
+   "B_grad": 0.556,
+   "C_dp": 0.304,
+   "C_dp_1warp": 0.533,
+   "C_filter": 0.037,
+   "D_offsets": 0.013,
+   "D_bandw16": 0.114,
+   "E2E": 1.512,
+   "E2E_1seam": 1.139
+  },
+  "N2": {
+   "A_remap": 1.282,
+   "B_abs": 0.104,
+   "B_grad": 1.749,
+   "C_dp": 0.603,
+   "C_dp_1warp": 1.174,
+   "C_filter": 0.066,
+   "D_offsets": 0.02,
+   "E2E": 4.035,
+   "E2E_1seam": 3.205
+  },
+  "N1": {
+   "A_remap": 5.095,
+   "B_abs": 0.353,
+   "B_grad": 5.811,
+   "C_dp": 2.291,
+   "C_dp_1warp": 7.29,
+   "C_filter": 0.104,
+   "D_offsets": 0.02,
+   "E2E": 13.349
+  },
+  "upload": {
+   "6KB_int16_pinned": 0.011,
+   "6KB_int16_pageable": 0.011,
+   "37.7MB_float_pinned": 2.196,
+   "37.7MB_float_pageable": 5.04
+  }
+ },
+ "parity": {
+  "deep": "见 *_parity.md",
+  "N4": "4 缝两变体路径 0/192 行不一致，最大偏差 6e-5 行",
+  "N2": "0/384 行，≤1.2e-4",
+  "N1": "abs 0/768；grad 仅 seam2 有 15/768 行差 1px（并列最优，允许 ±1）",
+  "stage_B": "GPU 代价图 vs CPU 最大 0.037（p5/p95 直方图量化）",
+  "stage_A": "tex2D vs cv2.remap 最大 1.8–3.6 灰阶，0.16–0.25% 像素 >0.5（cv2 5-bit 定点插值）"
+ },
+ "findings": [
+  "DP 是行间串行链，1/4 与 1/2 网格都是 ~1.57 µs/行（走廊 49/97 列都只需一波线程）；1/1 网格 193 列两波 → 2.98 µs/行。",
+  "DP 占用 1 block/SM × 4 SM、2–4 warp/SM（约 3–6%），4 条缝 = 4 条并行链就是这个问题的上界；warp/缝（4 缝挤 1 SM）慢 1.75×。",
+  "只算 |Ia−Ib| 比 0.4Êc+0.4Êg 快 10 倍，但路径平均差 5–10 网格像素（1/1 最大 94 px）→ 梯度项不能省。",
+  "全分辨率权重 37.7MB：pinned 上传 2.2 ms 不可取；GPU 带内重写只要 0.114 ms 且零上传；更好的做法是改用 6KB int16 偏移表在 blend kernel 里现算权重，顺带省掉每帧 37.7MB 的权重读。"
+ ],
+ "artifacts": {
+  "20261210-1450_seamgpu_v1_arch.png": {
+   "path": "20261210-1450_seamgpu_v1_arch.png",
+   "sha256": "3dc37407390ad7406d29432c390ac01e361a364f1c3ec981b502ee8ce2dcd9b6",
+   "bytes": 120387
+  },
+  "20261210-1450_seamgpu_v1_parity.csv": {
+   "path": "20261210-1450_seamgpu_v1_parity.csv",
+   "sha256": "7aaf2f76356fb94b8f442c6b7a78881aec7d28cead51859b29dea0951c5207d9",
+   "bytes": 3063
+  },
+  "20261210-1450_seamgpu_v1_parity.md": {
+   "path": "20261210-1450_seamgpu_v1_parity.md",
+   "sha256": "fbc917e289e9fbe7bedc04befb93b9b051ffd806e98747f740f87842d80ab320",
+   "bytes": 4413
+  },
+  "20261210-1450_seamgpu_v1_report.md": {
+   "path": "20261210-1450_seamgpu_v1_report.md",
+   "sha256": "0762873b58ec0899a129e1da6c6e3e0586ab8dd6725f29626b22b7a839e3cb3a",
+   "bytes": 8345
+  },
+  "20261210-1450_seamgpu_v1_timing.csv": {
+   "path": "20261210-1450_seamgpu_v1_timing.csv",
+   "sha256": "e7dfd3781ca6cea1ad51075d3d893fb962edead9a03410c70271ba0a00388758",
+   "bytes": 11797
+  },
+  "README.md": {
+   "path": "README.md",
+   "sha256": "e222bd1d456b703cffd1f2757664a71ec53f35ff0055968a7d5242951111e5a6",
+   "bytes": 2553
+  }
+ },
+ "constraints_respected": [
+  "未修改 hik-quad_gpu/",
+  "未修改 Calibration/",
+  "未修改已有 run / latest.json",
+  "未修改 avm_pipeline/src/*.py（只 import seam.py）"
+ ],
+ "rerun": "python3 prep_inputs.py && cmake --build build -j4 && ./build/seam_gpu_bench --dir /tmp/seamgpu --mode parity --scales 4,2,1 && ./build/seam_gpu_bench --dir /tmp/seamgpu --mode bench --scales 4,2 --iters 50 && python3 report.py"
+}

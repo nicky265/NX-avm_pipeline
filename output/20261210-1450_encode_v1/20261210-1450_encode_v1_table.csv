@@ -1,0 +1,14 @@
+rank,scheme,ms_p50,ms_p95,jpeg_bytes,mbps_at_10fps,quality_or_params,client_compat_impact,dev_cost,notes
+1,1. nvJPEG GPU encode 4:2:0 q80,4.80,4.97,204521,16.36,"q80, 4:2:0, nvjpegEncBackend GPU",none (still JPEG/MJPEG),"medium: +libnvjpeg, keep frame on GPU",includes H2D of 7.0 MB BGR; encode-only ~4.3 ms; hardware encoder backend unavailable (ARCH_MISMATCH)
+2,2. GStreamer nvjpegenc q80 (NVJPG HW),3.6*,-,184406,14.75,"q80, NVJPG hardware",none (still JPEG),medium: +GStreamer pipeline in encoder thread,encode-only = 559 ms/100 frames minus 195 ms/100 I/O; sysmem I420 input
+3,3. downscale 1536x384 + q80 4:2:0,5.97,6.40,63317,5.07,"q80, 4:2:0, cv::resize INTER_AREA 2x","none (same JPEG size/shape, softer)","low: 3 lines, client untouched",includes resize 0.90 ms; 4x fewer pixels
+4,4. 2-strip parallel imencode q80,10.54,12.03,207449,16.60,"q80, 4:2:0, 2 threads",MUST stitch 2 JPEGs client-side (canvas),"medium: split+join, client change",bytes +0.1%%; 4-strip gave 11.0 ms (no further gain under load)
+5,5. cv::imencode q75 4:2:0 single thread,19.52,19.64,174293,13.94,"q75, 4:2:0 (libjpeg default)",none,trivial: change quality 80->75,"same encoder, -2.0 ms and -16%% bytes vs q80; PSNR 39.75 vs 40.22"
+6,6. cv::imencode q80 4:2:0 single thread,19.90,19.98,206643,16.53,"q80, 4:2:0",none,trivial: set sampling factor,current live quality (config jpeg_quality=80)
+7,7. baseline cv::imencode q82 BGRX,21.55,29.84,223780,17.90,"q82, 4:2:0, CV_8UC4 input",none,zero (current code),reproduces /status encode_ms p50 22.0
+8,8. downscale 2048x512 + q80 4:2:0,22.94,33.16,97833,7.83,"q80, 4:2:0, resize 1.5x",none (softer),low,worse than baseline: 1.5x INTER_AREA hits slow non-integer path (11.5 ms)
+9,9. q75 4:2:2,23.50,23.92,187304,14.98,"q75, 4:2:2",none,trivial,slower AND bigger than 4:2:0
+10,10. q75 4:1:1,25.45,27.44,173429,13.87,"q75, 4:1:1",none,trivial,"slower, no real byte win"
+11,11. q80 4:4:4,32.76,36.29,259306,20.74,"q80, 4:4:4",none,trivial,"+52%% time, +25%% bytes"
+12,12. q75 4:2:0 + optimize huffman,28.65,29.32,165005,13.20,"q75, 4:2:0, OPTIMIZE on",none,trivial,"-10 ms is faster, -5%% bytes; not worth it for speed"
+13,13. q80 progressive,68.94,69.71,195755,15.66,"q80, progressive",needs progressive-capable decoder (fine in browsers),trivial,"4x slower, do not use"

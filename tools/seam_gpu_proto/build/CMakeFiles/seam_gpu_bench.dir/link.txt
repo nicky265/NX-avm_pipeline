@@ -1,0 +1,1 @@
+/usr/bin/g++ @CMakeFiles/seam_gpu_bench.dir/objects1.rsp -o seam_gpu_bench @CMakeFiles/seam_gpu_bench.dir/linkLibs.rsp -L"/usr/local/cuda/targets/sbsa-linux/lib/stubs" -L"/usr/local/cuda/targets/sbsa-linux/lib"

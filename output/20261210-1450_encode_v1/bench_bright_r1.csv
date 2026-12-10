@@ -1,0 +1,26 @@
+variant,frame,ms_p50,ms_p95,ms_mean,bytes,mbps10,fps_capacity,notes
+cv_q82_bgrx,bright,22.252,23.212,22.380,223780,17.90,44.941,"quality=82 sampling=0x0; baseline: current code path, CV_8UC4 input"
+cv_q82_bgr,bright,21.160,23.686,21.590,223780,17.90,47.260,quality=82 sampling=0x0; baseline fused after BGRA->BGR cvtColor
+cv_q80_bgrx,bright,21.929,25.425,22.477,206643,16.53,45.602,quality=80 sampling=0x0
+cv_q80_bgr,bright,20.544,21.164,20.606,206643,16.53,48.675,quality=80 sampling=0x0; live config default quality
+cv_q82_bgr_opt,bright,30.839,34.690,31.279,214710,17.18,32.427,quality=82 sampling=0x0; optimize huffman ON
+cv_q80_bgr_prog,bright,68.874,69.322,69.713,195755,15.66,14.519,quality=80 sampling=0x0; progressive
+cv_q80_bgr_420,bright,19.790,20.087,19.822,206643,16.53,50.530,quality=80 sampling=0x221111; IMWRITE_JPEG_SAMPLING_FACTOR=0x221111 (4:2:0)
+cv_q75_bgr,bright,19.475,19.847,19.512,174293,13.94,51.347,quality=75 sampling=0x0
+cv_q75_bgr_420,bright,19.468,19.863,19.628,174293,13.94,51.366,quality=75 sampling=0x221111; Q75 4:2:0
+cv_q75_bgr_422,bright,23.519,23.788,23.525,187304,14.98,42.519,quality=75 sampling=0x211111; 0x211111 (4:2:2)
+cv_q75_bgr_411,bright,25.367,25.515,25.375,173429,13.87,39.421,quality=75 sampling=0x411111; 0x411111 (4:1:1)
+cv_q80_bgr_444,bright,32.135,32.447,32.165,259306,20.74,31.119,quality=80 sampling=0x111111; 0x111111 (4:4:4)
+cv_q75_bgr_420_opt,bright,28.895,29.141,29.046,165005,13.20,34.608,quality=75 sampling=0x221111; Q75 4:2:0 + optimize
+cv_q80_bgr_420_r2048,bright,8.894,8.978,8.911,97833,7.83,112.438,quality=80 sampling=0x0; resize INTER_AREA 2048x512 then encode
+cv_q80_bgr_420_r1536,bright,5.126,9.204,5.801,63317,5.07,195.086,quality=80 sampling=0x0; resize INTER_AREA 1536x384 then encode
+cv_q80_bgr_420_t2,bright,10.729,11.593,10.954,207449,16.60,93.207,"quality=80 sampling=0x0; 2 strips encoded in parallel, client must stitch"
+cv_q80_bgr_420_t4,bright,11.046,12.521,11.145,208865,16.71,90.528,"quality=80 sampling=0x0; 4 strips encoded in parallel, client must stitch"
+cv_resize_only_2048,bright,14.650,19.539,14.936,0,0.00,68.259,"cv::resize INTER_AREA 3072x768->2048x512, no encode"
+cv_resize_only_1536,bright,1.340,9.345,2.444,0,0.00,746.500,"cv::resize INTER_AREA 3072x768->1536x384, no encode"
+cv_cvtcolor_bgra2bgr,bright,2.182,7.475,3.099,0,0.00,458.381,host conversion 3072x768 4ch->3ch
+nvjpeg,bright,,,,,,,unavailable: nvjpegEncoderStateCreateWithBackend(hardware): ARCH_MISMATCH
+nvjpeg,bright,,,,,,,unavailable: nvjpegEncoderStateCreateWithBackend(hardware): ARCH_MISMATCH
+nvjpeg,bright,,,,,,,unavailable: nvjpegEncoderStateCreateWithBackend(hardware): ARCH_MISMATCH
+nvjpeg_gpu_q80_420,bright,4.776,4.854,4.821,204521,16.36,209.392,GPU (CUDA) JPEG encoder, 4:2:0, incl H2D; backend=gpu; encode+retrieve only p50=4.310375 p95=4.365449; H2D p50=0.465004
+cuda_d2h_bgra_3072x768,bright,0.584,0.645,0.708,0,0.00,1713.320,pinned D2H of 9.4MB CV_8UC4 frame (readback cost avoided by on-GPU encode)

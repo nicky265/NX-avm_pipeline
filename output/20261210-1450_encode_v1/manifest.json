@@ -1,0 +1,43 @@
+{
+  "run": "20261210-1450_encode_v1",
+  "created": "2026-12-10T14:45:00+08:00",
+  "purpose": "Measure how far the 22 ms MJPEG encode on 3072x768 BGRX can be reduced; no runtime source modified.",
+  "host": {
+    "board": "Jetson Orin NX",
+    "cpu": "4x Cortex-A78AE",
+    "cuda": "13.2",
+    "opencv_runtime": "4.8.0 (hik_quad_live links libopencv_core.so.408)",
+    "python_cv2": "4.6.0",
+    "load_avg_during": "8.3-9.6 (4 cores; DSH host process pegged ~3.5 cores)"
+  },
+  "input_frame": {
+    "file": "avm_pipeline/output/20261204-1400_base_v1/20261204-1400_base_v1_pano_ramp8_audit1840.png",
+    "size": "3072x768",
+    "mean_brightness": 94.1,
+    "note": "stored bright panorama; content-dependent byte sizes"
+  },
+  "bench_source": "avm_pipeline/tools/encode_bench/main.cpp",
+  "results": {
+    "cv_and_nvjpeg": "bench_bright_r4.csv",
+    "raw_runs": [
+      "bench_bright_r1.csv",
+      "bench_bright_r2.csv",
+      "bench_bright_r3.csv",
+      "bench_bright_r4.csv"
+    ],
+    "gstreamer": "gst_results.json",
+    "table": "20261210-1450_encode_v1_table.csv"
+  },
+  "artifacts": [
+    "20261210-1450_encode_v1_report.md",
+    "20261210-1450_encode_v1_quality_ab.png"
+  ],
+  "constraints_respected": [
+    "no commit",
+    "hik-quad_gpu source untouched",
+    "Calibration/ untouched",
+    "avm_pipeline existing runs untouched",
+    "latest.json untouched",
+    "no ports 8080/8090/8093 used"
+  ]
+}

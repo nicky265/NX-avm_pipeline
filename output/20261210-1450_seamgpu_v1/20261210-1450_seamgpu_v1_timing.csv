@@ -1,0 +1,134 @@
+scale_N,grid_h,grid_w,stage,label,seams,p50_ms,p95_ms,iters,note,run
+4,192,768,A_remap,A remap 1/N grey (4 cams),4,0.5749,0.5829,50,4 cams tex2D bilinear,run1
+4,192,768,B_abs,B cost |Ia-Ib|,4,0.0517,0.0601,50,|Ia-Ib| raw,run1
+4,192,768,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,4,0.5557,0.5627,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run1
+4,192,768,C_dp,C DP (block/seam),4,0.3037,0.3091,50,"one block per seam, 1 row/step",run1
+4,192,768,C_filter,C median9+MA9+clip,4,0.0371,0.0416,50,median9 + MA9 + clip,run1
+4,192,768,C_dp_filter,C DP+filter,4,0.3353,0.3423,50,DP + filter,run1
+4,192,768,B_abs,B cost |Ia-Ib|,1,0.0188,0.0213,50,|Ia-Ib| raw,run1
+4,192,768,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,1,0.2479,0.2569,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run1
+4,192,768,C_dp,C DP (block/seam),1,0.2857,0.2910,50,"one block per seam, 1 row/step",run1
+4,192,768,C_filter,C median9+MA9+clip,1,0.0358,0.0395,50,median9 + MA9 + clip,run1
+4,192,768,C_dp_filter,C DP+filter,1,0.3163,0.3196,50,DP + filter,run1
+4,192,768,D_offsets,D int16 offsets 768x4,4,0.0131,0.0145,50,768x4 int16 table,run1
+4,192,768,D_bandw,D band feather weights,4,0.0435,0.0444,50,band-rewrite 4x3072x768,run1
+4,192,768,D_fullw,D full feather fill,4,0.8836,0.8876,50,full fill 4x3072x768,run1
+4,192,768,U_off_pin,upload 6KB int16 pinned,4,0.0109,0.0130,50,6KB pinned H2D,run1
+4,192,768,U_off_page,upload 6KB int16 pageable,4,0.0109,0.0118,50,6KB pageable H2D,run1
+4,192,768,U_w_pin,upload 37.7MB weights pinned,4,2.1964,2.2117,50,37.7MB pinned H2D,run1
+4,192,768,U_w_page,upload 37.7MB weights pageable,4,5.7365,7.2783,50,37.7MB pageable H2D,run1
+4,192,768,E2E,end-to-end (block DP),4,1.5117,1.5280,50,A+B_grad+C_dp+C_filter+D_offsets,run1
+4,192,768,E2E_1seam,end-to-end (1 seam only),1,1.1392,1.1521,50,"same, only seam 0",run1
+2,384,1536,A_remap,A remap 1/N grey (4 cams),4,1.2825,1.2921,50,4 cams tex2D bilinear,run1
+2,384,1536,B_abs,B cost |Ia-Ib|,4,0.1043,0.1084,50,|Ia-Ib| raw,run1
+2,384,1536,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,4,1.7495,1.7638,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run1
+2,384,1536,C_dp,C DP (block/seam),4,0.6027,0.6129,50,"one block per seam, 1 row/step",run1
+2,384,1536,C_filter,C median9+MA9+clip,4,0.0665,0.0689,50,median9 + MA9 + clip,run1
+2,384,1536,C_dp_filter,C DP+filter,4,0.6540,0.6677,50,DP + filter,run1
+2,384,1536,B_abs,B cost |Ia-Ib|,1,0.0306,0.0338,50,|Ia-Ib| raw,run1
+2,384,1536,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,1,0.8202,1.3530,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run1
+2,384,1536,C_dp,C DP (block/seam),1,0.5933,0.6058,50,"one block per seam, 1 row/step",run1
+2,384,1536,C_filter,C median9+MA9+clip,1,0.0588,0.0688,50,median9 + MA9 + clip,run1
+2,384,1536,C_dp_filter,C DP+filter,1,0.6432,0.6498,50,DP + filter,run1
+2,384,1536,D_offsets,D int16 offsets 768x4,4,0.0203,0.0215,50,768x4 int16 table,run1
+2,384,1536,D_bandw,D band feather weights,4,0.0673,0.0682,50,band-rewrite 4x3072x768,run1
+2,384,1536,D_fullw,D full feather fill,4,0.8902,0.9111,50,full fill 4x3072x768,run1
+2,384,1536,U_off_pin,upload 6KB int16 pinned,4,0.0095,0.0106,50,6KB pinned H2D,run1
+2,384,1536,U_off_page,upload 6KB int16 pageable,4,0.0096,0.0110,50,6KB pageable H2D,run1
+2,384,1536,U_w_pin,upload 37.7MB weights pinned,4,2.1938,2.2041,50,37.7MB pinned H2D,run1
+2,384,1536,U_w_page,upload 37.7MB weights pageable,4,5.2579,7.0476,50,37.7MB pageable H2D,run1
+2,384,1536,E2E,end-to-end (block DP),4,4.0349,4.0542,50,A+B_grad+C_dp+C_filter+D_offsets,run1
+2,384,1536,E2E_1seam,end-to-end (1 seam only),1,3.2052,3.2576,50,"same, only seam 0",run1
+4,192,768,A_remap,A remap 1/N grey (4 cams),4,0.5730,0.5927,50,4 cams tex2D bilinear,run2
+4,192,768,B_abs,B cost |Ia-Ib|,4,0.0550,0.0691,50,|Ia-Ib| raw,run2
+4,192,768,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,4,0.5716,1.1044,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run2
+4,192,768,C_dp,C DP (block/seam),4,0.3037,0.3121,50,"one block per seam, 1 row/step",run2
+4,192,768,C_dp1w,"C DP (warp/seam, 1 SM)",4,0.5332,0.5437,50,"warp per seam, 1 block/1 SM",run2
+4,192,768,C_filter,C median9+MA9+clip,4,0.0371,0.0408,50,median9 + MA9 + clip,run2
+4,192,768,C_dp_filter,C DP+filter,4,0.3347,0.3393,50,DP + filter,run2
+4,192,768,B_abs,B cost |Ia-Ib|,1,0.0180,0.0209,50,|Ia-Ib| raw,run2
+4,192,768,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,1,0.2454,0.2508,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run2
+4,192,768,C_dp,C DP (block/seam),1,0.2857,0.2918,50,"one block per seam, 1 row/step",run2
+4,192,768,C_dp1w,"C DP (warp/seam, 1 SM)",1,0.5106,0.5190,50,"warp per seam, 1 block/1 SM",run2
+4,192,768,C_filter,C median9+MA9+clip,1,0.0355,0.0364,50,median9 + MA9 + clip,run2
+4,192,768,C_dp_filter,C DP+filter,1,0.3148,0.3180,50,DP + filter,run2
+4,192,768,D_offsets,D int16 offsets 768x4,4,0.0131,0.0137,50,768x4 int16 table,run2
+4,192,768,D_bandw,D band feather weights,4,0.0435,0.0444,50,band-rewrite 4x3072x768,run2
+4,192,768,D_fullw,D full feather fill,4,0.8835,0.8860,50,full fill 4x3072x768,run2
+4,192,768,U_off_pin,upload 6KB int16 pinned,4,0.0107,0.0115,50,6KB pinned H2D,run2
+4,192,768,U_off_page,upload 6KB int16 pageable,4,0.0109,0.0172,50,6KB pageable H2D,run2
+4,192,768,U_w_pin,upload 37.7MB weights pinned,4,2.1946,2.2059,50,37.7MB pinned H2D,run2
+4,192,768,U_w_page,upload 37.7MB weights pageable,4,5.9837,6.9873,50,37.7MB pageable H2D,run2
+4,192,768,E2E,end-to-end (block DP),4,1.5156,1.5292,50,A+B_grad+C_dp+C_filter+D_offsets,run2
+4,192,768,E2E_1w,end-to-end (warp DP),4,1.8135,1.8212,50,A+B_grad+C_dp1w+C_filter+D_offsets,run2
+4,192,768,E2E_1seam,end-to-end (1 seam only),1,1.1414,1.1476,50,"same, only seam 0",run2
+2,384,1536,A_remap,A remap 1/N grey (4 cams),4,1.2869,1.3308,50,4 cams tex2D bilinear,run2
+2,384,1536,B_abs,B cost |Ia-Ib|,4,0.1043,0.1144,50,|Ia-Ib| raw,run2
+2,384,1536,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,4,1.7680,1.7808,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run2
+2,384,1536,C_dp,C DP (block/seam),4,0.6023,0.6102,50,"one block per seam, 1 row/step",run2
+2,384,1536,C_dp1w,"C DP (warp/seam, 1 SM)",4,1.1735,1.1834,50,"warp per seam, 1 block/1 SM",run2
+2,384,1536,C_filter,C median9+MA9+clip,4,0.0664,0.0733,50,median9 + MA9 + clip,run2
+2,384,1536,C_dp_filter,C DP+filter,4,0.6531,0.6670,50,DP + filter,run2
+2,384,1536,B_abs,B cost |Ia-Ib|,1,0.0305,0.0336,50,|Ia-Ib| raw,run2
+2,384,1536,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,1,0.7995,0.8091,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run2
+2,384,1536,C_dp,C DP (block/seam),1,0.5932,0.6078,50,"one block per seam, 1 row/step",run2
+2,384,1536,C_dp1w,"C DP (warp/seam, 1 SM)",1,1.0471,1.0582,50,"warp per seam, 1 block/1 SM",run2
+2,384,1536,C_filter,C median9+MA9+clip,1,0.0583,0.0667,50,median9 + MA9 + clip,run2
+2,384,1536,C_dp_filter,C DP+filter,1,0.6433,0.6487,50,DP + filter,run2
+2,384,1536,D_offsets,D int16 offsets 768x4,4,0.0211,0.0215,50,768x4 int16 table,run2
+2,384,1536,D_bandw,D band feather weights,4,0.0682,0.0703,50,band-rewrite 4x3072x768,run2
+2,384,1536,D_fullw,D full feather fill,4,0.8890,0.8975,50,full fill 4x3072x768,run2
+2,384,1536,U_off_pin,upload 6KB int16 pinned,4,0.0098,0.0104,50,6KB pinned H2D,run2
+2,384,1536,U_off_page,upload 6KB int16 pageable,4,0.0097,0.0138,50,6KB pageable H2D,run2
+2,384,1536,U_w_pin,upload 37.7MB weights pinned,4,2.1938,2.2191,50,37.7MB pinned H2D,run2
+2,384,1536,U_w_page,upload 37.7MB weights pageable,4,5.0410,6.8457,50,37.7MB pageable H2D,run2
+2,384,1536,E2E,end-to-end (block DP),4,4.0513,4.0876,50,A+B_grad+C_dp+C_filter+D_offsets,run2
+2,384,1536,E2E_1w,end-to-end (warp DP),4,5.1167,5.1513,50,A+B_grad+C_dp1w+C_filter+D_offsets,run2
+2,384,1536,E2E_1seam,end-to-end (1 seam only),1,3.2085,3.2578,50,"same, only seam 0",run2
+4,192,768,A_remap,A remap 1/N grey (4 cams),4,0.5738,0.5822,50,4 cams tex2D bilinear,run3
+4,192,768,B_abs,B cost |Ia-Ib|,4,0.0312,0.0335,50,|Ia-Ib| raw,run3
+4,192,768,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,4,0.5604,0.5711,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run3
+4,192,768,C_dp,C DP (block/seam),4,0.3032,0.3074,50,"one block per seam, 1 row/step",run3
+4,192,768,C_dp1w,"C DP (warp/seam, 1 SM)",4,0.5343,0.5452,50,"warp per seam, 1 block/1 SM",run3
+4,192,768,C_filter,C median9+MA9+clip,4,0.0373,0.0458,50,median9 + MA9 + clip,run3
+4,192,768,C_dp_filter,C DP+filter,4,0.3357,0.3399,50,DP + filter,run3
+4,192,768,B_abs,B cost |Ia-Ib|,1,0.0182,0.0215,50,|Ia-Ib| raw,run3
+4,192,768,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,1,0.2472,0.2526,50,0.4*Ec+0.4*Eg band p5/p95 + hist,run3
+4,192,768,C_dp,C DP (block/seam),1,0.2859,0.2901,50,"one block per seam, 1 row/step",run3
+4,192,768,C_dp1w,"C DP (warp/seam, 1 SM)",1,0.5114,0.5189,50,"warp per seam, 1 block/1 SM",run3
+4,192,768,C_filter,C median9+MA9+clip,1,0.0353,0.0364,50,median9 + MA9 + clip,run3
+4,192,768,C_dp_filter,C DP+filter,1,0.3166,0.3217,50,DP + filter,run3
+4,192,768,D_offsets,D int16 offsets 768x4,4,0.0132,0.0135,50,768x4 int16 table,run3
+4,192,768,D_bandw,D band feather weights,4,0.0434,0.0448,50,band-rewrite 4x3072x768,run3
+4,192,768,D_bandw16,D band feather weights feather=16,4,0.1140,0.1149,50,"band rewrite, feather=16 (full-res)",run3
+4,192,768,D_fullw,D full feather fill,4,0.8842,0.8894,50,full fill 4x3072x768,run3
+4,192,768,U_off_pin,upload 6KB int16 pinned,4,0.0108,0.0133,50,6KB pinned H2D,run3
+4,192,768,U_off_page,upload 6KB int16 pageable,4,0.0111,0.0143,50,6KB pageable H2D,run3
+4,192,768,U_w_pin,upload 37.7MB weights pinned,4,2.1950,2.2048,50,37.7MB pinned H2D,run3
+4,192,768,U_w_page,upload 37.7MB weights pageable,4,5.7037,7.4127,50,37.7MB pageable H2D,run3
+4,192,768,E2E,end-to-end (block DP),4,1.5058,1.5119,50,A+B_grad+C_dp+C_filter+D_offsets,run3
+4,192,768,E2E_1w,end-to-end (warp DP),4,1.8065,1.8162,50,A+B_grad+C_dp1w+C_filter+D_offsets,run3
+4,192,768,E2E_1seam,end-to-end (1 seam only),1,1.1425,1.1588,50,"same, only seam 0",run3
+1,768,3072,A_remap,A remap 1/N grey (4 cams),4,5.0947,5.1370,50,4 cams tex2D bilinear,n1
+1,768,3072,B_abs,B cost |Ia-Ib|,4,0.3529,0.3921,50,|Ia-Ib| raw,n1
+1,768,3072,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,4,5.8106,5.8244,50,0.4*Ec+0.4*Eg band p5/p95 + hist,n1
+1,768,3072,C_dp,C DP (block/seam),4,2.2907,2.3281,50,"one block per seam, 1 row/step",n1
+1,768,3072,C_dp1w,"C DP (warp/seam, 1 SM)",4,7.2899,7.3534,50,"warp per seam, 1 block/1 SM",n1
+1,768,3072,C_filter,C median9+MA9+clip,4,0.1035,0.1077,50,median9 + MA9 + clip,n1
+1,768,3072,C_dp_filter,C DP+filter,4,2.3883,2.4351,50,DP + filter,n1
+1,768,3072,B_abs,B cost |Ia-Ib|,1,0.1040,0.1090,50,|Ia-Ib| raw,n1
+1,768,3072,B_grad,B cost 0.4Ec+0.4Eg + band p5/p95,1,3.0492,3.0817,50,0.4*Ec+0.4*Eg band p5/p95 + hist,n1
+1,768,3072,C_dp,C DP (block/seam),1,1.3029,1.3459,50,"one block per seam, 1 row/step",n1
+1,768,3072,C_dp1w,"C DP (warp/seam, 1 SM)",1,3.4516,3.4618,50,"warp per seam, 1 block/1 SM",n1
+1,768,3072,C_filter,C median9+MA9+clip,1,0.0941,0.0952,50,median9 + MA9 + clip,n1
+1,768,3072,C_dp_filter,C DP+filter,1,1.3883,1.3923,50,DP + filter,n1
+1,768,3072,D_offsets,D int16 offsets 768x4,4,0.0204,0.0212,50,768x4 int16 table,n1
+1,768,3072,D_bandw,D band feather weights,4,0.1145,0.1168,50,band-rewrite 4x3072x768,n1
+1,768,3072,D_fullw,D full feather fill,4,0.8866,0.8914,50,full fill 4x3072x768,n1
+1,768,3072,U_off_pin,upload 6KB int16 pinned,4,0.0095,0.0114,50,6KB pinned H2D,n1
+1,768,3072,U_off_page,upload 6KB int16 pageable,4,0.0099,0.0135,50,6KB pageable H2D,n1
+1,768,3072,U_w_pin,upload 37.7MB weights pinned,4,2.1958,2.2223,50,37.7MB pinned H2D,n1
+1,768,3072,U_w_page,upload 37.7MB weights pageable,4,5.2462,6.7939,50,37.7MB pageable H2D,n1
+1,768,3072,E2E,end-to-end (block DP),4,13.3495,13.4183,50,A+B_grad+C_dp+C_filter+D_offsets,n1
+1,768,3072,E2E_1w,end-to-end (warp DP),4,18.3054,18.4213,50,A+B_grad+C_dp1w+C_filter+D_offsets,n1
+1,768,3072,E2E_1seam,end-to-end (1 seam only),1,10.1239,10.2094,50,"same, only seam 0",n1
